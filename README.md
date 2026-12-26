@@ -1,12 +1,12 @@
 # Architectle
 
-A daily deduction game: you see a tight crop of a building's most diagnostic
-detail and you have six guesses to name its architect. Every wrong guess
-widens the frame and tells you how your guess relates to the real architect
-across four axes — era, movement, region, and typology plus material. Guess
-correctly, or run out of guesses, and you get the building's dossier and the
-architect's portrait, with links into a fully indexable archive of every
-building, architect and movement in the pool.
+A daily deduction game: you start from one detail of a building and have six
+guesses to name its architect. Every miss earns a look, which you spend as you
+like: open another detail, step back from the building, or open a fact about
+it. A table compares the answer with each guess by years, movement, place of
+practice, and usual work. At the end you see what each detail tells you and
+the building's sourced story, with links into an archive of every building,
+architect and movement in the pool.
 
 **Play:** https://architectle.carlosrodriguezpardo.es
 
@@ -71,20 +71,29 @@ time.
 ```bash
 npm run data:seed     # SPARQL against Wikidata — produces a candidate report only, nothing ships from it
 npm run data:curate   # compiles and validates src/scripts/curated/**/*.ts into the pool; hard failure on any violation
+npm run data:details  # cuts the hand-picked details (src/scripts/curated/details) out of large Commons copies into public/d, committed
 npm run data:images   # fetches each Commons original once, writes a committed AVIF master, records real image dimensions
 ```
 
 `data:curate` is the single source of truth for whether a change to the pool
-is valid: schema, cross-references, image licensing, provenance and the
-coverage targets below are all hard gates, not lint warnings.
+is valid: schema, cross-references, image licensing, provenance, details and
+places of practice are hard gates. It also writes the small files the game
+loads (`curated-game.json` and one story file per language).
+
+`npm run dev` and `npm run build` first render the archive thumbnails and
+share cards from the committed photos (`src/scripts/buildAssets.ts`).
+
+The daily puzzles are listed by number in `src/data/schedule.json`; see
+`AGENTS.md` before touching it.
 
 ## Data status
 
-The pool currently holds **221 buildings** and **237 architects**, hand-
-curated across **18 country-disjoint slices**, against published, enforced
+The pool currently holds **318 buildings** and **255 architects**, hand-
+curated across **18 country-disjoint slices**, and reported against published
 coverage targets (era distribution, geography floors/ceilings, ≥20% women or
-non-binary architects, ≥60% canon-tier, max 3 buildings credited to one
-architect — see `src/scripts/validators/coverage.ts`). None of it is scraped
+non-binary architects, ≥60% canon-tier, max 6 buildings credited to one
+architect — see `src/scripts/validators/coverage.ts`; only the last is
+enforced). None of it is scraped
 automatically and none of it ships without passing `data:curate`.
 
 It is a curated selection, not a research dataset, and the findings below

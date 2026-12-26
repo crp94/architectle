@@ -1,7 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import {
-  dailyBuildingIdOverride, dailyIndex, displayPuzzleNumber, localDayIndex, mulberry32, puzzleNumber, shuffledCycle, EPOCH,
-} from '@/lib/daily';
+import { mulberry32, puzzleDate, puzzleNumber, shuffledCycle } from '@/lib/daily';
 
 describe('mulberry32', () => {
   it('is deterministic for a seed', () => {
@@ -27,38 +25,6 @@ describe('shuffledCycle', () => {
   });
 });
 
-describe('dailyIndex', () => {
-  it('pins today to The Shard by Renzo Piano', () => {
-    expect(dailyBuildingIdOverride(new Date(2026, 7, 30, 12))).toBe('the-shard');
-  });
-
-  it('leaves other days on the normal rotation', () => {
-    expect(dailyBuildingIdOverride(new Date(2026, 7, 31, 12))).toBeUndefined();
-  });
-
-  it('visits every building exactly once before repeating', () => {
-    const n = 40;
-    const seen = new Set<number>();
-    for (let d = 0; d < n; d++) {
-      seen.add(dailyIndex(new Date(2026, 8, 1 + d, 12), n));
-    }
-    expect(seen.size).toBe(n);
-  });
-
-  it('is stable across a DST boundary', () => {
-    // Europe/Madrid falls back on 2026-10-25.
-    const before = dailyIndex(new Date(2026, 9, 25, 1), 40);
-    const after = dailyIndex(new Date(2026, 9, 25, 23), 40);
-    expect(before).toBe(after);
-  });
-
-  it('changes at local midnight, not UTC midnight', () => {
-    const lateOn5th = dailyIndex(new Date(2026, 8, 5, 23, 59), 40);
-    const earlyOn6th = dailyIndex(new Date(2026, 8, 6, 0, 1), 40);
-    expect(lateOn5th).not.toBe(earlyOn6th);
-  });
-});
-
 describe('puzzleNumber', () => {
   it('starts at 1 on the epoch day', () => {
     expect(puzzleNumber(new Date(2026, 8, 1, 12))).toBe(1);
@@ -66,24 +32,18 @@ describe('puzzleNumber', () => {
   it('increments by one per local day', () => {
     expect(puzzleNumber(new Date(2026, 8, 11, 12))).toBe(11);
   });
-});
-
-describe('displayPuzzleNumber (codereview finding #5)', () => {
-  it('matches puzzleNumber on and after the epoch day', () => {
-    expect(displayPuzzleNumber(new Date(2026, 8, 1, 12))).toBe(1);
-    expect(displayPuzzleNumber(new Date(2026, 8, 11, 12))).toBe(11);
+  it('changes at local midnight and at no other time, DST or not', () => {
+    expect(puzzleNumber(new Date(2026, 8, 6, 0, 1)) - puzzleNumber(new Date(2026, 8, 5, 23, 59))).toBe(1);
+    // Europe/Madrid falls back on 2026-10-25.
+    expect(puzzleNumber(new Date(2026, 9, 25, 1))).toBe(puzzleNumber(new Date(2026, 9, 25, 23)));
   });
-
-  it('clamps a pre-epoch (negative/zero) puzzleNumber up to 1', () => {
-    const before = new Date(EPOCH - 5 * 86_400_000); // 5 days before launch
-    expect(puzzleNumber(before)).toBeLessThan(1);
-    expect(displayPuzzleNumber(before)).toBe(1);
+  it('gives a clock set before launch the first puzzle', () => {
+    expect(puzzleNumber(new Date(2026, 7, 1))).toBe(1);
   });
 });
 
-describe('localDayIndex', () => {
-  it('ignores the time of day', () => {
-    expect(localDayIndex(new Date(2026, 8, 9, 0, 0)))
-      .toBe(localDayIndex(new Date(2026, 8, 9, 23, 59)));
+describe('puzzleDate', () => {
+  it('is the inverse of puzzleNumber', () => {
+    expect(puzzleDate(11).toISOString().slice(0, 10)).toBe('2026-09-11');
   });
 });

@@ -1,62 +1,46 @@
 import { test, expect } from '@playwright/test';
 
-// Confirms the design spec §8 cross-link chain actually works when clicked,
-// not just when statically generated: /buildings -> a building -> its
-// architect -> one of the architect's movements. Villa La Rotonda /
-// Andrea Palladio / Renaissance is a fixed, known-good chain in the
-// curated pool (Palladio's primary movement is 'renaissance'), so the
-// walk is deterministic regardless of how the pool happens to be sorted.
-//
-// Every stop asserts a headline, a provenance block, and — in the same
-// string — a licensed image credit (photographer + licence): see
-// src/components/archive/Provenance.tsx, which folds both into one line.
+test('walks from a building to its architect and movement, sources and credits included', async ({ page }) => {
+  await page.goto('/es/buildings');
+  await page.locator('a[href="/es/building/villa-la-rotonda"]').first().click();
+  await expect(page).toHaveURL(/\/es\/building\/villa-la-rotonda$/);
+  await expect(page.getByTestId('archive-headline')).toContainText('Rotonda');
+  const credit = page.getByTestId('archive-provenance').first();
+  await expect(credit.locator('a[href*="commons.wikimedia.org"]')).toHaveCount(1);
+  await expect(page.getByTestId('sources').locator('a').first()).toBeVisible();
 
-test.describe('archive navigation', () => {
-  test('walks building -> architect -> movement with headline, provenance and image credit at each stop', async ({ page }) => {
-    await page.goto('/buildings?lang=en');
-    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await page.getByTestId('archive-architect-link').click();
+  await expect(page).toHaveURL(/\/es\/architect\/andrea-palladio$/);
+  await expect(page.getByTestId('archive-headline')).toContainText('Palladio');
+  await expect(page.getByTestId('sources')).toBeVisible();
 
-    const buildingLink = page.locator('a[href="/building/villa-la-rotonda?lang=en"]').first();
-    await expect(buildingLink).toBeVisible();
-    await buildingLink.click();
+  await page.locator('a[href^="/es/movement/"]').first().click();
+  await expect(page).toHaveURL(/\/es\/movement\//);
+  await expect(page.getByTestId('archive-headline')).toBeVisible();
+});
 
-    await expect(page).toHaveURL(/\/building\/villa-la-rotonda\?lang=en$/);
-    const buildingHeadline = page.getByTestId('archive-headline');
-    await expect(buildingHeadline).toBeVisible();
-    await expect(buildingHeadline).toContainText('Rotonda');
+test('serves each language at its own address, linked to the others', async ({ page }) => {
+  await page.goto('/it/building/therme-vals');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'it');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/it\/building\/therme-vals$/);
+  await expect(page.locator('link[rel="alternate"][hreflang="es"]')).toHaveAttribute('href', /\/es\/building\/therme-vals$/);
+  await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute('href', /[^t]\/building\/therme-vals$/);
+  const share = await page.locator('meta[property="og:image"]').getAttribute('content');
+  const image = await page.request.get(new URL(share!).pathname);
+  expect(image.headers()['content-type']).toBe('image/jpeg');
+});
 
-    const buildingProvenance = page.getByTestId('archive-provenance').first();
-    await expect(buildingProvenance).toBeVisible();
-    await expect(buildingProvenance).toContainText('Photo:');
-    await expect(buildingProvenance).toContainText('Licence:');
-
-    const architectLink = page.getByTestId('archive-architect-link');
-    await expect(architectLink).toBeVisible();
-    await architectLink.click();
-
-    await expect(page).toHaveURL(/\/architect\/andrea-palladio\?lang=en$/);
-    const architectHeadline = page.getByTestId('archive-headline');
-    await expect(architectHeadline).toBeVisible();
-    await expect(architectHeadline).toContainText('Palladio');
-
-    // The architect page has no photo of its own — its licensed image
-    // credit comes from a building card in "works in the pool".
-    const architectProvenance = page.getByTestId('archive-provenance').first();
-    await expect(architectProvenance).toBeVisible();
-    await expect(architectProvenance).toContainText('Photo:');
-    await expect(architectProvenance).toContainText('Licence:');
-
-    const movementLink = page.locator('a[href^="/movement/"][href$="?lang=en"]').first();
-    await expect(movementLink).toBeVisible();
-    await movementLink.click();
-
-    await expect(page).toHaveURL(/\/movement\/.*\?lang=en$/);
-    const movementHeadline = page.getByTestId('archive-headline');
-    await expect(movementHeadline).toBeVisible();
-
-    const movementProvenance = page.getByTestId('archive-provenance').first();
-    await expect(movementProvenance).toBeVisible();
-    await expect(movementProvenance).toContainText('Photo:');
-    await expect(movementProvenance).toContainText('Licence:');
-  });
+test('keeps old addresses working', async ({ request }) => {
+  const target = async (path: string) => {
+    const res = await request.get(path, { maxRedirects: 0 });
+    // Next carries the old query along; the page's canonical address drops it.
+    return [res.status(), res.headers().location?.split('?')[0]];
+  };
+  expect(await target('/building/therme-vals?lang=es')).toEqual([308, '/es/building/therme-vals']);
+  expect(await target('/?lang=it')).toEqual([308, '/it']);
+  expect(await target('/?mode=unlimited')).toEqual([308, '/unlimited']);
+  expect(await target('/en/about')).toEqual([308, '/about']);
+  expect((await target('/?lang=en'))[0]).toBeLessThan(400);
+  expect((await target('/building/nowhere'))[0]).toBe(404);
+  expect((await target('/fr'))[0]).toBe(404);
 });

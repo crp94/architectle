@@ -62,9 +62,6 @@ export const AFRICA_BUILDINGS: Building[] = [
       es: 'Puerta peatonal en la muralla sur de la medina de Salé, inscrita como patrimonio nacional marroquí.',
       it: 'Porta pedonale nelle mura meridionali della medina di Salé, iscritta al patrimonio nazionale marocchino.',
     },
-    detailRect: {
-      x: 0.38, y: 0.40, w: 0.32, h: 0.34,
-    },
     image: {
       commonsFile: 'Bab Dar Assinaa.jpg',
       photographer: 'Rachidourkia',
@@ -197,9 +194,6 @@ export const AFRICA_BUILDINGS: Building[] = [
       it: 'È ancora istituto di insegnamento e sala da concerto, gestito dall’Opera del Cairo; non '
         + 'risulta alcun vincolo di tutela.',
     },
-    detailRect: {
-      x: 0.32, y: 0.14, w: 0.34, h: 0.34,
-    },
     image: {
       commonsFile: 'Arab Music Institute-Cairo.JPG',
       photographer: 'Faris El-Gwely (Faris knight)',
@@ -311,9 +305,6 @@ export const AFRICA_BUILDINGS: Building[] = [
         + 'protección patrimonial.',
       it: 'Ancora in uso come uffici bancari nel centro del Cairo; non risulta alcun vincolo di tutela.',
     },
-    detailRect: {
-      x: 0.30, y: 0.36, w: 0.42, h: 0.26,
-    },
     image: {
       commonsFile: 'Banque Misr building Cairo.jpg',
       photographer: 'Boubloub',
@@ -424,9 +415,6 @@ export const AFRICA_BUILDINGS: Building[] = [
         + 'ninguna figura de protección patrimonial.',
       it: 'Alloggi abitati e quartiere di Algeri, diviso fra Belouizdad ed El Madania; non risulta '
         + 'alcun vincolo di tutela.',
-    },
-    detailRect: {
-      x: 0.62, y: 0.22, w: 0.28, h: 0.28,
     },
     image: {
       commonsFile: 'Alger Diar-El-Mahcoul IMG 1147.JPG',
@@ -582,9 +570,6 @@ export const AFRICA_BUILDINGS: Building[] = [
       it: 'È ancora il campo dell’Al-Merrikh SC e a Omdurman lo chiamano il Castello Rosso; non '
         + 'risulta alcuna dichiarazione di tutela.',
     },
-    detailRect: {
-      x: 0.28, y: 0.58, w: 0.30, h: 0.20,
-    },
     image: {
       commonsFile: 'Al-Marekh Stadium Omdurman Sudan 1964 Designed by Abdel-Moneim Mustafa 8.jpg',
       photographer: 'Abdel-Moneim Mustafa',
@@ -708,9 +693,6 @@ export const AFRICA_BUILDINGS: Building[] = [
       it: 'In uso come moschea dal 2020 e inaugurata ufficialmente nel febbraio 2024; trattandosi di '
         + 'un edificio nuovo non ha alcun vincolo di tutela.',
     },
-    detailRect: {
-      x: 0.30, y: 0.45, w: 0.36, h: 0.25,
-    },
     image: {
       commonsFile: "Grande Mosquée d'Alger.jpg",
       photographer: 'Askelaadden',
@@ -822,9 +804,6 @@ export const AFRICA_BUILDINGS: Building[] = [
       es: 'Sigue en uso como sede de la wilaya de Tizi-Ouzou; no consta ninguna figura de '
         + 'protección patrimonial.',
       it: 'È ancora in uso come sede della wilaya di Tizi-Ouzou; non risulta alcun vincolo di tutela.',
-    },
-    detailRect: {
-      x: 0.39, y: 0.25, w: 0.26, h: 0.33,
     },
     image: {
       commonsFile: 'Édifice de la Wilaya de Tizi Ouzou.jpg',

@@ -57,7 +57,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Templo Expiatorio a Cristo Rey, parte del santuario de Guadalupe, abierto al culto desde que la nueva basílica asumió sus funciones en 1976.',
       it: 'Templo Expiatorio a Cristo Rey, parte del santuario di Guadalupe, aperto al culto da quando la nuova basilica ne ha assunto le funzioni nel 1976.',
     },
-    detailRect: { x: 0.35, y: 0.39, w: 0.29, h: 0.30 },
     image: {
       commonsFile: 'File:Templo Expiatorio a Cristo Rey (Antigua Basílica de Guadalupe) - Frente.jpg',
       photographer: 'Juan Carlos Fonseca Mata',
@@ -120,7 +119,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Sede del Consejo Nacional para la Protección de La Antigua Guatemala desde 1972 y uno de los monumentos más visitados de la ciudad.',
       it: 'Sede del Consejo Nacional para la Protección de La Antigua Guatemala dal 1972 e uno dei monumenti più visitati della città.',
     },
-    detailRect: { x: 0.32, y: 0.18, w: 0.30, h: 0.45 },
     image: {
       commonsFile: 'File:Kapuzinerkonvent Antigua, Guatemala-2.JPG',
       photographer: 'Willyman',
@@ -186,7 +184,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Sigue funcionando como oficina de correos; desde 2004 el último piso alberga el Museo de Historia y Cultura Naval de la Secretaría de Marina.',
       it: 'Funziona ancora come ufficio postale; dal 2004 l\'ultimo piano ospita il Museo di storia e cultura navale della Marina.',
     },
-    detailRect: { x: 0.26, y: 0.20, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'File:Palacio Postal Version 2.jpg',
       photographer: 'Thomas Ledl',
@@ -238,7 +235,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Gestionado por el Instituto Nacional de Bellas Artes y Literatura: ópera, danza, conciertos y dos museos que resguardan diecisiete murales de siete artistas.',
       it: 'Gestito dall\'Instituto Nacional de Bellas Artes y Literatura: opera, danza, concerti e due musei che custodiscono diciassette murali di sette artisti.',
     },
-    detailRect: { x: 0.22, y: 0.35, w: 0.32, h: 0.25 },
     image: {
       commonsFile: 'File:Fachada lateral de Bellas Artes.jpg',
       photographer: 'Octavio Alonso Maya Castro',
@@ -290,7 +286,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Museo Casa Estudio Diego Rivera y Frida Kahlo, abierto desde 1986 y administrado por el Instituto Nacional de Bellas Artes y Literatura.',
       it: 'Museo Casa Estudio Diego Rivera y Frida Kahlo, aperto dal 1986 e gestito dall\'Instituto Nacional de Bellas Artes y Literatura.',
     },
-    detailRect: { x: 0.58, y: 0.40, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Casa Estudio Diego Rivera y Frida Kahlo (2566206309).jpg',
       photographer: 'Randal Sheppard',
@@ -344,7 +339,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'La mayor de las 140 bibliotecas de la UNAM, abierta al público todos los días y con más de un millón de volúmenes.',
       it: 'La maggiore delle 140 biblioteche della UNAM, aperta al pubblico tutti i giorni e con oltre un milione di volumi.',
     },
-    detailRect: { x: 0.28, y: 0.36, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'File:Biblioteca central de la UNAM.jpg',
       photographer: 'Gomnrz',
@@ -397,7 +391,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Casa museo, propiedad del gobierno de Jalisco y de la Fundación de Arquitectura Tapatía Luis Barragán, visitable sólo en grupos pequeños con guía.',
       it: 'Casa museo di proprietà del governo di Jalisco e della Fundación de Arquitectura Tapatía Luis Barragán, visitabile solo in piccoli gruppi guidati.',
     },
-    detailRect: { x: 0.30, y: 0.37, w: 0.45, h: 0.25 },
     image: {
       commonsFile: 'File:Luis Barragan House exterior 02.jpg',
       photographer: 'Ymblanter',
@@ -471,7 +464,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Sigue siendo casa y caballeriza particulares en Los Clubes; las visitas se conciertan con antelación.',
       it: 'Resta casa e scuderia private a Los Clubes; le visite si concordano in anticipo.',
     },
-    detailRect: { x: 0.66, y: 0.45, w: 0.20, h: 0.28 },
     image: {
       commonsFile: 'File:Cuadra San Cristóbal (17423058118).jpg',
       photographer: 'Šarūnas Burdulis',
@@ -533,7 +525,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'De propiedad privada y todavía habitada, se abre ocasionalmente para exposiciones y visitas concertadas.',
       it: 'Di proprietà privata e ancora abitata, si apre saltuariamente per mostre e visite su prenotazione.',
     },
-    detailRect: { x: 0.35, y: 0.62, w: 0.35, h: 0.30 },
     image: {
       commonsFile: 'File:Casa Gilardi de Luis Barragán, 2024.jpg',
       photographer: 'TSolange',
@@ -595,7 +586,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Arena de 20 000 asientos dentro de la Ciudad Deportiva Magdalena Mixhuca, operada en concesión para conciertos, ferias y exposiciones.',
       it: 'Arena da 20.000 posti nella città sportiva Magdalena Mixhuca, gestita in concessione per concerti, fiere ed esposizioni.',
     },
-    detailRect: { x: 0.22, y: 0.20, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'File:PalacioDeportesMex.JPG',
       photographer: 'AlejandroLinaresGarcia',
@@ -667,7 +657,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Restaurado tras los daños del sismo de 2017 dentro de un plan nacional de reconstrucción; reabierto como restaurante y salón de recepciones, aunque aún a la espera de una restauración completa del entorno paisajístico y del acceso.',
       it: 'Restaurato dopo i danni del terremoto del 2017 nell’ambito di un piano nazionale di ricostruzione; riaperto come ristorante e sala per ricevimenti, sebbene sia ancora in attesa di un restauro completo del paesaggio circostante e dell’accesso.',
     },
-    detailRect: { x: 0.28, y: 0.28, w: 0.34, h: 0.32 },
     image: {
       commonsFile: 'File:Restaurante Los Manantiales 07.jpg',
       photographer: 'Dge',
@@ -733,7 +722,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Museo, residencia de artistas y centro de arte público en Cuernavaca, abierto al público.',
       it: 'Museo, residenza per artisti e centro d\'arte pubblica a Cuernavaca, aperto ai visitatori.',
     },
-    detailRect: { x: 0.40, y: 0.26, w: 0.28, h: 0.32 },
     image: {
       commonsFile: 'File:Fachada de La Tallera 01.jpg',
       photographer: 'TSolange',
@@ -790,7 +778,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Centro académico y cultural público dedicado a las lenguas, la historia y la cultura material de Oaxaca y Mesoamérica, con biblioteca de investigación de acceso público.',
       it: 'Centro accademico e culturale pubblico dedicato alle lingue, alla storia e alla cultura materiale di Oaxaca e della Mesoamerica, con biblioteca di ricerca ad accesso pubblico.',
     },
-    detailRect: { x: 0.28, y: 0.20, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'File:Centro Académico y Cultural San Pablo 08.jpg',
       photographer: 'ProtoplasmaKid',
@@ -843,7 +830,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial católica activa en el centro histórico de San Salvador, y uno de los hitos modernos más fotografiados de la ciudad.',
       it: 'Chiesa parrocchiale cattolica attiva nel centro storico di San Salvador, e uno dei simboli moderni più fotografati della città.',
     },
-    detailRect: { x: 0.34, y: 0.2, w: 0.3, h: 0.3 },
     image: {
       commonsFile: 'File:Iglesia El Rosario, San Salvador.JPG',
       photographer: 'BelenM',
@@ -896,7 +882,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Museo nacional de antropología de México, gestionado por el Instituto Nacional de Antropología e Historia y uno de los museos más visitados de América; galardonado en 2025 con el Premio Princesa de Asturias de la Concordia.',
       it: 'Museo nazionale di antropologia del Messico, gestito dall\'Istituto Nazionale di Antropologia e Storia e tra i musei più visitati delle Americhe; insignito nel 2025 del Premio Principessa delle Asturie per la Concordia.',
     },
-    detailRect: { x: 0.30, y: 0.40, w: 0.34, h: 0.32 },
     image: {
       // Exterior courtyard view of El Paraguas (the umbrella column), part
       // of a dated series of exterior photos of the museum. Ramírez
@@ -955,7 +940,6 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       es: 'Museo de arte contemporáneo en el Bosque de Chapultepec que exhibe el fondo moderno de los Tamayo junto a obras adquiridas desde los años noventa, integrado en el instituto nacional de bellas artes de México.',
       it: 'Museo d\'arte contemporanea nel Bosco di Chapultepec che espone il fondo moderno dei Tamayo accanto a opere acquisite dagli anni Novanta, parte dell\'istituto nazionale delle belle arti del Messico.',
     },
-    detailRect: { x: 0.30, y: 0.34, w: 0.32, h: 0.30 },
     image: {
       // Exterior 2024 photo of the board-marked concrete volumes,
       // Commons-categorised "Exterior". González de León d.2016 and

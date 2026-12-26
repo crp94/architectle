@@ -37,7 +37,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Monumento público y parque urbano que sigue rodeando el centro de Suwon; murallas, puertas y compuertas son transitables.',
       it: 'Monumento pubblico e parco urbano che cinge tuttora il centro di Suwon; mura, porte e chiuse sono percorribili.',
     },
-    detailRect: { x: 0.22, y: 0.40, w: 0.34, h: 0.32 },
     image: {
       commonsFile: 'File:Hwahongmun_01.jpg',
       photographer: 'Bernard Gagnon',
@@ -90,7 +89,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Sede en activo del Presidente de la República de China, con parte de la planta baja abierta a visitas públicas.',
       it: 'Sede operativa del Presidente della Repubblica di Cina, con parte del piano terra aperta alle visite.',
     },
-    detailRect: { x: 0.40, y: 0.15, w: 0.20, h: 0.38 },
     image: {
       commonsFile: 'File:Taipei_Taiwan_Presidential-Office-Building-01.jpg',
       photographer: 'CEphoto, Uwe Aranas',
@@ -152,7 +150,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Recinto conmemorativo nacional en la Montaña Púrpura, abierto al público y utilizado para actos oficiales.',
       it: 'Sito commemorativo nazionale sul Monte Purpureo, aperto ai visitatori e usato per commemorazioni ufficiali.',
     },
-    detailRect: { x: 0.30, y: 0.26, w: 0.40, h: 0.28 },
     image: {
       commonsFile: 'File:Hall_of_Sun_Yat-sen_Mausoleum.jpg',
       photographer: 'Jiong Sheng',
@@ -215,7 +212,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Sigue siendo el edificio principal del Museo Memorial de la Paz, reabierto en 2019 tras un refuerzo sísmico y una nueva museografía.',
       it: 'È tuttora l\'edificio principale del Museo della Pace, riaperto nel 2019 dopo un adeguamento sismico e un riallestimento della collezione.',
     },
-    detailRect: { x: 0.34, y: 0.38, w: 0.30, h: 0.18 },
     image: {
       commonsFile: 'File:Hiroshima_Peace_Memorial_Museum_20170310.jpg',
       photographer: 'そらみみ',
@@ -290,7 +286,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Demolida en 2022; se retiraron veintitrés cápsulas para su conservación y desde entonces se han restaurado con destino museístico y expositivo.',
       it: 'Demolita nel 2022; ventitré capsule furono rimosse per la conservazione e sono state poi restaurate per usi museali ed espositivi.',
     },
-    detailRect: { x: 0.20, y: 0.50, w: 0.34, h: 0.26 },
     image: {
       commonsFile: 'File:Nakagin.jpg',
       photographer: 'Jordy Meow',
@@ -342,7 +337,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'En uso municipal como Centro Cultural de Shōnandai, con el museo infantil, el planetario y el teatro público todavía en funcionamiento.',
       it: 'In uso municipale come Centro Culturale di Shōnandai, con il museo dei bambini, il planetario e il teatro civico tuttora attivi.',
     },
-    detailRect: { x: 0.50, y: 0.26, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Shonandai_bunka_center.JPG',
       photographer: 'Archs',
@@ -399,7 +393,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Museo municipal de arte en activo, de los más visitados de Japón; la ciudad ha anunciado un cierre desde 2027 para renovar instalaciones y reparar daños sísmicos.',
       it: 'Museo civico d\'arte in attività, tra i più visitati del Giappone; la città ha annunciato una chiusura dal 2027 per rinnovare gli impianti e riparare i danni del terremoto.',
     },
-    detailRect: { x: 0.30, y: 0.42, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'File:21st_Century_Museum_of_Contemporary_Art_in_Kanazawa_-_Takeshi_DSC_1132_(3872661475).jpg',
       photographer: 'Takeshi Kuboki',
@@ -469,7 +462,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Museo municipal en activo, calificado como museo nacional de primer grado por la Administración Estatal de Patrimonio Cultural en 2012.',
       it: 'Museo comunale in attività, classificato museo nazionale di primo grado dall\'Amministrazione Statale del Patrimonio Culturale nel 2012.',
     },
-    detailRect: { x: 0.34, y: 0.38, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:South_Gate_of_Ningbo_Museum.jpg',
       photographer: 'Siyuwj',
@@ -532,7 +524,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Santuario sintoísta en activo y gran centro de peregrinación y turismo, parte del Patrimonio Mundial de la UNESCO Santuarios y Templos de Nikkō, con la restauración de la era Heisei del Yōmeimon concluida en 2017.',
       it: 'Santuario shintoista attivo e importante meta di pellegrinaggio e turismo, parte del Patrimonio Mondiale UNESCO Santuari e Templi di Nikkō, con il restauro di epoca Heisei dello Yōmeimon concluso nel 2017.',
     },
-    detailRect: { x: 0.32, y: 0.38, w: 0.32, h: 0.30 },
     image: {
       commonsFile: 'File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg',
       photographer: 'Jpatokal',
@@ -586,7 +577,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Campo del Seoul E-Land FC desde 2015 y sede de encuentros de atletismo, conciertos y actos cívicos; un plan de renovación anunciado en 2018 prevé reducir su aforo y añadir una terraza mirador pública.',
       it: 'Campo di casa del Seoul E-Land FC dal 2015 e sede di manifestazioni di atletica, concerti ed eventi civici; un piano di ristrutturazione annunciato nel 2018 prevede di ridurne la capienza e aggiungere una terrazza panoramica pubblica.',
     },
-    detailRect: { x: 0.30, y: 0.30, w: 0.35, h: 0.28 },
     image: {
       commonsFile: 'File:Seoul_Jamsil_Main_Stadium.jpg',
       photographer: 'Jeong seolah',
@@ -640,7 +630,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Museo nacional de primer grado en funcionamiento, uno de los más visitados de China.',
       it: 'Museo nazionale di primo grado in attività, tra i più visitati della Cina.',
     },
-    detailRect: { x: 0.66, y: 0.08, w: 0.28, h: 0.28 },
     image: {
       commonsFile: 'File:Suzhou Museum - new buildings.jpg',
       photographer: 'Peter Potrowl',
@@ -702,7 +691,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Museo en funcionamiento gestionado por la Shumei Cultural Foundation.',
       it: 'Museo in attività gestito dalla Shumei Cultural Foundation.',
     },
-    detailRect: { x: 0.33, y: 0.18, w: 0.34, h: 0.35 },
     image: {
       commonsFile: 'File:241119 MIHO MUSEUM Koga Shiga pref Japan08s3.jpg',
       photographer: '663highland',
@@ -763,7 +751,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Sede bancaria y torre de oficinas comerciales en funcionamiento.',
       it: 'Sede bancaria e torre di uffici commerciali in attività.',
     },
-    detailRect: { x: 0.05, y: 0.55, w: 0.45, h: 0.3 },
     image: {
       commonsFile: 'File:Looking up to the Bank of China Tower in Hong Kong.jpg',
       photographer: 'Choinowski',
@@ -836,14 +823,13 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Sigue siendo la sede del HSBC en Hong Kong, con su plaza en planta baja abierta como paso público entre Statue Square y Des Voeux Road.',
       it: 'È tuttora la sede HSBC di Hong Kong, con la piazza al piano terra mantenuta aperta come passaggio pubblico fra Statue Square e Des Voeux Road.',
     },
-    detailRect: { x: 0.32, y: 0.30, w: 0.36, h: 0.28 },
     image: {
       commonsFile: 'File:HSBC HK Headquarters.jpg',
       photographer: 'Craddocktm',
       license: 'CC BY-SA 3.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:HSBC_HK_Headquarters.jpg',
-      width: 1600,
-      height: 1200,
+      width: 1066,
+      height: 1600,
     },
     extraImages: [
       {
@@ -911,7 +897,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Ópera y sala de artes escénicas en activo, en el frente fluvial del río de las Perlas en Guangzhou.',
       it: "Teatro dell'opera e sala per le arti performative in attività, sul lungofiume del Fiume delle Perle a Guangzhou.",
     },
-    detailRect: { x: 0.45, y: 0.15, w: 0.35, h: 0.50 },
     image: {
       commonsFile: 'File:Guangzhou Opera House(Near).JPG',
       photographer: 'Mr a',
@@ -979,7 +964,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'En funcionamiento continuo como Terminal 1 del Aeropuerto Internacional de Kansai.',
       it: 'In funzionamento continuo come Terminal 1 dell\'Aeroporto Internazionale del Kansai.',
     },
-    detailRect: { x: 0.45, y: 0.28, w: 0.40, h: 0.28 },
     image: {
       commonsFile: 'File:関空第1ターミナル全景 - panoramio.jpg',
       photographer: 'sinndati8692',
@@ -1046,7 +1030,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Biblioteca y centro de estudio universitario en activo, usado también para exposiciones y actos públicos.',
       it: "Biblioteca e centro studi universitario in attività, utilizzato anche per mostre ed eventi pubblici.",
     },
-    detailRect: { x: 0.55, y: 0.05, w: 0.40, h: 0.55 },
     image: {
       commonsFile: 'File:Rolex Learning Center, EPFL, Vaud.jpg',
       photographer: 'Alexelgayar',
@@ -1117,7 +1100,6 @@ export const ASIA_BUILDINGS: Building[] = [
     // *is* visible elsewhere in this same photo, at ground level where the
     // glass is transparent rather than reflective, alongside the
     // building's own "せんだいメディアテーク" signage.
-    detailRect: { x: 0.47, y: 0.61, w: 0.21, h: 0.27 },
     image: {
       commonsFile: 'File:Exterior view of Sendai Mediatheque from Jozenji Street 20220910b.jpg',
       photographer: '掬茶',
@@ -1183,7 +1165,6 @@ export const ASIA_BUILDINGS: Building[] = [
     // Mediatheque above for the full note). Licence/photographer verified.
     // Rect reasoned to sit over the arch grid at the building's centre;
     // re-crop and confirm before this ships.
-    detailRect: { x: 0.30, y: 0.35, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:Tama Art University Library.JPG',
       photographer: 'Wiiii',
@@ -1249,7 +1230,6 @@ export const ASIA_BUILDINGS: Building[] = [
     // Mediatheque above for the full note). Licence/photographer verified.
     // Rect reasoned to sit over the curved "sound cave" concrete walls at
     // the building's centre; re-crop and confirm before this ships.
-    detailRect: { x: 0.32, y: 0.35, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:National Taichung Theater, Nov 2024 (2).jpg',
       photographer: 'Ralff Nestor Nacor',
@@ -1322,7 +1302,6 @@ export const ASIA_BUILDINGS: Building[] = [
     // cladding. Re-cropped and confirmed this session: a clean, full-height
     // view of the variegated reclaimed-brick coursing with no foreground
     // obstruction, and the building's own "...TOU PAVILION" signage visible.
-    detailRect: { x: 0.30, y: 0.10, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:Ningbo Tengtou Case Pavilion.jpg',
       photographer: 'Kimon Berlin',
@@ -1375,7 +1354,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Sigue siendo una iglesia protestante activa; las visitas se organizan en torno a los oficios regulares.',
       it: 'È tuttora una chiesa protestante attiva; le visite sono organizzate attorno alle funzioni regolari.',
     },
-    detailRect: { x: 0.35, y: 0.25, w: 0.35, h: 0.55 },
     image: {
       commonsFile: 'File:Church of the Light exterior.jpg',
       photographer: 'antjeverena',
@@ -1438,7 +1416,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Museo en activo dentro del circuito de Benesse Art Site Naoshima, con entrada horaria y aforo limitado para proteger la luz natural controlada de las salas.',
       it: "Museo in attività nel circuito di Benesse Art Site Naoshima, a ingresso orario e con aforo limitato per proteggere la luce naturale controllata delle sale.",
     },
-    detailRect: { x: 0.34, y: 0.28, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Chichu Art Museum exterior open space 2025.jpg',
       photographer: 'Fotointheworld',
@@ -1510,7 +1487,6 @@ export const ASIA_BUILDINGS: Building[] = [
     // roof overhang and pale stone entrance wall (with climbing vine)
     // legible left-of-centre. Not a striking hero shot, but genuinely
     // diagnostic and confirmed on the actual image rather than guessed.
-    detailRect: { x: 0.45, y: 0.24, w: 0.32, h: 0.24 },
     image: {
       commonsFile: 'File:Hyogo Prefectural Museum of Art oct 2018.jpg',
       photographer: 'Chacmool',
@@ -1573,7 +1549,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Sigue siendo un recinto activo de deporte y espectáculos, usado para hockey sobre hielo, balonmano y conciertos; renovado antes del Mundial de Rugby de 2019 y los Juegos Olímpicos de Tokio de 2020.',
       it: 'È tuttora un\'arena attiva per sport ed eventi, usata per hockey su ghiaccio, pallamano e concerti; rinnovata in vista della Coppa del Mondo di Rugby 2019 e delle Olimpiadi di Tokyo 2020.',
     },
-    detailRect: { x: 0.33, y: 0.38, w: 0.16, h: 0.36 },
     image: {
       commonsFile: 'File:Yoyogi National Gymnasium 20200607.jpg',
       photographer: 'Suicasmo',
@@ -1635,7 +1610,6 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Sede del arzobispado de Tokio, en uso regular para los oficios; restaurada entre 1999 y 2007 por daños de humedad y en las vidrieras.',
       it: "Sede dell'arcidiocesi di Tokyo, in uso regolare per le funzioni; restaurata tra il 1999 e il 2007 per infiltrazioni d'acqua e per le vetrate.",
     },
-    detailRect: { x: 0.36, y: 0.15, w: 0.20, h: 0.55 },
     image: {
       commonsFile: "File:2018 St. Mary's Cathedral Tokyo 1.jpg",
       photographer: 'Kakidai',
@@ -1701,14 +1675,13 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Sede de China Media Group, la radiotelevisión estatal surgida en 2018 de la fusión de la CCTV con la Radio Nacional de China y China Radio International.',
       it: "Sede di China Media Group, l'emittente statale nata nel 2018 dalla fusione della CCTV con China National Radio e China Radio International.",
     },
-    detailRect: { x: 0.05, y: 0.55, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:CCTV Headquarters (Beijing, China) - Flickr.jpg',
       photographer: 'Kilian Evang',
       license: 'CC BY 2.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:CCTV_Headquarters_(Beijing,_China)_-_Flickr.jpg',
       width: 1600,
-      height: 1201,
+      height: 1200,
     },
     extraImages: [
       {

@@ -38,7 +38,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Residencia real; las estancias de aparato, la capilla, el teatro dieciochesco y el parque están abiertos al público.',
       it: 'Residenza reale; gli appartamenti di rappresentanza, la cappella, il teatro settecentesco e il parco sono aperti ai visitatori.',
     },
-    detailRect: { x: 0.36, y: 0.40, w: 0.28, h: 0.28 },
     image: {
       commonsFile: 'Drottningholm Palace (by Pudelek) 3.jpg',
       photographer: 'Pudelek',
@@ -92,7 +91,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Edificio municipal de recepciones y actos, abierto al público para exposiciones y conciertos.',
       it: 'Edificio municipale di rappresentanza ed eventi, aperto al pubblico per mostre e concerti.',
     },
-    detailRect: { x: 0.36, y: 0.38, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'Town hall in Vilnius 20180810.jpg',
       photographer: 'Suicasmo',
@@ -145,7 +143,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Casa de vecindad urbana; su fachada es uno de los puntos fijos de los itinerarios modernistas de Riga.',
       it: 'Casa d\'abitazione urbana; la sua facciata è uno dei punti fissi degli itinerari Art Nouveau di Riga.',
     },
-    detailRect: { x: 0.34, y: 0.30, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'Elizabetes ielā 10b 20120728-01.JPG',
       photographer: 'Hans A. Rosbach',
@@ -198,7 +195,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Guardería municipal, Museo del Jardín de Infancia y archivo de la Fundación Ebeneser.',
       it: 'Asilo comunale, Museo dell\'asilo infantile e archivio della Fondazione Ebeneser.',
     },
-    detailRect: { x: 0.36, y: 0.34, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Ebeneser House in Harju, Helsinki, Finland, 2021 - 02.jpg',
       photographer: 'Coen',
@@ -251,7 +247,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Casa museo propiedad de la familia Ahlström y gestionada por la Fundación Villa Mairea; visitable con guía.',
       it: 'Casa museo di proprietà della famiglia Ahlström e gestita dalla Fondazione Villa Mairea; visitabile con guida.',
     },
-    detailRect: { x: 0.38, y: 0.34, w: 0.26, h: 0.34 },
     image: {
       commonsFile: '4Y1A7841 Alvar Aalto, Finland (26710745140).jpg',
       photographer: 'Ninara from Helsinki, Finland',
@@ -305,7 +300,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Oficinas municipales y alojamiento; el patio y la sala de plenos están abiertos a los visitantes.',
       it: 'Uffici comunali e foresteria; la corte e l\'aula consiliare sono aperte ai visitatori.',
     },
-    detailRect: { x: 0.35, y: 0.38, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'Säynätsalon kunnantalo 2.jpg',
       photographer: 'Tiia Monto',
@@ -369,7 +363,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Propiedad del Hospital Universitario de Turku y ya sin uso hospitalario; desde 2014 el edificio principal lo gestiona la Fundación para la Rehabilitación de Niños y Jóvenes como centro privado de rehabilitación.',
       it: "Di proprietà dell'ospedale universitario di Turku e non più in uso ospedaliero; dal 2014 l'edificio principale è gestito dalla Fondazione per la riabilitazione di bambini e ragazzi come centro privato di riabilitazione.",
     },
-    detailRect: { x: 0.62, y: 0.28, w: 0.30, h: 0.40 },
     image: {
       commonsFile: 'Paimio Sanatorium2.jpg',
       photographer: 'Leon Liao',
@@ -433,7 +426,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Sede activa de congresos, conciertos y eventos; el edificio principal reabrió en enero de 2025 tras una renovación de tres años de su fachada de mármol.',
       it: "Sede attiva di congressi, concerti ed eventi; l'edificio principale ha riaperto nel gennaio 2025 dopo un rinnovo triennale della facciata in marmo.",
     },
-    detailRect: { x: 0.62, y: 0.32, w: 0.20, h: 0.34 },
     image: {
       commonsFile: 'Finlandia Hall east side, August 2017.jpg',
       photographer: 'Garrett A. Wollman',
@@ -497,7 +489,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Espacio privado para eventos; la sala fue restaurada y sigue en uso.',
       it: 'Spazio privato per eventi; la sala è stata restaurata ed è tuttora in uso.',
     },
-    detailRect: { x: 0.34, y: 0.40, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'Lillepaviljon 2023.jpg',
       photographer: 'Liblikuefekt',
@@ -561,7 +552,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo de la Iglesia de Suecia, abierta a los visitantes.',
       it: 'Chiesa parrocchiale attiva della Chiesa di Svezia, aperta ai visitatori.',
     },
-    detailRect: { x: 0.36, y: 0.40, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Lewerentz St Petri kyrka Klikppan.JPG',
       photographer: 'Boberger. Photo: Bengt Oberger',
@@ -614,7 +604,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo de la Iglesia Evangélica Luterana de Finlandia; también se usa para conciertos.',
       it: 'Chiesa parrocchiale attiva della Chiesa evangelica luterana di Finlandia; usata anche per concerti.',
     },
-    detailRect: { x: 0.36, y: 0.32, w: 0.28, h: 0.36 },
     image: {
       commonsFile: 'Kaleva Church 4.jpg',
       photographer: 'kallerna',
@@ -667,7 +656,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo de la Iglesia de Dinamarca.',
       it: 'Chiesa parrocchiale attiva della Chiesa di Danimarca.',
     },
-    detailRect: { x: 0.36, y: 0.40, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Bagsværd Kirke - Jørn Utzon - 1973-1976 - panoramio (1).jpg',
       photographer: 'Jens Cederskjold',
@@ -730,7 +718,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Sede de Opera Australia, la Orquesta Sinfónica de Sídney y la Sydney Theatre Company, y uno de los recintos escénicos más activos del mundo, con cerca de 1.800 funciones al año.',
       it: 'Sede di Opera Australia, della Sydney Symphony Orchestra e della Sydney Theatre Company, e una delle sale per spettacoli più attive al mondo, con circa 1.800 rappresentazioni l\'anno.',
     },
-    detailRect: { x: 0.33, y: 0.30, w: 0.20, h: 0.35 },
     image: {
       commonsFile: 'Sydney Opera House Sails.jpg',
       photographer: 'Roybb95~commonswiki',
@@ -792,7 +779,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Sede pública activa de exposiciones, talleres y eventos, gestionada como institución autónoma, que custodia el archivo Utzon.',
       it: 'Sede pubblica attiva per mostre, laboratori ed eventi, gestita come istituzione autonoma, che custodisce l\'archivio Utzon.',
     },
-    detailRect: { x: 0.32, y: 0.32, w: 0.28, h: 0.34 },
     image: {
       commonsFile: 'Utzon Center, Eastern side, Aalborg.jpg',
       photographer: 'Liberaler Humanist',
@@ -854,7 +840,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Teatro de ópera y plaza pública en cubierta; el edificio abre a diario y la cubierta es espacio público.',
       it: 'Teatro d\'opera e piazza pubblica in copertura; l\'edificio è aperto ogni giorno e il tetto è spazio pubblico.',
     },
-    detailRect: { x: 0.34, y: 0.42, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'Oslo Opera House 2.jpg',
       photographer: 'Góngora',
@@ -907,7 +892,6 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Sala de conciertos y centro de congresos, abierto a diario; el vestíbulo es un interior público.',
       it: 'Sala da concerto e centro congressi, aperto ogni giorno; il foyer è un interno pubblico.',
     },
-    detailRect: { x: 0.36, y: 0.38, w: 0.28, h: 0.30 },
     image: {
       commonsFile: '*Das Opern- und Konzerthaus in Reykjavik. 02.jpg',
       photographer: 'Holger Uwe Schmitt',

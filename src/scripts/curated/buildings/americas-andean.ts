@@ -51,7 +51,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Iglesia y convento franciscanos en activo; las catacumbas y la biblioteca histórica están abiertas al público.',
       it: 'Chiesa e convento francescani attivi; le catacombe e la biblioteca storica sono aperte al pubblico.',
     },
-    detailRect: { x: 0.35, y: 0.30, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'Iglesia de San Francisco, Lima, Perú, 2015-07-28, DD 70.jpg',
       photographer: 'Diego Delso',
@@ -103,14 +102,13 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Museo Casa Nacional de Moneda, con colecciones numismáticas y de arte colonial.',
       it: 'Museo Casa Nacional de Moneda, con collezioni numismatiche e di arte coloniale.',
     },
-    detailRect: { x: 0.40, y: 0.25, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Casa Nacional de la Moneda, Potosí.jpg',
       photographer: 'Azulazul5',
       license: 'CC BY-SA 4.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Casa_Nacional_de_la_Moneda,_Potos%C3%AD.jpg',
-      width: 1600,
-      height: 1200,
+      width: 1200,
+      height: 1600,
     },
     dossier: {
       en: 'Local officials in Potosí, led by governor Ventura Santelices y Venero, wanted simply to enlarge the sixteenth-century mint that already stood on the site; Madrid overruled them, and Salvador de Villa arrived from a career spent building mints in Mexico City and Lima to start again from the foundations. Work ran from 1759 to 1773 across a single block of 7,570 square metres, producing roughly 15,000 square metres of building arranged around five courtyards and some two hundred rooms in dressed stone, river cobble and fine brick — a scale meant to match the wealth the Cerro Rico had poured through Potosí for two centuries. Villa died on site on 21 January 1764, four years into construction; his pupil Luis Cabello carried the work forward before handing it to Jaime San Just in 1765. The finished mint cost 1,148,452 pesos. It anchors the historic centre of Potosí, inscribed by UNESCO as a World Heritage Site in 1987, and today houses the numismatic and colonial-art collections of the Casa Nacional de Moneda museum.',
@@ -165,7 +163,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Oficinas administrativas de la Oficina del Historiador de La Habana, tras su restauración a finales de los años noventa.',
       it: 'Uffici amministrativi dell’Ufficio dello Storico dell’Avana, dopo il restauro della fine degli anni Novanta.',
     },
-    detailRect: { x: 0.38, y: 0.05, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Edificio Bacardí, La Habana, Cuba.jpg',
       photographer: 'Scmresearcher',
@@ -218,7 +215,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Sigue siendo la sede en funciones de la Asamblea Legislativa de Puerto Rico.',
       it: 'È tuttora la sede in funzione dell’Assemblea Legislativa di Porto Rico.',
     },
-    detailRect: { x: 0.32, y: 0.20, w: 0.32, h: 0.28 },
     image: {
       commonsFile: 'El Capitolio de Puerto Rico.jpg',
       photographer: 'Nheitjan',
@@ -284,7 +280,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Restaurada en parte desde la década de 2000 y usada de forma intermitente para la enseñanza artística y actos culturales; declarada Monumento Nacional de Cuba en 2010.',
       it: 'Restaurata in parte dagli anni 2000 e utilizzata a intermittenza per l’insegnamento artistico ed eventi culturali; dichiarata Monumento Nazionale di Cuba nel 2010.',
     },
-    detailRect: { x: 0.30, y: 0.35, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'Loomis school plastic arts.jpg',
       photographer: 'John Loomis',
@@ -337,7 +332,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Sigue siendo el auditorio principal de la universidad, con capacidad para 2.700 personas en graduaciones, conciertos y actos públicos.',
       it: 'È tuttora l’auditorium principale dell’università, con una capienza fino a 2.700 posti per lauree, concerti ed eventi pubblici.',
     },
-    detailRect: { x: 0.30, y: 0.30, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'Aula Magna UCV Caracas Venezuela 28.09.2023 (1).jpg',
       photographer: 'Warairarepano&Guaicaipuro',
@@ -390,7 +384,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'En uso residencial continuo, con tres cuartas partes del solar reservadas a jardines y plazas públicas.',
       it: 'In uso residenziale continuativo, con tre quarti del lotto riservati a giardini e piazze pubbliche.',
     },
-    detailRect: { x: 0.32, y: 0.28, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'Bogotá Torres del Parque A & B.JPG',
       photographer: 'Felipe Restrepo Acosta',
@@ -453,7 +446,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Sigue siendo un coliseo deportivo activo, usado también para conciertos, bajo la Secretaría de Deporte de la ciudad.',
       it: 'È tuttora un palazzetto sportivo attivo, utilizzato anche per concerti, sotto la Segreteria dello Sport della città.',
     },
-    detailRect: { x: 0.30, y: 0.35, w: 0.28, h: 0.28 },
     image: {
       commonsFile: 'Coliseo El Pueblo - Cali.JPG',
       photographer: 'CalinkaPF',
@@ -506,7 +498,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Museo casa-histórica y sitio patrimonial nacional, con salas de época restauradas, talleres artesanales y un restaurante en el jardín.',
       it: 'Museo-casa storico e sito patrimoniale nazionale, con sale d’epoca restaurate, botteghe artigiane e un ristorante in giardino.',
     },
-    detailRect: { x: 0.32, y: 0.34, w: 0.3, h: 0.3 },
     image: {
       commonsFile: 'Devon House in Kingson 2000.jpg',
       photographer: 'David Amsler',
@@ -559,7 +550,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Sede del Parlamento de Trinidad y Tobago.',
       it: 'Sede del Parlamento di Trinidad e Tobago.',
     },
-    detailRect: { x: 0.15, y: 0.25, w: 0.3, h: 0.35 },
     image: {
       commonsFile: 'Red House of Trinidad and Tobago.jpg',
       photographer: 'David Stanley',
@@ -621,7 +611,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Museo, centro de documentación y biblioteca en activo sobre el periodo de violencia política del Perú.',
       it: 'Museo attivo, centro di documentazione e biblioteca sul periodo di violenza politica del Perù.',
     },
-    detailRect: { x: 0.30, y: 0.35, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'Fachada del museo LUM (Lugar de la Memoria, la Tolerancia y la Inclusión Social).jpg',
       photographer: 'Stephany CH',
@@ -673,7 +662,6 @@ export const AMERICAS_ANDEAN_BUILDINGS: Building[] = [
       es: 'Museo arqueológico en activo junto a la pirámide de Huaca Cao Viejo.',
       it: 'Museo archeologico attivo accanto alla piramide di Huaca Cao Viejo.',
     },
-    detailRect: { x: 0.28, y: 0.35, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'Museo Cao building.jpg',
       photographer: 'Jorge Gobbi',

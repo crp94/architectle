@@ -36,7 +36,6 @@ export const WESTASIA_BUILDINGS: Building[] = [
       es: 'Mezquita congregacional en uso; las antiguas madrazas del complejo albergan museos.',
       it: 'Moschea congregazionale in uso; le antiche madrase del complesso ospitano musei.',
     },
-    detailRect: { x: 0.34, y: 0.26, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'Selimiye Mosque 026.jpg',
       photographer: 'Dosseman',
@@ -109,7 +108,6 @@ export const WESTASIA_BUILDINGS: Building[] = [
       es: 'Beit Beirut, museo municipal y centro cultural urbano dedicado a la historia de la ciudad.',
       it: 'Beit Beirut, museo municipale e centro culturale urbano dedicato alla storia della città.',
     },
-    detailRect: { x: 0.15, y: 0.24, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'Beit Beirut 2019.jpg',
       photographer: 'Onceinawhile',
@@ -186,7 +184,6 @@ export const WESTASIA_BUILDINGS: Building[] = [
       es: 'Tumba de Atatürk, museo de la guerra de independencia turca y escenario de las ceremonias de Estado.',
       it: 'Tomba di Atatürk, museo della guerra d’indipendenza turca e sede delle cerimonie di Stato.',
     },
-    detailRect: { x: 0.30, y: 0.13, w: 0.30, h: 0.34 },
     image: {
       commonsFile: 'Anıtkabir, Ankara, Turquía, 2024-10-03, DD 02.jpg',
       photographer: 'Diego Delso',
@@ -275,7 +272,6 @@ export const WESTASIA_BUILDINGS: Building[] = [
       es: 'Sede central del Bank of Georgia.',
       it: 'Sede centrale della Bank of Georgia.',
     },
-    detailRect: { x: 0.44, y: 0.26, w: 0.32, h: 0.30 },
     image: {
       commonsFile: 'Bank-of-georgia-hq.jpg',
       photographer: 'TheadoreTwombly',
@@ -332,7 +328,6 @@ export const WESTASIA_BUILDINGS: Building[] = [
       es: 'Torre de emisión de televisión y radio con miradores públicos y restaurante.',
       it: 'Torre di trasmissione televisiva e radiofonica con terrazze panoramiche pubbliche e ristorante.',
     },
-    detailRect: { x: 0.40, y: 0.36, w: 0.24, h: 0.24 },
     image: {
       commonsFile: 'Camlica Tower.jpg',
       photographer: 'Korybiko',
@@ -402,7 +397,6 @@ export const WESTASIA_BUILDINGS: Building[] = [
     // rendered file page (Dursun Sülük, CC BY-SA 4.0). Rect reasoned to sit
     // over the dome/pier junction at the building's centre; re-crop and
     // confirm before this ships.
-    detailRect: { x: 0.32, y: 0.28, w: 0.32, h: 0.32 },
     image: {
       commonsFile: 'File:Süleymaniye Camii 2022.jpg',
       photographer: 'Dursun Sülük',
@@ -475,7 +469,6 @@ export const WESTASIA_BUILDINGS: Building[] = [
     // the lone minaret, and the Bosphorus behind — pixel-cropped and
     // confirmed this session. detailRect sits over the drum/window-tier
     // junction and the cascading semi-domes, genuinely diagnostic.
-    detailRect: { x: 0.0, y: 0.35, w: 0.32, h: 0.32 },
     image: {
       commonsFile: 'File:Mihrimah Sultan Mosque Uskudar 0466.jpg',
       photographer: 'Dosseman',

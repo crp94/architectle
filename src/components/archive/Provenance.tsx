@@ -1,25 +1,24 @@
-import type { Building } from '@/types/building';
-import type { Locale } from '@/lib/i18n';
+import type { ImageRecord } from '@/types/common';
+import { t, type Locale } from '@/lib/i18n';
 import { theme } from '@/lib/theme';
-import { provenanceLine } from '@/lib/facts';
+import { licenseUrl } from '@/lib/facts';
+
+type CreditedImage = Pick<ImageRecord, 'photographer' | 'license' | 'sourceUrl'>;
 
 /**
- * One line carrying the building's full provenance: Wikidata id (or its
- * documented absence), Commons file, photographer and licence — the same
- * `provenanceLine` the reveal shows, so every archive page and the reveal
- * make the same sourcing claim about the same photograph. This single line
- * is deliberately both "the provenance block" and "the licensed image
- * credit" the e2e spec checks for: photographer and licence are always
- * present in the same string as the Wikidata/Commons reference.
+ * A photo's credit as its licence asks for it: who took it, a link to the
+ * original, a link to the licence, and that it was changed. Safe only after
+ * a round is over, since the link names the building.
  */
-export function Provenance({ building, locale }: { building: Building; locale: Locale }) {
+export function PhotoCredit({ image, locale }: { image: CreditedImage; locale: Locale }) {
+  const deed = licenseUrl(image.license);
   return (
-    <p
-      data-testid="archive-provenance"
-      className="text-xs opacity-70"
-      style={{ fontFamily: theme.type.mono }}
-    >
-      {provenanceLine(building, locale)}
+    <p data-testid="archive-provenance" className="text-xs text-ink/70" style={{ fontFamily: theme.type.ui }}>
+      {t(locale, 'provenancePhotographerLabel')}: {image.photographer},{' '}
+      <a href={image.sourceUrl} className="underline">Wikimedia Commons</a>.{' '}
+      {t(locale, 'provenanceLicenseLabel')}:{' '}
+      {deed ? <a href={deed} rel="license" className="underline">{image.license}</a> : t(locale, 'licensePublicDomain')}.{' '}
+      {t(locale, 'provenanceModified')}
     </p>
   );
 }

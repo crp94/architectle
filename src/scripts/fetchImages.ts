@@ -30,7 +30,7 @@ import { CURATED_BUILDINGS } from './curated';
 // anonymous/default UA gets rejected or rate-limited harder. Names only the
 // project, not an individual, matching the convention already established
 // in seedCandidates.ts.
-const USER_AGENT = 'Architectle/1.0 (https://github.com/crp94/architectle) '
+export const USER_AGENT = 'Architectle/1.0 (https://github.com/crp94/architectle) '
   + '- educational architecture guessing game image pipeline';
 
 const BUILDINGS_DIR_REL = 'src/scripts/curated/buildings';
@@ -100,7 +100,7 @@ function sleep(ms: number): Promise<void> {
   });
 }
 
-async function fetchOriginal(url: string): Promise<Buffer> {
+export async function fetchOriginal(url: string): Promise<Buffer> {
   let lastError: unknown;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
     try {

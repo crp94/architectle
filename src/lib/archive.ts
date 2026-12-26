@@ -34,17 +34,17 @@ export function buildingsByMovement(movementId: MovementId): Building[] {
   );
 }
 
-/** Other architects sharing any of this architect's movements — the
- * "contemporaries" cross-link from an architect page. Excludes the
- * architect themselves; 'unaffiliated' architects have none. */
+/** Architects who shared a movement with this one while both were working.
+ * Architects without a movement label have none: sharing a period alone
+ * would list half the archive. */
 export function contemporariesOf(architect: Architect): Architect[] {
   if (architect.movements === 'unaffiliated') return [];
   const movementIds = new Set(architect.movements.map((m) => m.id));
-  return ARCHITECTS.filter((a) => {
-    if (a.id === architect.id) return false;
-    if (a.movements === 'unaffiliated') return false;
-    return a.movements.some((m) => movementIds.has(m.id));
-  });
+  return ARCHITECTS.filter((a) => a.id !== architect.id
+    && a.movements !== 'unaffiliated'
+    && a.movements.some((m) => movementIds.has(m.id))
+    && a.floruit.start <= architect.floruit.end
+    && architect.floruit.start <= a.floruit.end);
 }
 
 /** Every movement id actually referenced by at least one architect in the

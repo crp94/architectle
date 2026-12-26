@@ -1,10 +1,6 @@
 import type { Architect } from '@/types/architect';
 
 // Eastern Asia slice (Japan, China, South Korea, Taiwan, Hong Kong, Mongolia).
-//
-// `workRegions` and `workCentroid` are intentionally left empty here:
-// buildCuratedPool derives both from each architect's buildings and discards
-// whatever these fields contain.
 export const ASIA_ARCHITECTS: Architect[] = [
   {
     id: 'jeong-yak-yong',
@@ -16,8 +12,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     died: 1836,
     floruit: { start: 1794, end: 1796, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'infrastructure',
     signatureMaterial: 'brick',
     portrait: {
@@ -47,8 +41,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
       { id: 'beaux-arts', primary: true },
       { id: 'neoclassicism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'stone',
     portrait: {
@@ -75,8 +67,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     died: 1929,
     floruit: { start: 1923, end: 1931, override: false },
     movements: [{ id: 'beaux-arts', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -108,8 +98,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
       { id: 'brutalism', primary: true },
       { id: 'metabolism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -151,8 +139,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     died: 2007,
     floruit: { start: 1962, end: 2007, override: false },
     movements: [{ id: 'metabolism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -182,8 +168,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1979, end: 2008, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -216,8 +200,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1991, end: 2026, override: false },
     movements: [{ id: 'minimalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -253,8 +235,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
       { id: 'critical-regionalism', primary: true },
       { id: 'sustainable-architecture', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'mixed',
     portrait: {
@@ -295,8 +275,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     died: 1646,
     floruit: { start: 1596, end: 1639, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'timber',
     portrait: {
@@ -326,8 +304,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
       { id: 'critical-regionalism', primary: true },
       { id: 'brutalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -379,8 +355,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     // Regionalism" essays) is the standard citation for this label — Ando
     // himself has neither adopted nor objected to the term.
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -421,8 +395,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     // practising an "ever-evolving," "nonspecific" architecture rather than
     // a school. Left unaffiliated rather than mis-filed under Metabolism.
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -458,8 +430,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1995, end: 2026, override: false },
     movements: [{ id: 'minimalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -496,8 +466,6 @@ export const ASIA_ARCHITECTS: Architect[] = [
       { id: 'critical-regionalism', primary: true },
       { id: 'sustainable-architecture', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'mixed',
     portrait: {

@@ -57,3 +57,8 @@ reports/
 # curator scratch scripts (Wikipedia/Wikidata/Commons research helpers) —
 # benign, per-agent, never shipped data
 .curation-scratch/
+
+# game photos and share images copied/rendered at build time
+public/p/
+public/og/
+public/t/

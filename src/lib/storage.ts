@@ -7,6 +7,8 @@ const STORAGE_KEY = 'architectle:v1';
 // zero every morning. Keeping stats under their own key means they survive
 // past the daily round that produced them.
 const STATS_KEY = 'architectle:v1:stats';
+// Finished dailies and every past puzzle opened, by puzzle number.
+const HISTORY_KEY = 'architectle:v1:history';
 
 /**
  * One finished (or in-progress) daily round. Deliberately carries ONLY
@@ -26,6 +28,8 @@ export type GameState = {
   guesses: string[];
   solved: boolean;
   finished: boolean;
+  /** What the player spent their looks on. Absent from older saves. */
+  looks?: string[];
 };
 
 /**
@@ -47,6 +51,9 @@ export type Stats = {
    * a first-ever win) starts a fresh streak of 1.
    */
   lastWinPuzzle: number | null;
+  /** The newest puzzle already counted, so no puzzle is ever counted twice.
+   * Absent from records saved before it existed. */
+  lastPlayedPuzzle?: number;
 };
 
 function isGameState(value: unknown): value is GameState {
@@ -119,6 +126,12 @@ export function defaultStats(): Stats {
 export function nextStats(prev: Stats, solved: boolean, guessesUsed: number, puzzleNum: number): Stats {
   const distribution = [...prev.distribution];
   if (solved) distribution[guessesUsed - 1] = (distribution[guessesUsed - 1] ?? 0) + 1;
+  // A round left open overnight can finish after a newer one. It counts, but
+  // says nothing about the current run of days.
+  const newest = Math.max(prev.lastPlayedPuzzle ?? 0, prev.lastWinPuzzle ?? 0);
+  if (puzzleNum < newest) {
+    return { ...prev, played: prev.played + 1, wins: prev.wins + (solved ? 1 : 0), distribution };
+  }
   const streak = solved
     ? (prev.lastWinPuzzle === puzzleNum - 1 ? prev.streak + 1 : 1)
     : 0;
@@ -129,7 +142,21 @@ export function nextStats(prev: Stats, solved: boolean, guessesUsed: number, puz
     maxStreak: Math.max(prev.maxStreak, streak),
     distribution,
     lastWinPuzzle: solved ? puzzleNum : prev.lastWinPuzzle,
+    lastPlayedPuzzle: puzzleNum,
   };
+}
+
+/**
+ * Counts one finished daily round. Reads the record from storage rather
+ * than trusting a copy held in memory, so a tab opened yesterday can neither
+ * overwrite newer results nor count the same puzzle again.
+ */
+export function recordResult(puzzleNum: number, solved: boolean, guessesUsed: number): Stats {
+  const prev = loadStats();
+  if (prev.lastPlayedPuzzle === puzzleNum) return prev;
+  const next = nextStats(prev, solved, guessesUsed, puzzleNum);
+  saveStats(next);
+  return next;
 }
 
 /**
@@ -199,39 +226,49 @@ export function saveStats(stats: Stats): void {
   }
 }
 
-/**
- * Loads today's saved game state. Every localStorage access is wrapped: a
- * throw (private browsing, blocked site data) or malformed/stale content all
- * degrade to `null` rather than crashing the game.
- */
-export function loadState(): GameState | null {
-  let raw: string | null;
+function readState(): GameState | null {
   try {
-    raw = localStorage.getItem(STORAGE_KEY);
+    const parsed: unknown = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null');
+    return isGameState(parsed) ? parsed : null;
   } catch {
     return null;
   }
-  if (raw === null) return null;
-
-  let parsed: unknown;
-  try {
-    parsed = JSON.parse(raw);
-  } catch {
-    return null;
-  }
-
-  if (!isGameState(parsed)) return null;
-  if (parsed.puzzleNumber !== puzzleNumber(new Date())) return null;
-
-  return parsed;
 }
 
-/** Persists the game state. Swallows any throw from a blocked or full store. */
+/**
+ * Loads the saved round for `puzzle`. Blocked storage and malformed or
+ * stale content all degrade to `null` rather than crashing the game.
+ */
+export function loadState(puzzle: number = puzzleNumber(new Date())): GameState | null {
+  const saved = readState();
+  return saved?.puzzleNumber === puzzle ? saved : null;
+}
+
+/** Persists the round, unless a newer puzzle's round is already saved. */
 export function saveState(s: GameState): void {
+  if ((readState()?.puzzleNumber ?? 0) > s.puzzleNumber) return;
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
   } catch {
     // Storage is unavailable or full; the round simply won't resume/persist.
+  }
+}
+
+/** Every past round on record, by puzzle number. Damaged entries are dropped. */
+export function loadHistory(): Record<string, GameState> {
+  try {
+    const parsed: unknown = JSON.parse(localStorage.getItem(HISTORY_KEY) ?? '{}');
+    return Object.fromEntries(Object.entries(parsed ?? {}).filter((e): e is [string, GameState] => isGameState(e[1])));
+  } catch {
+    return {};
+  }
+}
+
+export function saveToHistory(s: GameState): void {
+  try {
+    localStorage.setItem(HISTORY_KEY, JSON.stringify({ ...loadHistory(), [s.puzzleNumber]: s }));
+  } catch {
+    // Storage is unavailable or full; the list just won't show this result.
   }
 }
 

@@ -1,8 +1,8 @@
 import type { Architect } from '@/types/architect';
+import type { GameArchitect } from '@/types/game';
 
-// A single valid, minimal Architect for axis tests. Task 6 owns this file;
-// the coherent-pool factory in tests/fixtures/pool.ts belongs to Task 3.
-export function architect(patch: Partial<Architect> = {}): Architect {
+// A minimal architect for the axis tests.
+export function architect(patch: Partial<Architect & GameArchitect> = {}): Architect & GameArchitect {
   return {
     id: 'base-architect',
     wikidataId: 'Q0',
@@ -13,8 +13,6 @@ export function architect(patch: Partial<Architect> = {}): Architect {
     died: 1990,
     floruit: { start: 1950, end: 1980, override: false },
     movements: 'unaffiliated',
-    workRegions: ['Western Europe'],
-    workCentroid: { lat: 48, lon: 2 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: { en: '', es: '', it: '' },
@@ -22,6 +20,7 @@ export function architect(patch: Partial<Architect> = {}): Architect {
     tier: 'canon',
     context: null,
     sources: [],
+    bases: [{ city: 'Paris', countryCode: 'FR' }],
     ...patch,
   };
 }

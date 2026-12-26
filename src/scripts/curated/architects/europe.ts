@@ -8,10 +8,6 @@ import type { Architect } from '@/types/architect';
 // case; Palladio carries `override: true` because La Rotonda was finished
 // twenty-five years after his death and would otherwise fail floruit-consistent.
 //
-// `workRegions` and `workCentroid` are deliberately left empty here:
-// buildCuratedPool derives both from the architect's buildings and discards
-// whatever this file supplies.
-//
 // Fix round (post-review): added `enric-miralles` and `enrique-sobejano` so
 // Igualada and C3A can carry their real co-authors via the `coArchitects`
 // field (display-only; `architectId` is unchanged and remains the answer
@@ -30,8 +26,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     // died, not a claim he was still working. See pazzi-chapel's dossier.
     floruit: { start: 1419, end: 1478, override: true },
     movements: [{ id: 'renaissance', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -67,8 +61,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
       { id: 'renaissance', primary: true },
       { id: 'palladianism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'brick',
     portrait: {
@@ -94,8 +86,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: 1592,
     floruit: { start: 1566, end: 1586, override: false },
     movements: [{ id: 'mannerism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -129,8 +119,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     // start date.
     floruit: { start: 1883, end: 1926, override: true },
     movements: [{ id: 'art-nouveau', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -160,8 +148,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
       { id: 'functionalism', primary: true },
       { id: 'international-style', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -197,8 +183,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: 1891,
     floruit: { start: 1839, end: 1891, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -224,8 +208,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1958, end: 2025, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -251,8 +233,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1965, end: 2025, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {
@@ -281,8 +261,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
       { id: 'organic-architecture', primary: true },
       { id: 'brutalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'concrete',
     portrait: {
@@ -308,8 +286,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1986, end: 2025, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -344,8 +320,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     // only completed posthumously.
     floruit: { start: 1992, end: 2000, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -371,8 +345,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1990, end: 2025, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -405,8 +377,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1990, end: 2025, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -432,8 +402,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1996, end: 2025, override: false },
     movements: [{ id: 'neo-futurism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -466,8 +434,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1971, end: 2026, override: false },
     movements: [{ id: 'high-tech', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -501,8 +467,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     // still building. See each building's dossier.
     floruit: { start: 1520, end: 1655, override: true },
     movements: [{ id: 'renaissance', primary: true }, { id: 'mannerism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -536,8 +500,6 @@ export const EUROPE_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1984, end: 2016, override: false },
     movements: [{ id: 'neo-futurism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'infrastructure',
     signatureMaterial: 'concrete',
     portrait: {

@@ -21,8 +21,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1570, end: 1582, override: false },
     movements: [{ id: 'earthen-vernacular', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'earth',
     portrait: {
@@ -58,8 +56,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1776, end: 1786, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'mixed',
     portrait: {
@@ -101,8 +97,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: 1862,
     floruit: { start: 1824, end: 1846, override: false },
     movements: [{ id: 'earthen-vernacular', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'earth',
     portrait: {
@@ -138,8 +132,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1891, end: 1894, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -187,8 +179,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1906, end: 1907, override: false },
     movements: [{ id: 'earthen-vernacular', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'earth',
     portrait: {
@@ -233,8 +223,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
       { id: 'tropical-modernism', primary: true },
       { id: 'international-style', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -273,8 +261,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
       { id: 'tropical-modernism', primary: true },
       { id: 'international-style', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -310,8 +296,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1967, end: 1993, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -347,8 +331,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 2016, end: 2023, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'concrete',
     portrait: {
@@ -384,8 +366,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1421, end: 1421, override: false },
     movements: [{ id: 'earthen-vernacular', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'earth',
     portrait: {
@@ -427,8 +407,6 @@ export const AFRICA_WEST_ARCHITECTS: Architect[] = [
     died: 1518,
     floruit: { start: 1481, end: 1482, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {

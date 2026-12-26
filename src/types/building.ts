@@ -1,5 +1,5 @@
 import type {
-  ContextBlock, ImageRecord, LocalizedString, Material, Rect, Source, Tier, Typology,
+  ContextBlock, ImageRecord, LocalizedString, Material, Source, Tier, Typology,
 } from './common';
 
 export type HeritageStatus = 'unesco' | 'national' | 'regional' | 'none';
@@ -25,12 +25,8 @@ export type Building = {
   // Orhan Arda on Anıtkabir) don't force sole authorship onto a building
   // that had more than one author.
   //
-  // Display-only: this field is NOT part of the game's answer key. The game
-  // asks the player to name one architect, and `architectId` alone is that
-  // answer — nothing in src/lib/axes/, src/lib/daily.ts, or any comparison/
-  // selection code may read `coArchitects`. It exists purely for the
-  // post-game reveal and archive pages, so a co-credited architect can be
-  // shown and correctly attributed without becoming a guessable target.
+  // Naming any of them wins the round (`isCorrect` in src/lib/game.ts).
+  // Guesses are still compared with `architectId`.
   coArchitects?: string[];
   location: { city: string; countryCode: string; lat: number; lon: number };
   inception: number;
@@ -42,7 +38,6 @@ export type Building = {
   program: LocalizedString;
   heritage: HeritageStatus | null;
   currentUse: LocalizedString | null;
-  detailRect: Rect;
   image: ImageRecord;
   // 0-2 additional hand-picked angles of the same building (design spec §6),
   // populated only for featured buildings. Optional and capped at 2 —

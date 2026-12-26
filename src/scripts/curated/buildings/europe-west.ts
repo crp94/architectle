@@ -45,7 +45,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Museo y centro cultural gestionado por el departamento del Doubs, con jardines y una exposición permanente de los dibujos de Ledoux.',
       it: 'Museo e centro culturale gestito dal dipartimento del Doubs, con giardini e un\'esposizione permanente dei disegni di Ledoux.',
     },
-    detailRect: { x: 0.34, y: 0.30, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'File:Saline royale d\'Arc-et-Senans 2 (Maison du Directeur).jpg',
       photographer: 'Einaz80',
@@ -98,7 +97,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'De propiedad privada y abierto al público, con las salas de aparato, las cocinas y los jardines de Le Nôtre visitables.',
       it: 'Di proprietà privata e aperto al pubblico, con le sale di rappresentanza, le cucine e i giardini di Le Nôtre visitabili.',
     },
-    detailRect: { x: 0.36, y: 0.30, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'File:0 Maincy - Château de Vaux-le-Vicomte (2).JPG',
       photographer: 'Jean-Pol GRANDMONT',
@@ -162,7 +160,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'En manos privadas y usada como oficinas; el interior no suele estar abierto y el edificio se visita desde la calle.',
       it: 'In mani private e adibito a uffici; l\'interno non è di norma accessibile e l\'edificio si visita dalla strada.',
     },
-    detailRect: { x: 0.24, y: 0.32, w: 0.48, h: 0.24 },
     image: {
       commonsFile: 'File:Victor Horta Hotel Tassel.JPG',
       photographer: 'Karl Stas',
@@ -225,7 +222,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'En manos privadas y usada como oficinas; no suele estar abierta al público.',
       it: "In mani private e adibita a uffici; di norma non è aperta al pubblico.",
     },
-    detailRect: { x: 0.08, y: 0.15, w: 0.55, h: 0.14 },
     image: {
       commonsFile: 'Belgique - Bruxelles - Hôtel Van Eetvelde - 01.jpg',
       photographer: 'EmDee',
@@ -298,7 +294,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'El Museo Horta, dedicado a Victor Horta y su obra; una restauración de 2013 recibió el Premio de la Unión Europea de Patrimonio Cultural en 2014.',
       it: "Il Museo Horta, dedicato a Victor Horta e alla sua opera; un restauro del 2013 ha vinto il Premio dell'Unione Europea per il patrimonio culturale nel 2014.",
     },
-    detailRect: { x: 0.08, y: 0.14, w: 0.42, h: 0.22 },
     image: {
       commonsFile: 'Hortamuseum.tif',
       photographer: 'Paul Louis',
@@ -361,7 +356,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Casa museo gestionada por el Centraal Museum de Utrecht, visitable con visita guiada y hora concertada.',
       it: 'Casa museo gestita dal Centraal Museum di Utrecht, visitabile con visita guidata a orario.',
     },
-    detailRect: { x: 0.33, y: 0.28, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'File:Exterieur overzicht zuidwest- en zuidoostgevel - Utrecht - 20322899 - RCE.jpg',
       photographer: 'A. J. van der Wal',
@@ -415,7 +409,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Rehabilitada desde el año 2000 bajo la dirección de Wessel de Jonge como oficinas, estudios, centro de trabajo compartido y espacio para eventos.',
       it: 'Riconvertita dal 2000 sotto la direzione di Wessel de Jonge in uffici, studi, spazio di coworking e sede per eventi.',
     },
-    detailRect: { x: 0.30, y: 0.30, w: 0.32, h: 0.32 },
     image: {
       commonsFile: 'File:Rotterdam van nelle fabriek.jpg',
       photographer: 'F.Eveleens',
@@ -481,7 +474,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Ya no es orfanato: tras una amenaza de derribo y una restauración alberga oficinas y una escuela de diseño, y está declarado monumento nacional.',
       it: 'Non è più orfanotrofio: dopo una minaccia di demolizione e un restauro ospita uffici e una scuola di design, ed è monumento nazionale vincolato.',
     },
-    detailRect: { x: 0.32, y: 0.36, w: 0.32, h: 0.30 },
     image: {
       commonsFile: 'File:Overzicht - Amsterdam - 20355871 - RCE.jpg',
       photographer: 'Gerard Dukker',
@@ -534,7 +526,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Desalojado por Centraal Beheer en 2013 y, tras su declaración como monumento nacional, en proceso de reconversión en viviendas y usos mixtos.',
       it: 'Lasciato libero da Centraal Beheer nel 2013 e, dopo il vincolo come monumento nazionale, in corso di riconversione in alloggi e usi misti.',
     },
-    detailRect: { x: 0.34, y: 0.32, w: 0.32, h: 0.32 },
     image: {
       commonsFile: 'File:Centraal Beheer, Hertzberger (1).jpg',
       photographer: 'Apdency',
@@ -587,7 +578,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Sigue siendo vivienda de alquiler; monumento municipal incorporado al registro nacional en septiembre de 2025.',
       it: 'Tuttora alloggi in affitto; monumento comunale iscritto nel registro nazionale nel settembre 2025.',
     },
-    detailRect: { x: 0.30, y: 0.32, w: 0.34, h: 0.32 },
     image: {
       commonsFile: 'File:De Kasbah, Hengelo (6921528471).jpg',
       photographer: 'Archangel12',
@@ -640,7 +630,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Sigue siendo vivienda social, renovada a partir de 1988, con un bloque comercial, una residencia de mayores y una central térmica de barrio en el recinto.',
       it: 'Tuttora edilizia sociale, rinnovata a partire dal 1988, con un blocco commerciale, una casa per anziani e una centrale termica di quartiere nell\'area.',
     },
-    detailRect: { x: 0.32, y: 0.28, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'File:Hoogbouw op \'t Kiel , arch. Renaat Braem - 375630 - onroerenderfgoed.jpg',
       photographer: 'Vandevorst, Kris',
@@ -693,7 +682,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Museo provincial de Limburgo, de nuevo reformado y ampliado por Dekkers a partir de 2021.',
       it: 'Museo provinciale del Limburgo, nuovamente rimaneggiato e ampliato da Dekkers a partire dal 2021.',
     },
-    detailRect: { x: 0.34, y: 0.34, w: 0.32, h: 0.30 },
     image: {
       commonsFile: 'File:Limburgs-Museum-Venlo-October-2024.jpg',
       photographer: 'Acediscovery',
@@ -749,7 +737,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Auditorio y centro de artes de la ciudad, con cafetería y espacio expositivo en la torre linterna.',
       it: 'Auditorio e centro d\'arte della città, con caffè e spazio espositivo nella torre lanterna.',
     },
-    detailRect: { x: 0.34, y: 0.30, w: 0.32, h: 0.32 },
     image: {
       commonsFile: 'File:Brugge Concertgebouw R02.jpg',
       photographer: 'Marc Ryckaert',
@@ -802,7 +789,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Acceso y salas principales del museo, con la gran maqueta de la rada de Texel.',
       it: 'Ingresso e sale principali del museo, con il grande plastico della rada di Texel.',
     },
-    detailRect: { x: 0.32, y: 0.32, w: 0.34, h: 0.32 },
     image: {
       commonsFile: 'File:Kaap Skil.jpg',
       photographer: 'wim goedhart',
@@ -865,7 +851,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Gestionada como torre mirador de pago y mástil de radiodifusión por la Société d\'Exploitation de la Tour Eiffel, en nombre de la ciudad de París, propietaria del monumento.',
       it: 'Gestita come torre panoramica a pagamento e antenna di radiodiffusione dalla Société d\'Exploitation de la Tour Eiffel, per conto della città di Parigi, che ne è proprietaria.',
     },
-    detailRect: { x: 0.35, y: 0.50, w: 0.30, h: 0.20 },
     image: {
       commonsFile: 'Tour Eiffel Wikimedia Commons.jpg',
       photographer: 'Benh Lieu Song',
@@ -928,7 +913,6 @@ export const EUROPE_WEST_BUILDINGS: Building[] = [
       es: 'Todavía lleva tráfico ferroviario de pasajeros ocasional a través del desfiladero, bajo un límite de velocidad reducido y permanente impuesto tras hallarse grietas en un pilar de cimentación en 2009.',
       it: 'Porta ancora traffico ferroviario passeggeri occasionale attraverso la gola, con un limite di velocità ridotto e permanente imposto dopo il ritrovamento di crepe in un pilastro di fondazione nel 2009.',
     },
-    detailRect: { x: 0.45, y: 0.20, w: 0.30, h: 0.35 },
     image: {
       commonsFile: 'The Garabit Viaduct, France - 48050191718.jpg',
       photographer: 'kitmasterbloke',

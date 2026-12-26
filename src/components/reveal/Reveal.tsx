@@ -1,364 +1,169 @@
 'use client';
 
-import { useState } from 'react';
-import Image from 'next/image';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
-import type { Building } from '@/types/building';
-import type { Architect } from '@/types/architect';
-import type { Comparison } from '@/lib/axes';
+import type { GameArchitect, GameBuilding, GameDossier } from '@/types/game';
 import type { Stats } from '@/lib/storage';
 import { t, type Locale } from '@/lib/i18n';
+import { localeHref } from '@/lib/locale';
 import { theme } from '@/lib/theme';
+import { photoSrc } from '@/lib/game';
+import { loadDossier } from '@/lib/dossiers';
+import type { Look } from '@/lib/looks';
 import { shareText } from '@/lib/share';
-import { displayPuzzleNumber } from '@/lib/daily';
-import {
-  architectMovementLabel, architectSpan, buildFacts, provenanceLine, statsSummary,
-} from '@/lib/facts';
-import { GalleryFrame } from '@/components/ui/GalleryFrame';
+import { architectMovementLabel, architectSpan, buildFacts } from '@/lib/facts';
 import { SpecimenLabel } from '@/components/ui/SpecimenLabel';
 import { SectionRule } from '@/components/ui/SectionRule';
 import { ImageGallery } from '@/components/archive/ImageGallery';
+import { Sources } from '@/components/archive/Sources';
+import { GuessTable, type GuessEntry } from '@/components/game/GuessTable';
+import { AnnotatedPhoto } from './AnnotatedPhoto';
+import { ShareActions } from './ShareActions';
+import { StatsPanel } from './StatsPanel';
 
 const MAX_GUESSES = 6;
 
 export type RevealProps = {
-  building: Building;
-  architect: Architect;
+  building: GameBuilding;
+  architect: GameArchitect;
   solved: boolean;
-  guessesUsed: number | null;
-  comparisons: Comparison[];
-  locale?: Locale;
-  /**
-   * The daily round's up-to-date persistent stats (src/lib/storage.ts's
-   * `Stats` — played/wins/streak/maxStreak/distribution, kept independently
-   * of any single day's `GameState`). Omit entirely for unlimited-mode
-   * rounds, which never track daily stats at all: the stats block (and the
-   * share text's streak line, which reads `stats.streak`) only renders when
-   * this is provided, rather than showing a misleading all-zero block for a
-   * mode with no real streak.
-   */
-  stats?: Stats;
-  unlimitedHref?: string;
+  guesses: GuessEntry[];
+  looks: Look[];
+  locale: Locale;
+  /** The daily puzzle's number; null for rounds that are not a daily. */
+  puzzle: number | null;
+  /** Null for rounds that do not count towards the daily statistics. */
+  stats: Stats | null;
   onPlayAgain?: () => void;
-  mode?: 'daily' | 'unlimited';
+  /** The themed set this round was dealt from. */
+  theme?: { id: string; name: string };
+  /** Where to go next, when not to unlimited. */
+  next?: { path: string; label: string };
 };
 
-/**
- * The post-game reveal (design spec §4.6 / v2 refocus §5): the full
- * photograph as a gallery print, an optional row of extra hand-picked
- * angles below it, a specimen-label fact strip, the trilingual dossier set
- * in the serif at a readable measure, an optional `ContextBlock` and a
- * quiet mono provenance line with the share button. Keeps the Task 11 prop
- * signature and the `data-testid="reveal"` root / `"reveal-message"` node
- * that `<GameBoard />` and its test suite depend on.
- */
-// Which of the two clipboard-writing buttons last resolved, and how
-// (codereview findings #4/#10): the two separate `shareCopied`/`copyCopied`
-// booleans, and their duplicated "did the write throw?" guard blocks, are
-// collapsed into one state driven by a single shared helper below.
-type CopyState = 'share' | 'copy' | 'failed-share' | 'failed-copy' | null;
+const BUTTON = 'inline-block bg-ink px-5 py-3 text-sm font-medium text-paper';
 
+/** The end of a round: who designed it, the whole photograph and its story. */
 export function Reveal({
-  building, architect, solved, guessesUsed, comparisons, locale = 'en', stats, unlimitedHref = '/?mode=unlimited&lang=en', onPlayAgain, mode = 'daily',
+  building, architect, solved, guesses, looks, locale, puzzle, stats, onPlayAgain, theme: themed, next = { path: '/unlimited', label: 'playAgain' },
 }: RevealProps) {
-  const [copied, setCopied] = useState<CopyState>(null);
+  const [story, setStory] = useState<GameDossier | null>(null);
+  const headingRef = useRef<HTMLHeadingElement>(null);
 
-  const buildingName = building.name[locale] ?? building.name.en;
-  const dossier = building.dossier[locale] ?? building.dossier.en;
-  const facts = buildFacts(building, locale);
-  const context = building.context;
-  const extraImages = building.extraImages ?? [];
-  const photoCredit = `${t(locale, 'provenancePhotographerLabel')}: ${building.image.photographer}`;
+  useEffect(() => {
+    let live = true;
+    void loadDossier(locale, building.id).then((d) => { if (live) setStory(d); });
+    return () => { live = false; };
+  }, [locale, building.id]);
 
-  // Computed once per render and reused by both the visible share-preview
-  // block below and the actual share/copy actions, so a player previewing
-  // the text sees byte-for-byte what actually gets shared. shareText's own
-  // signature has no architect/building parameter — it structurally cannot
-  // leak the answer (see src/lib/share.ts) — and `stats` is optional, so
-  // an unlimited-mode round (no stats prop) simply omits the streak line.
-  const shareTextValue = shareText({
-    puzzleNumber: displayPuzzleNumber(new Date()),
-    guessesUsed,
-    comparisons,
-    locale,
-    mode,
-    streak: stats?.streak,
-  });
-  const summary = stats ? statsSummary(stats) : null;
+  // The guess box has just gone; move focus to the answer instead of losing it.
+  useEffect(() => { headingRef.current?.focus({ preventScroll: true }); window.scrollTo?.({ top: 0 }); }, []);
 
-  // Shared by both handleShare's fallback path and the explicit Copy button
-  // below (codereview finding #4): writes `shareTextValue` to the clipboard
-  // and sets `copied` to the success or failure variant for `kind`. Wrapped
-  // in try/catch — `navigator.clipboard.writeText` rejects for real (denied
-  // permission, an insecure context, a browser quirk), and an unhandled
-  // rejection there must never reach the console, let alone crash anything.
-  // Missing API support (`navigator.clipboard?.writeText` absent entirely)
-  // degrades the same way a genuine write failure does: a visible "couldn't
-  // copy" state, not silence.
-  async function copyToClipboard(kind: 'share' | 'copy') {
-    try {
-      if (typeof navigator === 'undefined' || !navigator.clipboard?.writeText) {
-        setCopied(kind === 'share' ? 'failed-share' : 'failed-copy');
-        return;
-      }
-      await navigator.clipboard.writeText(shareTextValue);
-      setCopied(kind);
-    } catch {
-      setCopied(kind === 'share' ? 'failed-share' : 'failed-copy');
-    }
-  }
-
-  async function handleShare() {
-    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
-      try {
-        await navigator.share({ text: shareTextValue });
-        return;
-      } catch (err) {
-        // A user dismissing the native share sheet rejects with an
-        // AbortError — that's a deliberate cancellation, not a failure, so
-        // it degrades silently (no fallback, no error state). Any other
-        // rejection is a genuine failure (no share targets configured,
-        // permission denied, etc.) and must not be swallowed silently —
-        // fall through to the clipboard path below, same as when
-        // `navigator.share` doesn't exist at all, so the player still gets
-        // a working share action and its "Copied!" feedback.
-        if (err instanceof Error && err.name === 'AbortError') return;
-      }
-    }
-    await copyToClipboard('share');
-  }
-
-  // A second, explicit, always-visible copy affordance (spec: "many
-  // desktop users never get navigator.share"): the Share button above
-  // already falls back to the clipboard when the Web Share API doesn't
-  // exist, but that fallback is invisible until clicked — a plainly
-  // labelled "Copy" button next to it means a desktop player never has to
-  // guess what "Share" will actually do on their machine.
-  async function handleCopy() {
-    await copyToClipboard('copy');
-  }
+  const buildingName = building.name[locale];
+  const architectLink = (id: string, name: ReactNode) => (
+    <Link href={localeHref(`/architect/${id}`, locale)} className="underline decoration-1 underline-offset-4">{name}</Link>
+  );
 
   return (
-    <section data-testid="reveal" aria-live="polite" className="flex flex-col gap-8 p-4 md:p-8">
-      <div className="flex flex-col gap-1">
-        <p
-          className="text-xs uppercase tracking-[0.2em] text-accent"
-          style={{ fontFamily: theme.type.ui }}
-        >
-          {t(locale, 'revealArchitect')}
-          {' · '}
-          {solved ? t(locale, 'winTitle') : t(locale, 'lossTitle')}
-        </p>
-        <h2
-          className="text-3xl leading-none md:text-5xl"
-          style={{ fontFamily: theme.type.display }}
-        >
-          {architect.name}
-        </h2>
-        <p
-          className="text-xs uppercase tracking-wide opacity-70"
-          style={{ fontFamily: theme.type.ui }}
-        >
-          {architectSpan(architect)}
-          {' · '}
-          {architectMovementLabel(architect, locale)}
-        </p>
-        <p data-testid="reveal-message" className="text-sm" style={{ fontFamily: theme.type.body }}>
+    <section data-testid="reveal" className="mx-auto flex w-full max-w-6xl flex-col gap-8 p-4 md:p-8">
+      <div className="flex flex-col gap-2">
+        <p data-testid="reveal-message" className="text-sm text-accent" style={{ fontFamily: theme.type.ui }}>
           {solved
-            ? t(locale, 'winMessage', { n: guessesUsed ?? comparisons.length, total: MAX_GUESSES })
+            ? t(locale, 'winMessage', { n: guesses.length, total: MAX_GUESSES })
             : t(locale, 'lossMessage', { name: architect.name })}
         </p>
-      </div>
-
-      <div className="mx-auto flex w-full max-w-3xl flex-col gap-4">
-        <GalleryFrame
-          caption={`${buildingName} · ${photoCredit}`}
-          width={building.image.width}
-          height={building.image.height}
+        <h2
+          ref={headingRef}
+          tabIndex={-1}
+          className="text-3xl leading-tight outline-none md:text-4xl"
+          style={{ fontFamily: theme.type.display }}
         >
-          <Image
-            data-testid="reveal-photo"
-            src={`/buildings/${building.id}.avif`}
-            alt={buildingName}
-            width={building.image.width}
-            height={building.image.height}
-            sizes="(min-width: 768px) 60vw, 100vw"
-            style={{ width: '100%', height: 'auto' }}
-            // The reveal's hero is the round's answer at full resolution —
-            // the first thing the player looks at once it mounts, so it
-            // skips lazy loading (SEO/perf pass, spec §7).
-            priority
-          />
-        </GalleryFrame>
-
-        {extraImages.length > 0 && (
-          <div data-testid="reveal-extra-images">
-            <ImageGallery
-              buildingId={building.id}
-              buildingName={buildingName}
-              images={extraImages}
-              locale={locale}
-            />
-          </div>
-        )}
+          {architectLink(architect.id, architect.name)}
+          {building.coArchitects.length > 0 && (
+            <span className="text-xl md:text-2xl">
+              {' '}{t(locale, 'withCoArchitects')}{' '}
+              {building.coArchitects.map((a, i) => (
+                <span key={a.id}>{i > 0 && ', '}{architectLink(a.id, a.name)}</span>
+              ))}
+            </span>
+          )}
+        </h2>
+        <p className="text-sm text-ink/70" style={{ fontFamily: theme.type.ui }}>
+          {architectSpan(architect, locale)} · {architectMovementLabel(architect, locale)}
+        </p>
+        <p className="text-lg" style={{ fontFamily: theme.type.display }}>
+          <Link href={localeHref(`/building/${building.id}`, locale)} data-testid="reveal-building-link" className="underline decoration-1 underline-offset-4">
+            {buildingName}
+          </Link>
+        </p>
       </div>
 
-      <div className="flex flex-col gap-8 md:grid md:grid-cols-3 md:gap-10">
-        <div className="flex flex-col gap-4 md:col-span-2">
-          <SectionRule label={t(locale, 'revealDossier')} />
-          <div
-            data-testid="reveal-dossier"
-            className="max-w-[70ch] text-sm leading-relaxed"
-            style={{ fontFamily: theme.type.body }}
-          >
-            <p>{dossier}</p>
-          </div>
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:items-start md:gap-10">
+        <AnnotatedPhoto building={building} notes={story?.notes ?? []} locale={locale} />
 
-          {context && (
-            <div data-testid="reveal-context" className="flex flex-col gap-3">
+        <div className="flex flex-col gap-5">
+          <ShareActions
+            building={building}
+            text={shareText({
+              puzzle, guessesUsed: solved ? guesses.length : null, comparisons: guesses.map((g) => g.comparison), looks, locale, streak: stats?.streak, theme: themed, past: puzzle !== null && stats === null,
+            })}
+            locale={locale}
+          />
+
+          {onPlayAgain ? (
+            <button type="button" onClick={onPlayAgain} className={`${BUTTON} self-start`} style={{ fontFamily: theme.type.ui }}>
+              {t(locale, 'nextRound')}
+            </button>
+          ) : (
+            <Link href={localeHref(next.path, locale)} className={`${BUTTON} self-start`} style={{ fontFamily: theme.type.ui }}>
+              {t(locale, next.label)}
+            </Link>
+          )}
+
+          {stats && <StatsPanel stats={stats} locale={locale} />}
+        </div>
+      </div>
+
+      <div className="flex flex-col gap-8 md:grid md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:gap-10">
+        <div className="flex min-w-0 flex-col gap-6">
+          <SectionRule label={t(locale, 'revealDossier')} />
+          <div data-testid="reveal-dossier" className="max-w-[68ch] text-base leading-relaxed" style={{ fontFamily: theme.type.body }}>
+            <p>{story?.dossier}</p>
+          </div>
+          {story?.context && (
+            <div data-testid="reveal-context" className="flex flex-col gap-4">
               <SectionRule label={t(locale, 'revealContext')} />
-              <p className="max-w-[70ch] text-sm leading-relaxed" style={{ fontFamily: theme.type.body }}>
-                {context.body[locale] ?? context.body.en}
-              </p>
-              <ul
-                data-testid="reveal-context-sources"
-                className="flex flex-col gap-1 text-xs"
-                style={{ fontFamily: theme.type.mono }}
-              >
-                {context.sources.map((source) => (
-                  <li key={source.url}>
-                    <a href={source.url} target="_blank" rel="noreferrer" className="text-accent underline">
-                      {source.title}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              <p className="max-w-[68ch] text-base leading-relaxed" style={{ fontFamily: theme.type.body }}>{story.context.body}</p>
             </div>
+          )}
+          {story && (
+            <Sources
+              locale={locale}
+              sources={[...story.sources, ...(story.context?.sources ?? [])]
+                .filter((s, i, all) => all.findIndex((o) => o.url === s.url) === i)}
+            />
           )}
         </div>
 
-        <div className="flex flex-col gap-3 md:col-span-1">
-          {facts.map((fact) => (
-            <div key={fact.key} data-testid={`reveal-fact-${fact.key}`}>
-              <SpecimenLabel label={fact.label} value={fact.value} />
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {summary && (
-        <>
-          <SectionRule label={t(locale, 'statsTitle')} />
-          <div data-testid="reveal-stats" className="flex flex-col gap-4">
-            <div className="flex flex-wrap gap-3">
-              <SpecimenLabel label={t(locale, 'statsPlayed')} value={String(summary.played)} />
-              <SpecimenLabel label={t(locale, 'statsWinPct')} value={summary.winPct} />
-              <SpecimenLabel label={t(locale, 'statsStreak')} value={String(summary.streak)} />
-              <SpecimenLabel label={t(locale, 'statsMaxStreak')} value={String(summary.maxStreak)} />
-            </div>
-            <div className="flex flex-col gap-1">
-              <p
-                className="text-[10px] uppercase tracking-[0.2em] text-ink/70"
-                style={{ fontFamily: theme.type.ui }}
-              >
-                {t(locale, 'statsDistribution')}
-              </p>
-              {summary.distribution.map((bar) => (
-                <div
-                  key={bar.guesses}
-                  data-testid={`reveal-stats-distribution-${bar.guesses}`}
-                  className="flex items-center gap-2 text-xs"
-                  style={{ fontFamily: theme.type.mono }}
-                >
-                  <span className="w-3 shrink-0">{bar.guesses}</span>
-                  <span className="h-3 flex-1 bg-mat">
-                    <span
-                      className="block h-full bg-ink"
-                      style={{ width: `${bar.pct}%` }}
-                    />
-                  </span>
-                  <span className="w-6 shrink-0 text-right">{bar.count}</span>
-                </div>
-              ))}
-            </div>
+        <div className="flex min-w-0 flex-col gap-6">
+          <div className="grid grid-cols-2 gap-3">
+            {buildFacts(building, locale).map((fact) => (
+              <div key={fact.key} data-testid={`reveal-fact-${fact.key}`}>
+                <SpecimenLabel label={fact.label} value={fact.value} />
+              </div>
+            ))}
           </div>
-        </>
-      )}
-
-      <SectionRule label={t(locale, 'sharePreviewHeading')} />
-      <div className="flex flex-col gap-2">
-        <pre
-          data-testid="reveal-share-preview"
-          className="whitespace-pre-wrap break-words px-3 py-2 text-xs leading-relaxed"
-          style={{
-            fontFamily: theme.type.mono,
-            backgroundColor: theme.color.mat,
-            borderWidth: theme.rule.hairline,
-            borderStyle: 'solid',
-            borderColor: theme.color.frameLine,
-          }}
-        >
-          {shareTextValue}
-        </pre>
-        <p
-          data-testid="reveal-share-preview-note"
-          className="text-[10px] uppercase tracking-[0.15em] text-ink/70"
-          style={{ fontFamily: theme.type.ui }}
-        >
-          {t(locale, 'sharePreviewNote')}
-        </p>
-      </div>
-
-      <SectionRule />
-      {onPlayAgain ? (
-        <button
-          type="button"
-          onClick={onPlayAgain}
-          className="self-start bg-accent px-5 py-3 text-xs uppercase tracking-wide text-paper"
-          style={{ fontFamily: theme.type.ui }}
-        >
-          {t(locale, 'playAgain')}
-        </button>
-      ) : (
-        <Link
-          href={unlimitedHref}
-          className="self-start bg-accent px-5 py-3 text-xs uppercase tracking-wide text-paper"
-          style={{ fontFamily: theme.type.ui }}
-        >
-          {t(locale, 'playAgain')}
-        </Link>
-      )}
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p
-          data-testid="reveal-provenance"
-          className="text-xs opacity-70"
-          style={{ fontFamily: theme.type.mono }}
-        >
-          {provenanceLine(building, locale)}
-        </p>
-        <div className="flex gap-2">
-          <button
-            type="button"
-            data-testid="reveal-share"
-            onClick={handleShare}
-            className="bg-ink px-5 py-2 text-xs uppercase tracking-wide text-paper"
-            style={{ fontFamily: theme.type.ui }}
-          >
-            {copied === 'share' && t(locale, 'shareCopied')}
-            {copied === 'failed-share' && t(locale, 'shareCopyFailed')}
-            {copied !== 'share' && copied !== 'failed-share' && t(locale, 'shareButton')}
-          </button>
-          <button
-            type="button"
-            data-testid="reveal-copy"
-            onClick={handleCopy}
-            className="border px-5 py-2 text-xs uppercase tracking-wide text-ink"
-            style={{ fontFamily: theme.type.ui, borderColor: theme.color.frameLine, borderWidth: theme.rule.hairline }}
-          >
-            {copied === 'copy' && t(locale, 'shareCopied')}
-            {copied === 'failed-copy' && t(locale, 'shareCopyFailed')}
-            {copied !== 'copy' && copied !== 'failed-copy' && t(locale, 'shareCopyButton')}
-          </button>
+          <GuessTable guesses={guesses} locale={locale} />
+          {building.extraImages.length > 0 && (
+            <div data-testid="reveal-extra-images" className="flex flex-col gap-3">
+              <SectionRule label={t(locale, 'archiveMoreViews')} />
+              <ImageGallery
+                buildingName={buildingName}
+                images={building.extraImages.map((image, i) => ({ image, src: photoSrc(building, i + 2) }))}
+                locale={locale}
+              />
+            </div>
+          )}
         </div>
       </div>
     </section>

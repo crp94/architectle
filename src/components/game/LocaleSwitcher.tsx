@@ -1,49 +1,35 @@
-import Link from 'next/link';
 import { LOCALES, t, type Locale } from '@/lib/i18n';
-import { localeSearchHref, type LocaleSearchParams } from '@/lib/locale';
+import { localeHref } from '@/lib/locale';
 import { theme } from '@/lib/theme';
 
 const LABEL_KEYS: Record<Locale, 'languageEnglish' | 'languageSpanish' | 'languageItalian'> = {
   en: 'languageEnglish', es: 'languageSpanish', it: 'languageItalian',
 };
 
-export type LocaleSwitcherProps = {
-  locale: Locale;
-  pathname?: string;
-  /**
-   * The current URL's search params (as `page.tsx` gets them from Next's
-   * `searchParams`), so a link built here can preserve every OTHER param
-   * on the current URL — most importantly the e2e suite's `?e2eBuilding=`
-   * override, which must survive a locale switch so a pinned building
-   * stays pinned across the assertions that follow.
-   */
-  searchParams: LocaleSearchParams;
-};
-
 /**
- * The visible locale control. It retains the current route and every other
- * query parameter while replacing only `lang`, so a reader never loses
- * their place when changing language.
+ * Links to the same page in the other languages, each named in its own
+ * language. Plain anchors: the root layout sets `<html lang>`, so changing
+ * language is a full page load anyway.
  */
-export function LocaleSwitcher({ locale, pathname = '/', searchParams }: LocaleSwitcherProps) {
+export function LocaleSwitcher({ locale, pathname = '/' }: { locale: Locale; pathname?: string }) {
   return (
-    <nav aria-label={t(locale, 'languageLabel')} className="flex flex-wrap items-center justify-center gap-2">
-      <span className="text-[10px] uppercase tracking-[0.2em] text-ink/70" style={{ fontFamily: theme.type.ui }}>
-        {t(locale, 'languageLabel')}
-      </span>
+    <nav aria-label={t(locale, 'languageLabel')} className="flex items-center gap-1">
       {LOCALES.map((l) => (
-        <Link
+        <a
           key={l}
-          href={localeSearchHref(pathname, searchParams, l)}
+          href={localeHref(pathname, l)}
+          hrefLang={l}
+          lang={l}
+          aria-label={t(l, LABEL_KEYS[l])}
           data-testid={`locale-link-${l}`}
           aria-current={l === locale ? 'true' : undefined}
-          className={`border-2 border-ink px-2 py-1 text-xs uppercase tracking-wide ${
-            l === locale ? 'bg-ink text-paper' : 'bg-paper text-ink'
+          className={`min-w-9 px-2 py-2 text-center text-xs uppercase tracking-wide ${
+            l === locale ? 'bg-ink text-paper' : 'text-ink underline'
           }`}
-          style={{ fontFamily: theme.type.mono }}
+          style={{ fontFamily: theme.type.ui }}
         >
-          {t(locale, LABEL_KEYS[l])}
-        </Link>
+          {l}
+        </a>
       ))}
     </nav>
   );

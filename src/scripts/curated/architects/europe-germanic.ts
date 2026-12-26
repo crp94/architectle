@@ -2,10 +2,6 @@ import type { Architect } from '@/types/architect';
 
 // Wave 5 curator agent (Germany, Austria, Switzerland, Liechtenstein): real, sourced Architect entries for this slice.
 //
-// `workRegions` and `workCentroid` are deliberately left at their empty
-// defaults: `npm run data:curate` derives both from each architect's
-// buildings and overwrites whatever is written here.
-//
 // `floruit` is the span of documented *built* work, not the lifespan. Two
 // pre-modern entries carry `override: true` because a building attributed to
 // them was completed posthumously by another hand (Karlskirche 1737,
@@ -21,8 +17,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 1723,
     floruit: { start: 1687, end: 1723, override: true },
     movements: [{ id: 'baroque', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -48,8 +42,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 1753,
     floruit: { start: 1720, end: 1753, override: true },
     movements: [{ id: 'baroque', primary: true }, { id: 'rococo', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -75,8 +67,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 1969,
     floruit: { start: 1911, end: 1969, override: false },
     movements: [{ id: 'bauhaus', primary: true }, { id: 'international-style', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -103,8 +93,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 1969,
     floruit: { start: 1907, end: 1969, override: false },
     movements: [{ id: 'international-style', primary: true }, { id: 'bauhaus', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'tower',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -141,8 +129,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 1981,
     floruit: { start: 1933, end: 1942, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -179,8 +165,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 2000,
     floruit: { start: 1921, end: 1960, override: false },
     movements: [{ id: 'functionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'mixed',
     portrait: {
@@ -215,8 +199,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1988, end: 2018, override: false },
     movements: [{ id: 'minimalism', primary: true }, { id: 'critical-regionalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'stone',
     portrait: {
@@ -242,8 +224,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 2021,
     floruit: { start: 1950, end: 2005, override: false },
     movements: [{ id: 'expressionism', primary: true }, { id: 'brutalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'concrete',
     portrait: {
@@ -269,8 +249,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 2010,
     floruit: { start: 1952, end: 2005, override: false },
     movements: [{ id: 'high-tech', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -296,8 +274,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1965, end: 1990, override: false },
     movements: [{ id: 'functionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -323,8 +299,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1999, end: 2023, override: false },
     movements: [{ id: 'sustainable-architecture', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -354,8 +328,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 1841,
     floruit: { start: 1816, end: 1840, override: false },
     movements: [{ id: 'neoclassicism', primary: true }, { id: 'gothic-revival', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'stone',
     portrait: {
@@ -388,8 +360,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 2015,
     floruit: { start: 1955, end: 2000, override: false },
     movements: [{ id: 'high-tech', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'mixed',
     portrait: {
@@ -417,8 +387,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 2014,
     floruit: { start: 1966, end: 2013, override: false },
     movements: [{ id: 'high-tech', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'mixed',
     portrait: {
@@ -449,8 +417,6 @@ export const EUROPE_GERMANIC_ARCHITECTS: Architect[] = [
     died: 1742,
     floruit: { start: 1723, end: 1742, override: false },
     movements: [{ id: 'baroque', primary: true }, { id: 'neoclassicism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {

@@ -55,7 +55,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Mezquita en uso y escuela coránica; forma parte del sitio del Patrimonio Mundial de Tombuctú, inscrito en la Lista del Patrimonio Mundial en Peligro desde 2012.',
       it: 'Moschea in uso e scuola coranica; fa parte del sito Patrimonio dell’Umanità di Timbuctù, iscritto nella Lista del patrimonio in pericolo dal 2012.',
     },
-    detailRect: { x: 0.36, y: 0.28, w: 0.30, h: 0.34 },
     image: {
       commonsFile: 'File:Sankore Mosque in Timbuktu.jpg',
       photographer: 'upyernoz',
@@ -123,7 +122,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Museo y memorial de las víctimas de la trata atlántica, abierto en 1962 y dirigido por Boubacar Joseph Ndiaye hasta su muerte en 2009.',
       it: 'Museo e memoriale delle vittime della tratta atlantica, aperto nel 1962 e curato da Boubacar Joseph Ndiaye fino alla morte, nel 2009.',
     },
-    detailRect: { x: 0.34, y: 0.32, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'File:Gorée 2024 - Maison des esclaves - 08.jpg',
       photographer: 'Fawaz.tairou',
@@ -211,7 +209,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Sigue siendo la mezquita del viernes de la ciudad de Zaria; la reconstrucción comenzó tras el derrumbe de parte de la cubierta durante la oración de la tarde del 11 de agosto de 2023.',
       it: 'È tuttora la moschea del venerdì della città di Zaria; la ricostruzione è iniziata dopo il crollo di parte della copertura durante la preghiera pomeridiana dell’11 agosto 2023.',
     },
-    detailRect: { x: 0.33, y: 0.32, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'File:Zaria Friday Mosque.jpg',
       photographer: 'DipoTayo',
@@ -299,7 +296,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Mezquita en uso y centro de enseñanza religiosa; declarada monumento nacional por la Comisión Nacional de Museos y Monumentos en 2013.',
       it: 'Moschea in uso e centro di insegnamento religioso; dichiarata monumento nazionale dalla Commissione nazionale per i musei e i monumenti nel 2013.',
     },
-    detailRect: { x: 0.28, y: 0.36, w: 0.38, h: 0.24 },
     image: {
       commonsFile: 'File:Shitta Bey Mosque, Lagos Island, Lagos.jpg',
       photographer: 'Beendy234',
@@ -381,7 +377,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Mezquita en uso y centro del crépissage anual, cuando la ciudad revoca a mano el edificio; inscrita junto con las ciudades antiguas de Djenné como Patrimonio Mundial en 1988.',
       it: 'Moschea in uso e fulcro del crépissage annuale, quando la città rintonaca a mano l’edificio; iscritta con le città antiche di Djenné nel Patrimonio Mondiale nel 1988.',
     },
-    detailRect: { x: 0.34, y: 0.34, w: 0.32, h: 0.32 },
     image: {
       commonsFile: 'File:Djenne great mud mosque.jpg',
       photographer: 'Ruud Zwart',
@@ -464,7 +459,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Biblioteca universitaria principal, con el nombre de Kenneth Dike, primer rector nigeriano de la universidad.',
       it: 'Biblioteca universitaria principale, intitolata a Kenneth Dike, primo rettore nigeriano dell’ateneo.',
     },
-    detailRect: { x: 0.34, y: 0.32, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'File:Kenneth Dike Library, University of Ibadan, Ibadan, Nigeria.jpg',
       photographer: 'Temilolub.52021',
@@ -552,7 +546,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Capilla del Instituto Dominico, en uso religioso continuado.',
       it: 'Cappella dell’Istituto domenicano, in uso religioso continuativo.',
     },
-    detailRect: { x: 0.3, y: 0.34, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'File:Dominican Chapel.jpg',
       photographer: 'Andrew Moore',
@@ -620,7 +613,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Centro cívico de artes escénicas y exposiciones.',
       it: 'Centro civico per lo spettacolo e le mostre.',
     },
-    detailRect: { x: 0.34, y: 0.34, w: 0.32, h: 0.32 },
     image: {
       commonsFile: 'File:Oba Akenzua Cultural Centre.jpg',
       photographer: 'ID Cooln',
@@ -682,7 +674,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Centro comercial y cine.',
       it: 'Centro commerciale e cinema.',
     },
-    detailRect: { x: 0.34, y: 0.3, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'File:Maryland Mall, Maryland, Lagos.jpg',
       photographer: 'Sho photography',
@@ -750,7 +741,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Mezquita activa y lugar de peregrinación; restaurada varias veces, la última en 2023, e incluida por el World Monuments Fund entre sus 100 lugares más amenazados tras sufrir daños por tormenta.',
       it: "Moschea attiva e meta di pellegrinaggio; restaurata più volte, l'ultima nel 2023, e inserita dal World Monuments Fund tra i suoi 100 siti più a rischio dopo danni causati da una tempesta.",
     },
-    detailRect: { x: 0.32, y: 0.3, w: 0.32, h: 0.34 },
     image: {
       commonsFile: 'File:Larabanga_Mosque.jpg',
       photographer: 'Sathyan Velumani',
@@ -812,7 +802,6 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Museo nacional y Patrimonio Mundial de la Unesco, dentro de la inscripción de 1979 de los Fuertes y Castillos de Volta, Gran Accra y las regiones Central y Occidental.',
       it: 'Museo nazionale e Patrimonio Mondiale dell\'Unesco, all\'interno dell\'iscrizione del 1979 dei Forti e Castelli di Volta, Grande Accra e delle regioni Centrale e Occidentale.',
     },
-    detailRect: { x: 0.3, y: 0.32, w: 0.34, h: 0.3 },
     image: {
       commonsFile: 'File:Elmina Castle side view.jpg',
       photographer: 'Dieu-Donné Gameli',

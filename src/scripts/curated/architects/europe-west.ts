@@ -1,10 +1,6 @@
 import type { Architect } from '@/types/architect';
 
 // Wave 5 curator agent (France, Belgium, Netherlands, Luxembourg, Monaco): real, sourced Architect entries for this slice.
-//
-// `workRegions` and `workCentroid` are deliberately left at [] / {0,0}: the
-// curation script derives both from each architect's buildings and overwrites
-// whatever is written here.
 export const EUROPE_WEST_ARCHITECTS: Architect[] = [
 {
     id: 'claude-nicolas-ledoux',
@@ -16,8 +12,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1806,
     floruit: { start: 1766, end: 1789, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -43,8 +37,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1670,
     floruit: { start: 1642, end: 1670, override: false },
     movements: [{ id: 'baroque', primary: true }, { id: 'renaissance', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'stone',
     portrait: {
@@ -70,8 +62,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1947,
     floruit: { start: 1890, end: 1939, override: false },
     movements: [{ id: 'art-nouveau', primary: true }, { id: 'art-deco', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -97,8 +87,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1964,
     floruit: { start: 1924, end: 1964, override: false },
     movements: [{ id: 'de-stijl', primary: true }, { id: 'functionalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'timber',
     portrait: {
@@ -124,8 +112,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1936,
     floruit: { start: 1925, end: 1936, override: false },
     movements: [{ id: 'functionalism', primary: true }, { id: 'international-style', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'industrial',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -151,8 +137,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1949,
     floruit: { start: 1930, end: 1949, override: false },
     movements: [{ id: 'functionalism', primary: true }, { id: 'international-style', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'industrial',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -178,8 +162,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1999,
     floruit: { start: 1947, end: 1999, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -205,8 +187,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1966, end: 2020, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -232,8 +212,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1999,
     floruit: { start: 1969, end: 1993, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'concrete',
     portrait: {
@@ -259,8 +237,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 2001,
     floruit: { start: 1948, end: 1980, override: false },
     movements: [{ id: 'functionalism', primary: true }, { id: 'brutalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'concrete',
     portrait: {
@@ -286,8 +262,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1998, end: 2022, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {
@@ -314,8 +288,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1985, end: 2022, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'mixed',
     portrait: {
@@ -341,8 +313,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1990, end: 2015, override: false },
     movements: [{ id: 'minimalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {
@@ -368,8 +338,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1990, end: 2015, override: false },
     movements: [{ id: 'minimalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {
@@ -405,8 +373,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: 1923,
     floruit: { start: 1858, end: 1889, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'infrastructure',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -442,8 +408,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     // no reliable source groups him under a single label the way Foster or
     // Rogers get 'high-tech'.
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -478,8 +442,6 @@ export const EUROPE_WEST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1978, end: 2025, override: false },
     movements: [{ id: 'deconstructivism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {

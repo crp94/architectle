@@ -3,9 +3,7 @@ import type { Architect } from '@/types/architect';
 // Wave 5, agent 9c — Northern America (United States and Canada).
 //
 // Every entry below was checked against its live Wikidata entity page on
-// 2026-08-26. `workRegions` and `workCentroid` are deliberately left empty:
-// buildCuratedPool derives both from the architect's buildings and discards
-// whatever is written here.
+// 2026-08-26.
 //
 // Cross-file note for the controller: `moshe-safdie` is defined here because
 // Habitat 67 (Montréal) is his first appearance in the pool, but his practice
@@ -25,8 +23,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
       { id: 'palladianism', primary: true },
       { id: 'neoclassicism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'brick',
     portrait: {
@@ -62,8 +58,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     died: 1924,
     floruit: { start: 1886, end: 1922, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'brick',
     portrait: {
@@ -89,8 +83,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     died: 1958,
     floruit: { start: 1905, end: 1948, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'stone',
     portrait: {
@@ -119,8 +111,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
       { id: 'beaux-arts', primary: true },
       { id: 'mediterranean-vernacular', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -148,8 +138,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'organic-architecture', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -177,8 +165,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'brutalism', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -206,8 +192,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'brutalism', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'concrete',
     portrait: {
@@ -235,8 +219,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'international-style', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'infrastructure',
     signatureMaterial: 'concrete',
     portrait: {
@@ -264,8 +246,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'sustainable-architecture', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'tower',
     signatureMaterial: 'concrete',
     portrait: {
@@ -293,8 +273,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'palladianism', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'timber',
     portrait: {
@@ -322,8 +300,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'palladianism', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'stone',
     portrait: {
@@ -351,8 +327,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'high-tech', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -378,8 +352,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     died: 1900,
     floruit: { start: 1869, end: 1895, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'brick',
     portrait: {
@@ -408,8 +380,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
       { id: 'international-style', primary: false },
       { id: 'postmodern-classicism', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'tower',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -447,8 +417,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'international-style', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'stone',
     portrait: {
@@ -476,8 +444,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     movements: [
       { id: 'deconstructivism', primary: true },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -506,8 +472,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
       { id: 'brutalism', primary: true },
       { id: 'bauhaus', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -533,8 +497,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     died: 1983,
     floruit: { start: 1949, end: 1981, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -574,8 +536,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     died: 2018,
     floruit: { start: 1959, end: 1966, override: false },
     movements: [{ id: 'postmodern-classicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'brick',
     portrait: {
@@ -613,8 +573,6 @@ export const AMERICAS_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1967, end: 1991, override: false },
     movements: [{ id: 'postmodern-classicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {

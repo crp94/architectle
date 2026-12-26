@@ -10,7 +10,7 @@ import type { ImageRecord, Material, Typology } from '@/types/common';
 import type { FamilyId } from '@/types/movement';
 import type { Stats } from '@/lib/storage';
 import { t, type Locale } from '@/lib/i18n';
-import { MOVEMENTS } from '@/data/movements';
+import { movementName } from '@/lib/movementIndex';
 
 export const TYPOLOGY_KEY: Record<Typology, string> = {
   housing: 'typologyHousing',
@@ -41,30 +41,45 @@ export const MATERIAL_KEY: Record<Material, string> = {
  * Movement names (`Movement.name` in src/data/movements.ts) are not
  * localized in the data — they're proper nouns treated the same across
  * locales, the same way "Brutalism" reads unchanged in en/es/it prose. */
-export function architectMovementLabel(architect: Architect, locale: Locale): string {
+export function architectMovementLabel(architect: Pick<Architect, 'movements'>, locale: Locale): string {
   if (architect.movements === 'unaffiliated') return t(locale, 'architectUnaffiliated');
   const primary = architect.movements.find((m) => m.primary) ?? architect.movements[0];
   if (!primary) return t(locale, 'architectUnaffiliated');
-  return MOVEMENTS[primary.id]?.name ?? primary.id;
+  return movementName(primary.id);
 }
 
-export function architectSpan(architect: Architect): string {
-  const born = architect.born ?? '?';
-  const died = architect.died ?? '—';
-  return `${born}–${died}`;
+/**
+ * Life dates as a reader would write them. A missing death year is never
+ * shown as a claim that the architect is alive: it may simply not be known.
+ */
+export function architectSpan(architect: Pick<Architect, 'born' | 'died' | 'floruit'>, locale: Locale): string {
+  const { born, died, floruit } = architect;
+  if (born !== null && died !== null) return `${born}–${died}`;
+  if (born !== null) return t(locale, 'spanBorn', { year: born });
+  if (died !== null) return t(locale, 'spanDied', { year: died });
+  return t(locale, 'spanActive', { start: floruit.start, end: floruit.end });
 }
 
 export type FactCell = { key: string; label: string; value: string };
 
-export function buildFacts(building: Building, locale: Locale): FactCell[] {
-  const completed = building.completed !== null ? String(building.completed) : '—';
-  const country = new Intl.DisplayNames([locale], { type: 'region' }).of(building.location.countryCode)
-    ?? building.location.countryCode;
-  const location = `${building.location.city}, ${country}`;
+type FactSource = Pick<Building, 'completed' | 'inception' | 'typology' | 'materials'>
+  & { location: Pick<Building['location'], 'city' | 'countryCode'> };
+
+/** Country names in the reader's language, e.g. "IT" as "Italia". */
+export function countryName(countryCode: string, locale: Locale): string {
+  return new Intl.DisplayNames([locale], { type: 'region' }).of(countryCode) ?? countryCode;
+}
+
+export function buildFacts(building: FactSource, locale: Locale): FactCell[] {
+  // An unfinished building shows when it was begun, labelled as such.
+  const year = building.completed !== null
+    ? { key: 'completed', label: t(locale, 'factCompleted'), value: String(building.completed) }
+    : { key: 'completed', label: t(locale, 'clueYearBegun'), value: String(building.inception) };
+  const location = `${building.location.city}, ${countryName(building.location.countryCode, locale)}`;
   const typology = t(locale, TYPOLOGY_KEY[building.typology]);
   const material = building.materials.map((m) => t(locale, MATERIAL_KEY[m])).join(' / ');
   return [
-    { key: 'completed', label: t(locale, 'factCompleted'), value: completed },
+    year,
     { key: 'location', label: t(locale, 'factLocation'), value: location },
     { key: 'typology', label: t(locale, 'factTypology'), value: typology },
     { key: 'material', label: t(locale, 'factMaterial'), value: material },
@@ -90,45 +105,30 @@ export function familyLabel(family: FamilyId, locale: Locale): string {
   return t(locale, FAMILY_KEY[family]);
 }
 
-/** Short in-game photographer credit (design spec §5: "photographer credit
- * visible in-game" under the gallery frame, previously reveal-only) — just
- * the photographer + licence, not the full `provenanceLine` (which also
- * carries the Wikidata id and Commons filename, appropriate for the
- * post-game reveal but too long for a caption shown during play). */
-export function imageCredit(image: ImageRecord, locale: Locale): string {
-  return `${t(locale, 'provenancePhotographerLabel')}: ${image.photographer} · ${t(locale, 'provenanceLicenseLabel')}: ${image.license}`;
+/** Photographer and licence, short enough to sit under a photo in play. */
+export function imageCredit(image: Pick<ImageRecord, 'photographer' | 'license'>, locale: Locale): string {
+  return `${t(locale, 'provenancePhotographerLabel')}: ${image.photographer} · ${image.license}`;
+}
+
+/** Each licence's own deed, or null for the public domain, which has none. */
+export function licenseUrl(license: ImageRecord['license']): string | null {
+  if (license === 'PD') return null;
+  if (license === 'CC0') return 'https://creativecommons.org/publicdomain/zero/1.0/';
+  const [, kind, version] = license.split(' ');
+  return `https://creativecommons.org/licenses/${kind.toLowerCase()}/${version}/`;
 }
 
 /** One-line autocomplete descriptor (design spec §4: "primary movement +
  * typology" — no new curated field, purely derived from data already on
  * `Architect`). Reuses `architectMovementLabel`'s `unaffiliated` handling
  * rather than inventing a movement label for an architect who has none. */
-export function architectDescriptor(architect: Architect, locale: Locale): string {
+export function architectDescriptor(architect: Pick<Architect, 'movements' | 'primaryTypology'>, locale: Locale): string {
   const movement = architectMovementLabel(architect, locale);
   const typology = t(locale, TYPOLOGY_KEY[architect.primaryTypology]);
   return `${movement} · ${typology}`;
 }
 
-export function provenanceLine(building: Building, locale: Locale): string {
-  const wikidata = building.wikidataId
-    ? `${t(locale, 'provenanceWikidataLabel')} ${building.wikidataId}`
-    : t(locale, 'provenanceNoWikidata');
-  const parts = [
-    wikidata,
-    `${t(locale, 'provenanceCommonsLabel')}: ${building.image.commonsFile}`,
-    `${t(locale, 'provenancePhotographerLabel')}: ${building.image.photographer}`,
-    `${t(locale, 'provenanceLicenseLabel')}: ${building.image.license}`,
-  ];
-  return parts.join(' · ');
-}
-
-/**
- * Public path to one of a building's `extraImages` entries (design spec
- * §6). Mirrors `fetchImages.ts`'s `targetPath` convention exactly:
- * `extraImages[0]` is fetched to `<id>-2.avif`, `extraImages[1]` to
- * `<id>-3.avif` — the primary `image` keeps the unsuffixed `<id>.avif` and
- * is addressed directly by callers, not through this helper.
- */
+/** Path of a building's nth extra photo in the archive. */
 export function extraImageSrc(buildingId: string, index: number): string {
   return `/buildings/${buildingId}-${index + 2}.avif`;
 }

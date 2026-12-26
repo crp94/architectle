@@ -39,7 +39,7 @@ import type { Building } from '@/types/building';
 // (an earlier, wider 25 km unconditional radius did flag it).
 //
 // Every architect who died within the last seventy years, or is living, is
-// represented by an EXTERIOR photograph with `detailRect` on exterior fabric,
+// represented by an EXTERIOR photograph of its exterior fabric,
 // because Freedom of Panorama covers exteriors only and an interior photograph
 // of an in-copyright building is a derivative work of the architecture. South
 // Africa has full Freedom of Panorama, so this applies to Union Buildings
@@ -78,7 +78,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Museo nacional y sitio del Patrimonio Mundial, y el monumento más visitado de Mombasa.',
       it: 'Museo nazionale e sito del Patrimonio Mondiale, e il monumento più visitato di Mombasa.',
     },
-    detailRect: { x: 0.34, y: 0.38, w: 0.30, h: 0.34 },
     image: {
       commonsFile: 'File:Fort Jesus Mombasa Old Town 2.jpg',
       photographer: 'Bertina Kanaka',
@@ -142,7 +141,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Casa museo dentro de una bodega en activo, con una exposición permanente dedicada en buena parte a la esclavitud en el Cabo.',
       it: "Casa museo all'interno di una tenuta vinicola in attività, con un'esposizione permanente dedicata in gran parte alla schiavitù al Capo.",
     },
-    detailRect: { x: 0.36, y: 0.30, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'File:GrootConstantiaHomestead.jpg',
       photographer: 'Martinvl',
@@ -207,7 +205,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Sede oficial del gobierno de Sudáfrica y de las oficinas presidenciales, con anfiteatro público y jardines.',
       it: 'Sede ufficiale del governo sudafricano e degli uffici presidenziali, con anfiteatro pubblico e giardini.',
     },
-    detailRect: { x: 0.32, y: 0.34, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Union Buildings in Pretoria, ZA.JPG',
       photographer: 'Ossewa',
@@ -270,7 +267,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial anglicana, todavía en uso, en la calle Voortrekker de Uniondale.',
       it: 'Chiesa parrocchiale anglicana, tuttora in uso, sulla Voortrekker Street di Uniondale.',
     },
-    detailRect: { x: 0.34, y: 0.34, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'File:Uniondale, All Saints Church.JPG',
       photographer: 'Suzi-k',
@@ -335,7 +331,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial y monumento nacional, en una isleta de tráfico frente al parlamento de Namibia.',
       it: 'Chiesa parrocchiale e monumento nazionale, su uno spartitraffico di fronte al parlamento della Namibia.',
     },
-    detailRect: { x: 0.36, y: 0.40, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'File:Iglesia de Cristo, Windhoek, Namibia, 2018-08-04, DD 02.jpg',
       photographer: 'Diego Delso',
@@ -400,7 +395,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Centro de convenciones y oficinas gubernamentales, con restaurante giratorio y helipuerto en cubierta.',
       it: 'Centro congressi e uffici governativi, con ristorante girevole ed eliporto in copertura.',
     },
-    detailRect: { x: 0.40, y: 0.20, w: 0.24, h: 0.40 },
     image: {
       commonsFile: 'File:Kenyatta International Convention Centre, Nairobi, by Karl Henrik Nøstvik architect, general.jpg',
       photographer: 'IndicibleEspace',
@@ -465,7 +459,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Museo y sitio patrimonial dentro de una reserva natural al sur de Pretoria, todavía escenario de una ceremonia anual cada 16 de diciembre.',
       it: 'Museo e sito patrimoniale all\'interno di una riserva naturale a sud di Pretoria, tuttora sede di una cerimonia annuale ogni 16 dicembre.',
     },
-    detailRect: { x: 0.36, y: 0.30, w: 0.28, h: 0.34 },
     image: {
       commonsFile: 'File:Voortrekker Monument in Pretoria, South Africa.jpg',
       photographer: 'SonyPro',
@@ -528,7 +521,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Centro comercial y oficinas, todavía ventilado sin aire acondicionado mecánico.',
       it: 'Centro commerciale e uffici, ancora ventilato senza aria condizionata meccanica.',
     },
-    detailRect: { x: 0.30, y: 0.36, w: 0.36, h: 0.28 },
     image: {
       commonsFile: 'File:Zimbabwe Harare Eastgate Shopping Mall.jpg',
       photographer: 'Gary Bembridge',
@@ -581,7 +573,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Sede del arzobispo de Nairobi y de la administración archidiocesana.',
       it: 'Sede dell’arcivescovo di Nairobi e dell’amministrazione arcidiocesana.',
     },
-    detailRect: { x: 0.34, y: 0.34, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Cathedral Basilica of the Holy Family, Nairobi, 2025 (01).jpg',
       photographer: 'Bahnfrend',
@@ -636,7 +627,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Tribunal en activo, abierto al público, con una colección de arte y un museo en los edificios carcelarios que se conservan al lado.',
       it: 'Tribunale in attività, aperto al pubblico, con una collezione d’arte e un museo negli edifici carcerari superstiti accanto.',
     },
-    detailRect: { x: 0.34, y: 0.34, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'File:Constitutional Court (outside) of South Africa.JPG',
       photographer: 'Mihi tr',
@@ -702,7 +692,6 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Cerrado al público desde octubre de 2013 y sin reabrir; el edificio sigue en pie.',
       it: 'Chiuso al pubblico dall’ottobre 2013 e mai riaperto; l’edificio è ancora in piedi.',
     },
-    detailRect: { x: 0.34, y: 0.34, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Red Location Museum Exterior.jpg',
       photographer: 'Joziboy',

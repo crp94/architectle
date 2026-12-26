@@ -115,8 +115,7 @@ if (REAL_ARCHITECTS.length > 0 && REAL_BUILDINGS.length === 0) {
   throw new Error(
     'src/scripts/curated/index.ts: at least one architects/<region>.ts file has '
     + 'real entries, but every buildings/<region>.ts file is still an empty stub. '
-    + 'workRegions/workCentroid are derived from an architect\'s buildings, and an '
-    + 'architect with no buildings fails the architect-orphan rule — so architect '
+    + 'An architect with no buildings fails the architect-orphan rule — so architect '
     + 'entries with no buildings yet are not useful on their own. Add the matching '
     + 'building entries in buildings/<region>.ts before running data:curate again.',
   );

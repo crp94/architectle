@@ -7,7 +7,10 @@
   },
   "scripts": {
     "postinstall": "npm run data:curate",
+    "assets": "tsx src/scripts/buildAssets.ts",
+    "predev": "npm run assets",
     "dev": "next dev",
+    "prebuild": "npm run assets",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -17,6 +20,7 @@
     "e2e": "playwright test",
     "data:seed": "tsx src/scripts/seedCandidates.ts",
     "data:curate": "tsx src/scripts/buildCuratedPool.ts",
+    "data:details": "tsx src/scripts/cutDetails.ts",
     "data:images": "tsx src/scripts/fetchImages.ts",
     "check": "npm run data:curate && npm run lint && npm run typecheck && npm run test"
   },

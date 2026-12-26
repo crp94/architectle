@@ -51,7 +51,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Catedral anglicana en uso y uno de los monumentos más visitados de Londres.',
       it: 'Cattedrale anglicana in uso e uno dei monumenti più visitati di Londra.',
     },
-    detailRect: { x: 0.30, y: 0.19, w: 0.36, h: 0.30 },
     image: {
       commonsFile: "St Paul's Cathedral West Front City of London England 01.jpg",
       photographer: 'Acabashi',
@@ -112,7 +111,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Campus de la Universidad de Greenwich y del conservatorio Trinity Laban; el Painted Hall y la capilla siguen abiertos al público.',
       it: 'Campus della University of Greenwich e del conservatorio Trinity Laban; la Painted Hall e la cappella restano aperte al pubblico.',
     },
-    detailRect: { x: 0.10, y: 0.05, w: 0.28, h: 0.45 },
     image: {
       commonsFile: 'Greenwich - Grand Square - View South on Two Domes of Greenwich Hospital.jpg',
       photographer: 'Txllxt TxllxT',
@@ -174,7 +172,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Sigue usándose para las ceremonias de graduación, conciertos y conferencias de la Universidad de Oxford.',
       it: "È ancora usato per le cerimonie di laurea, i concerti e le conferenze dell'Università di Oxford.",
     },
-    detailRect: { x: 0.30, y: 0.05, w: 0.35, h: 0.45 },
     image: {
       commonsFile: 'Sheldonian Theatre Oxford 2023 03.jpg',
       photographer: 'Julian Herzog',
@@ -236,7 +233,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial anglicana en uso y templo oficial del alcalde de Londres, encajonada y apenas visible entre edificios posteriores de la City.',
       it: 'Chiesa parrocchiale anglicana in uso e chiesa ufficiale del sindaco di Londra, stretta e appena visibile fra edifici successivi della City.',
     },
-    detailRect: { x: 0.50, y: 0.30, w: 0.25, h: 0.30 },
     image: {
       commonsFile: 'St Stephen Walbrook from NNE.jpg',
       photographer: "It's No Game",
@@ -298,7 +294,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Oficinas del Gobierno irlandés, con un centro de visitantes abierto en 2021.',
       it: 'Uffici del governo irlandese, con un percorso di visita aperto al pubblico nel 2021.',
     },
-    detailRect: { x: 0.42, y: 0.24, w: 0.17, h: 0.31 },
     image: {
       commonsFile: 'Custom House from the Liffey, Dublin, Ireland, August 2025.jpg',
       photographer: 'Mathieu Chollet',
@@ -360,7 +355,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Catedral de la Iglesia de Irlanda en uso regular y abierta a visitantes.',
       it: "Cattedrale della Chiesa d'Irlanda in uso regolare e aperta ai visitatori.",
     },
-    detailRect: { x: 0.34, y: 0.54, w: 0.31, h: 0.25 },
     image: {
       commonsFile: "Cork St. Fin Barre's Cathedral Exterior Facade 4.jpg",
       photographer: 'Zairon',
@@ -412,7 +406,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Un cascarón apuntalado desde el incendio de junio de 2018; la escuela se ha comprometido a reconstruirlo según el proyecto de Mackintosh.',
       it: "Un guscio puntellato dopo l'incendio del giugno 2018; la scuola si è impegnata a ricostruirlo secondo il progetto di Mackintosh.",
     },
-    detailRect: { x: 0.48, y: 0.24, w: 0.30, h: 0.40 },
     image: {
       commonsFile: "'Glasgow School of Art' JBU 002.jpg",
       photographer: 'Jörg Bittner Unna',
@@ -474,7 +467,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Propiedad del National Trust for Scotland; desde 2019 toda la casa se encuentra dentro de la «Hill House Box», un refugio de malla de acero ventilada que permite secarse a sus muros revocados de cemento mientras los visitantes recorren el edificio por una pasarela elevada.',
       it: "Proprietà del National Trust for Scotland; dal 2019 l'intera casa si trova dentro la «Hill House Box», un riparo in rete metallica ventilata che consente ai muri intonacati di cemento di asciugarsi mentre i visitatori percorrono l'edificio su una passerella sopraelevata.",
     },
-    detailRect: { x: 0.55, y: 0.14, w: 0.20, h: 0.45 },
     image: {
       commonsFile: 'Hill House 1 (36698087814).jpg',
       photographer: 'Tony Hisgett',
@@ -537,7 +529,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'El Scotland Street School Museum, gestionado por Glasgow Life, con aulas de época reconstruidas abiertas a los visitantes.',
       it: 'Lo Scotland Street School Museum, gestito da Glasgow Life, con aule d\'epoca ricostruite aperte ai visitatori.',
     },
-    detailRect: { x: 0.02, y: 0.40, w: 0.16, h: 0.32 },
     image: {
       commonsFile: '2002-05-Scotland-Street-School-Museum.jpg',
       photographer: 'Gunnar Klack',
@@ -599,7 +590,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Sala principal de la Royal Shakespeare Company, con más de mil localidades en torno a un escenario avanzado.',
       it: 'Sala principale della Royal Shakespeare Company, con oltre mille posti attorno a un palcoscenico avanzato.',
     },
-    detailRect: { x: 0.34, y: 0.52, w: 0.24, h: 0.28 },
     image: {
       commonsFile: 'Royal Shakespeare Theatre east.jpg',
       photographer: 'DeFacto',
@@ -651,7 +641,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Catedral anglicana y centro internacional de reconciliación.',
       it: 'Cattedrale anglicana e centro internazionale di riconciliazione.',
     },
-    detailRect: { x: 0.62, y: 0.36, w: 0.26, h: 0.34 },
     image: {
       commonsFile: 'Cathedral of St Michael (Coventry Cathedral), Priory Street, Coventry (NHLE Code 1342941) (April 2025) (3).jpg',
       photographer: 'Hassocks5489',
@@ -714,7 +703,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Edificio universitario de docencia e investigación, con carpinterías e instalaciones renovadas en 2016-17.',
       it: 'Edificio universitario per didattica e ricerca, con serramenti e impianti rinnovati nel 2016-17.',
     },
-    detailRect: { x: 0.32, y: 0.58, w: 0.28, h: 0.20 },
     image: {
       commonsFile: 'Leicester University Engineering Building.jpg',
       photographer: 'NotFromUtrecht',
@@ -767,7 +755,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Residencia de estudiantes; el colegio recauda fondos para restaurar la celosía de madera y renovar el acristalamiento.',
       it: 'Alloggi per studenti; il collegio raccoglie fondi per restaurare il traliccio ligneo e rinnovare le vetrate.',
     },
-    detailRect: { x: 0.26, y: 0.40, w: 0.28, h: 0.28 },
     image: {
       commonsFile: "Garden Building, St. Hilda's College, Oxford.jpg",
       photographer: 'seier+seier',
@@ -821,7 +808,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Oficinas, protegido en grado I desde 1991.',
       it: 'Uffici, vincolato in grado I dal 1991.',
     },
-    detailRect: { x: 0.44, y: 0.28, w: 0.26, h: 0.34 },
     image: {
       commonsFile: 'Willis Building Ipswich.jpg',
       photographer: 'Sumit Surai',
@@ -890,7 +876,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Galería de arte pública, ampliada en 2017 y una de las más visitadas del Reino Unido.',
       it: "Galleria d'arte pubblica, ampliata nel 2017 e fra le più visitate del Regno Unito.",
     },
-    detailRect: { x: 0.34, y: 0.20, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'Tate St Ives (6647).jpg',
       photographer: 'Nilfanion',
@@ -943,7 +928,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Sala de plenos y salas de comisión del Senedd, el Parlamento de Gales.',
       it: 'Aula e sale di commissione del Senedd, il Parlamento gallese.',
     },
-    detailRect: { x: 0.30, y: 0.28, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Cardiff - National Assembly for Wales - geograph.org.uk - 6658563.jpg',
       photographer: 'Colin Smith',
@@ -1001,7 +985,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Sede en activo de la Sala de suscripción del mercado asegurador Lloyd’s of London, protegida en grado I desde 2011.',
       it: "Sede operativa della Room di sottoscrizione del mercato assicurativo Lloyd's of London, vincolata in grado I dal 2011.",
     },
-    detailRect: { x: 0.05, y: 0.05, w: 0.35, h: 0.55 },
     image: {
       commonsFile: "Lloyd's building 2025-04-03.jpg",
       photographer: 'Keith Page',
@@ -1063,7 +1046,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Recinto cubierto, sala de conciertos y complejo de ocio (The O2), uno de los locales musicales más concurridos del mundo.',
       it: 'Arena coperta, sala concerti e complesso per l’intrattenimento (The O2), fra i locali musicali più frequentati al mondo.',
     },
-    detailRect: { x: 0.30, y: 0.30, w: 0.30, h: 0.35 },
     image: {
       commonsFile: 'London - The O2 – Millennium Dome.jpg',
       photographer: 'Fred Romero',
@@ -1126,7 +1108,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Grandes almacenes.',
       it: 'Grande magazzino.',
     },
-    detailRect: { x: 0.32, y: 0.26, w: 0.26, h: 0.30 },
     image: {
       commonsFile: 'Selfridges Building Birmingham.jpg',
       photographer: 'Fatih Renkligil',
@@ -1181,7 +1162,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Escuela comunitaria de secundaria mixta en uso regular.',
       it: 'Scuola comunitaria secondaria mista in uso regolare.',
     },
-    detailRect: { x: 0.35, y: 0.45, w: 0.3, h: 0.3 },
     image: {
       commonsFile: 'Loreto Community School - geograph.org.uk - 1194054.jpg',
       photographer: 'sarah gallagher',
@@ -1240,7 +1220,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Centro público de natación, saltos y waterpolo, todavía usado para el entrenamiento y la competición de alto nivel junto con la natación comunitaria.',
       it: 'Centro pubblico di nuoto, tuffi e pallanuoto, ancora usato per l\'allenamento e la competizione agonistica insieme al nuoto comunitario.',
     },
-    detailRect: { x: 0.72, y: 0.45, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'London Aquatics Centre (24758261073).jpg',
       photographer: 'Tom Parnell',
@@ -1313,14 +1292,13 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Torre de oficinas multiarrendatario con plaza pública en planta baja y bar-restaurante privado en la parte superior.',
       it: 'Torre per uffici multi-inquilino con piazza pubblica al piano terra e bar-ristorante privato in cima.',
     },
-    detailRect: { x: 0.35, y: 0.15, w: 0.32, h: 0.28 },
     image: {
       commonsFile: '30 St Mary Axe from Leadenhall Street.jpg',
       photographer: 'Aurelien Guichard',
       license: 'CC BY-SA 2.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe_from_Leadenhall_Street.jpg',
-      width: 1280,
-      height: 853,
+      width: 1167,
+      height: 1600,
     },
     extraImages: [
       {
@@ -1378,7 +1356,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'En pleno uso comercial y residencial; las plantas superiores albergan el mirador público View from The Shard.',
       it: 'In pieno uso commerciale e residenziale; i piani superiori ospitano il belvedere pubblico View from The Shard.',
     },
-    detailRect: { x: 0.35, y: 0.35, w: 0.35, h: 0.30 },
     image: {
       commonsFile: 'File:The Shard from the bottom.jpg',
       photographer: 'Rafa Esteve',
@@ -1448,7 +1425,6 @@ export const EUROPE_BRITISH_BUILDINGS: Building[] = [
       es: 'Galería de arte pública en funcionamiento, que exhibe las pinturas de la National Gallery de 1250 a 1500.',
       it: 'Galleria d\'arte pubblica in funzione, che espone i dipinti della National Gallery dal 1250 al 1500.',
     },
-    detailRect: { x: 0.52, y: 0.10, w: 0.30, h: 0.40 },
     image: {
       commonsFile: 'File:Sainsbury Wing, National Gallery, London, March 2015 (01).JPG',
       photographer: 'Ardfern',
