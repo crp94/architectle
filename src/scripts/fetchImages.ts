@@ -214,12 +214,12 @@ type ImageJob = {
 };
 
 function jobsForBuilding(building: Building): ImageJob[] {
-  const jobs: ImageJob[] = [{
-    slug: building.id,
-    label: building.id,
-    commonsFile: building.image.commonsFile,
-    imageIndex: 1,
-  }];
+  const jobs: ImageJob[] = [];
+  if (building.image) {
+    jobs.push({
+      slug: building.id, label: building.id, commonsFile: building.image.commonsFile, imageIndex: 1,
+    });
+  }
   for (const [i, extra] of (building.extraImages ?? []).entries()) {
     jobs.push({
       slug: building.id,

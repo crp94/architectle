@@ -827,17 +827,12 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       it: 'Continua a funzionare come grande magazzino ai piani inferiori mentre quelli superiori vengono convertiti in uffici; monumento culturale ceco protetto dal 2019.',
     },
     image: {
-      // Exterior street view of the hexagonal-module facade, taken 2013.
-      // Machoninová is living (b. 1928) and Machonin died 1990 (36 years,
-      // well inside the 70-year window), so exterior-only applies to both;
-      // this is an exterior. Rect sits on a hexagon facet junction of the
-      // facade, away from sky and pavement.
-      commonsFile: 'File:Kotva Department Store, Prague.jpg',
-      photographer: 'Slyronit',
+      commonsFile: 'File:OD Kotva 1.jpg',
+      photographer: 'VitVit',
       license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kotva_Department_Store,_Prague.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:OD_Kotva_1.jpg',
       width: 1600,
-      height: 1067,
+      height: 1066,
     },
     dossier: {
       en: 'Věra Machoninová and Vladimír Machonin, a married couple who ran their practice jointly, planned Kotva around a single repeating cell: a hexagon, multiplied and interlocked so that the whole footprint reads as a honeycomb rather than a block, with no facade oriented the same way as its neighbour. Five storeys rise above Náměstí Republiky and roughly as many descend below it for parking and a supermarket, threaded by ten escalators in two shafts, an unusually generous circulation for a Prague department store. The exterior hangs pressed aluminium panels and dark glazing from a reinforced concrete frame, faceted at every hexagon edge so the building reads as crystalline rather than smooth. Built with the Swedish contractor SIAB, unusual for Czechoslovakia at the time, it opened on 10 February 1975 as the largest department store in the country, publicly framed as proof of socialist abundance even as supply shortages already strained the shelves behind its glazing. It was declared a Czech cultural monument in 2019, after an earlier bid for protection had failed in 2007.',

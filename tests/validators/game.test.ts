@@ -24,6 +24,12 @@ describe('validateGame', () => {
     const before = detailKey({ id: 'b1', image }, good[0]);
     expect(detailKey({ id: 'b1', image: { commonsFile: 'New.jpg' } }, good[0])).not.toBe(before);
   });
+  it('refuses a building without a photo', () => {
+    const pool = validPool();
+    pool.buildings[0].image = null;
+    const content = { buildingIds: [pool.buildings[0].id], architectIds: [], details: {}, practice: {} };
+    expect(validateGame(pool, content, '/nowhere').map((v) => v.rule)).toEqual(['game-building-photo']);
+  });
   it('requires three or four details with labels that differ', () => {
     expect(rules({ details: {} })).toContain('details-count');
     expect(rules({ details: { b1: [good[0], good[0], good[1]] } })).toContain('detail-labels-differ');

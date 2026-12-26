@@ -42,6 +42,12 @@ exterior fabric — an interior photo of in-copyright architecture is a
 derivative work no photographer's CC licence can clear. Buildings out of
 copyright by age are unaffected.
 
+Check the country too, on Commons' "Freedom of panorama" table and the
+country's own rules page. Where photographs of modern buildings may not be
+published freely, or the rule is disputed, set `image: null`: the archive page
+keeps its text and says there is no photo, and no round can use the building.
+Remove the file in `public/buildings` in the same change.
+
 A Commons username (not a legal name) is a complete, valid photographer
 credit — do not reject or "fix" one. The rule fails only on an empty
 `photographer` field or a placeholder that credits nobody.

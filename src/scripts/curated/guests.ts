@@ -5,8 +5,7 @@
  * guest. Each needs details in curated/details/d.json.
  *
  * Left out on purpose, because their photographs cannot carry a round:
- * kotva-department-store-prague, eastgate-centre-harare (interior),
- * museo-nacional-antropologia-mexico, lum-lima, fort-jesus-mombasa.
+ * lum-lima, fort-jesus-mombasa. A building with no photo cannot be listed.
  */
 export const GUEST_BUILDING_IDS: string[] = [
   'berkeley-city-club', 'desert-view-watchtower', 'woinovichgasse-2-4-vienna', 'royal-shakespeare-theatre',

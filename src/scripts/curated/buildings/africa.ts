@@ -14,8 +14,7 @@ import type { Building } from '@/types/building';
 // therefore by architects who are themselves out of copyright in Egypt
 // (life + 50): Antonio Lasciac died 1946, Ernesto Verrucci 1945, so their work
 // has been public domain there since 1997 and 1996 respectively and freedom of
-// panorama does not arise. Al-Merrikh Stadium in Sudan is cleared differently:
-// the photographer is the architect. See the task 9d report for the full trail.
+// panorama does not arise. Al-Merrikh Stadium in Sudan carries no photo.
 //
 // wilaya-de-tizi-ouzou (added in the wikidataId-nullable fix round) has no
 // Wikidata item — neither the building nor a P84 claim on its architect's
@@ -570,14 +569,7 @@ export const AFRICA_BUILDINGS: Building[] = [
       it: 'È ancora il campo dell’Al-Merrikh SC e a Omdurman lo chiamano il Castello Rosso; non '
         + 'risulta alcuna dichiarazione di tutela.',
     },
-    image: {
-      commonsFile: 'Al-Marekh Stadium Omdurman Sudan 1964 Designed by Abdel-Moneim Mustafa 8.jpg',
-      photographer: 'Abdel-Moneim Mustafa',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Al-Marekh_Stadium_Omdurman_Sudan_1964_Designed_by_Abdel-Moneim_Mustafa_8.jpg',
-      width: 1600,
-      height: 900,
-    },
+    image: null,
     dossier: {
       en: 'Sudan became independent in 1956; Abdel-Moneim Mustafa came home from Leicester with an '
         + 'architecture degree in 1958, and by 1962 was building the stadium for Omdurman\'s Al-Merrikh '

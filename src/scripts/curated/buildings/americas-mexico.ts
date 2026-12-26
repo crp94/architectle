@@ -883,18 +883,12 @@ export const AMERICAS_MEXICO_BUILDINGS: Building[] = [
       it: 'Museo nazionale di antropologia del Messico, gestito dall\'Istituto Nazionale di Antropologia e Storia e tra i musei più visitati delle Americhe; insignito nel 2025 del Premio Principessa delle Asturie per la Concordia.',
     },
     image: {
-      // Exterior courtyard view of El Paraguas (the umbrella column), part
-      // of a dated series of exterior photos of the museum. Ramírez
-      // Vázquez d.2013 and Mijares d.2015 are both well inside the
-      // 70-year window, so exterior-only applies; this is an exterior
-      // courtyard shot, not an interior gallery. Rect sits on the column
-      // and canopy underside, away from open sky.
-      commonsFile: 'File:2019-02-24 - Museo Nacional de Antropología - 001.jpg',
-      photographer: 'Oleg Yunakov',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:2019-02-24_-_Museo_Nacional_de_Antropolog%C3%ADa_-_001.jpg',
-      width: 1200,
-      height: 1600,
+      commonsFile: 'File:Antropologia - panoramio.jpg',
+      photographer: 'Octavio Alonso Maya',
+      license: 'CC BY-SA 3.0',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Antropologia_-_panoramio.jpg',
+      width: 1600,
+      height: 1200,
     },
     dossier: {
       en: 'President López Mateos gave Pedro Ramírez Vázquez nineteen months to move the national anthropology collection out of a cramped colonial-era building and into purpose-built galleries in Chapultepec Park, and construction ran from February 1963 to the opening on 17 September 1964. Ramírez Vázquez, working with Rafael Mijares Alcérreca and Jorge Campuzano, organised the whole museum as a ring of galleries around a single courtyard, closed overhead by El Paraguas, "the umbrella": a vast concrete and aluminium canopy carried on one sculpted bronze-clad column, from which water sheets down in a ring during the rainy season. Grey Santo Tomás marble paves the courtyard; white marble, aluminium and glass line the surrounding halls, which run chronologically from the pre-Hispanic civilisations through the ethnography of Mexico\'s living indigenous peoples. Twelve archaeology rooms and eleven ethnography rooms open off the single continuous route, so a visitor can walk the whole of Mexican prehistory without doubling back. It remains one of the most visited museums in the Americas and, in 2025, received the Princess of Asturias Award for Concord.',

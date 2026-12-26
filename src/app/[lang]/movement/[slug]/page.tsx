@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { architectsByMovement, buildingsByMovement, movementById, referencedMovementIds } from '@/lib/archive';
 import { breadcrumbJsonLd, movementJsonLd } from '@/lib/jsonld';
+import { hasPhoto } from '@/types/building';
 import { t } from '@/lib/i18n';
 import { localeUrl } from '@/lib/locale';
 import { localeParam, metaDescription, pageMetadata } from '@/lib/page';
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params;
   const movement = movementById(slug);
   if (!movement) return {};
-  const work = buildingsByMovement(slug)[0];
+  const work = buildingsByMovement(slug).find(hasPhoto);
   return pageMetadata({
     pathname: `/movement/${slug}`,
     locale,

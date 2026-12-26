@@ -8,7 +8,8 @@ import type { Building } from '@/types/building';
 // "Incidental views of …" maintenance category were discarded rather than
 // used, because none of the eight countries in this slice has a freedom-of-
 // panorama exception and those tags say explicitly that cropping in on the
-// depicted work is not permitted.
+// depicted work is not permitted. Modern buildings here therefore carry no
+// photo (`image: null`).
 //
 // `wikidataId: ''` marks a building for which no Wikidata item exists; it is
 // a recorded gap, never a placeholder QID.
@@ -125,14 +126,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'En uso como alminar de una mezquita congregacional activa.',
       it: 'In uso come minareto di una moschea congregazionale attiva.',
     },
-    image: {
-      commonsFile: 'File:Minaret Al Muhdhar Mosque Tarim Yemen.jpg',
-      photographer: 'Jialiang Gao www.peace-on-earth.org',
-      license: 'CC BY-SA 3.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Minaret_Al_Muhdhar_Mosque_Tarim_Yemen.jpg',
-      width: 1000,
-      height: 1500,
-    },
+    image: null,
     dossier: {
       en: 'Tarim, in the Wadi Hadhramaut, is a town of scholars and mudbrick towers, and around 1914 it acquired the tallest earthen structure in the world. The Al-Muhdhar Mosque itself is centuries older; the minaret is a modern addition, a square shaft of sun-dried brick rising some fifty metres and finished in white lime, with the stair wound inside the thickness of the wall. Published accounts name the builder as \'Awad Salman \'Afif al-Tarimi, a local master already practised in clay lattices and domes, working under the supervision of the scholar Abu Bakr bin Shihab. That attribution is what makes the building unusual here: Hadhrami earthen architecture is normally catalogued as anonymous vernacular, and the pool that results is poorer for it. Nothing about the construction is imported — the material was dug nearby and the labour was Tarimi.',
       es: 'Tarim, en el Wadi Hadramaut, es una ciudad de sabios y de torres de adobe, y hacia 1914 adquirió la construcción de tierra más alta del mundo. La mezquita de Al-Muhdhar es en sí mucho más antigua; el alminar es un añadido moderno, un fuste cuadrado de ladrillo secado al sol que se eleva unos cincuenta metros y se remata en cal blanca, con la escalera embebida en el espesor del muro. Las fuentes publicadas nombran como constructor a \'Awad Salman \'Afif al-Tarimi, un maestro local ya experto en celosías y cúpulas de barro, bajo la supervisión del sabio Abu Bakr bin Shihab. Esa atribución es lo que hace excepcional al edificio: la arquitectura de tierra hadramí suele catalogarse como vernácula anónima. Nada de la obra es importado: el material se extrajo al lado y la mano de obra era de Tarim.',
@@ -273,14 +267,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Un cementerio real, restaurado y reabierto a los visitantes en 2021.',
       it: 'Un cimitero reale, restaurato e riaperto ai visitatori nel 2021.',
     },
-    image: {
-      commonsFile: 'File:Royal mausoleum in baghdad.jpg',
-      photographer: 'David Stanley',
-      license: 'CC BY 2.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Royal_mausoleum_in_baghdad.jpg',
-      width: 1024,
-      height: 768,
-    },
+    image: null,
     dossier: {
       en: 'Faisal I died in 1933, eleven years into a kingdom the British had built for him, and the mausoleum raised in Adhamiyah between 1934 and 1936 had to say what that kingdom was. J. Brian Cooper, the Englishman serving as the Hashemite state\'s official architect, gave it three tiled domes over a central hall, walls of beach stone faced in brick and teak joinery, and a scale that Elizabeth Bishop reads as borrowed from Britain\'s royal burial ground at Frogmore, consecrated only a few years earlier. Onto that frame he grafted Abbasid, Ottoman and pan-Arab motifs. The result is not a hybrid by accident: a post-Ottoman monarchy under British mandate needed a building that could claim descent from the caliphs and parity with European royalty at once, and Cooper built exactly that.',
       es: 'Faisal I murió en 1933, once años después de que los británicos le construyeran un reino, y el mausoleo levantado en Adhamiya entre 1934 y 1936 tenía que decir qué era ese reino. J. Brian Cooper, el inglés que ejercía de arquitecto oficial del Estado hachemí, le dio tres cúpulas alicatadas sobre una sala central, muros de canto rodado revestidos de ladrillo, carpintería de teca y una escala que Elizabeth Bishop lee como tomada del cementerio real británico de Frogmore, consagrado apenas unos años antes. Sobre ese armazón injertó motivos abasíes, otomanos y panárabes. El resultado no es híbrido por casualidad: una monarquía posotomana bajo mandato británico necesitaba un edificio capaz de reclamar a la vez descendencia de los califas y paridad con la realeza europea, y Cooper construyó exactamente eso.',
@@ -360,14 +347,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Demolido en 1982; la plaza que ocupaba es hoy la plaza Firdos.',
       it: 'Demolito nel 1982; la piazza che occupava è oggi piazza Firdos.',
     },
-    image: {
-      commonsFile: 'File:Monument to the Unknown Soldier, Baghdad.jpg',
-      photographer: 'Iraqi Post',
-      license: 'PD',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Monument_to_the_Unknown_Soldier,_Baghdad.jpg',
-      width: 1600,
-      height: 1120,
-    },
+    image: null,
     dossier: {
       en: 'The Iraqi monarchy fell in July 1958; within a year the new republic had commissioned a monument to its unknown soldier, and Rifat Chadirji, then thirty-two, built it. He took the pointed arch of Iraqi building and pulled it out of the wall into a free-standing concrete shell, so that the oldest form in the region\'s architecture arrived as a piece of mid-century engineering with nothing behind it but sky. It stood on a raised circular platform in a central Baghdad square, an open room with no walls, and it became the image of what a republican Iraq thought it looked like. It lasted twenty-three years. This photograph comes from a 1960s postcard issued by the Iraqi postal service, which is now among the few free-licensed records of the building.',
       es: 'La monarquía iraquí cayó en julio de 1958; antes de un año la nueva república había encargado un monumento a su soldado desconocido, y Rifat Chadirji, con treinta y dos años, lo construyó. Tomó el arco apuntado de la arquitectura iraquí y lo extrajo del muro hasta convertirlo en una cáscara exenta de hormigón, de modo que la forma más antigua de la región llegaba como una pieza de ingeniería de mediados de siglo sin nada detrás salvo el cielo. Se alzaba sobre una plataforma circular elevada en una plaza del centro de Bagdad: una habitación abierta y sin muros que se convirtió en la imagen de cómo el Irak republicano creía verse. Duró veintitrés años. Esta fotografía procede de una postal de los años sesenta emitida por el servicio postal iraquí, hoy uno de los pocos registros libres del edificio.',
@@ -453,14 +433,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Una mezquita congregacional en el centro de Bagdad.',
       it: 'Una moschea congregazionale nel centro di Baghdad.',
     },
-    image: {
-      commonsFile: 'File:مسجد الخلفاء في بغداد.jpg',
-      photographer: 'Osamah Ibrahim',
-      license: 'CC BY-SA 3.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1_%D9%81%D9%8A_%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF.jpg',
-      width: 1600,
-      height: 1200,
-    },
+    image: null,
     dossier: {
       en: 'In 1960 the Ministry of Awqaf handed Mohamed Makiya his first major public commission and a difficult brief: build a Friday mosque on the site of a tenth-century Abbasid foundation near the Suq al-Ghazl, and keep the thirteenth-century minaret that is the only medieval fabric left in Baghdad from the caliphate. Makiya fought for two years, unsuccessfully, to enlarge the cramped site. What he built instead is a set of separate pieces — a domed prayer hall and three brick porticoes — each sized and positioned against the minaret, which he set in a sunken court so that its base could be read. The brickwork answers the medieval shaft\'s muqarnas galleries without imitating them. It is the founding statement of the argument Makiya spent fifty years making.',
       es: 'En 1960 el Ministerio de Waqfs entregó a Mohamed Makiya su primer gran encargo público con un programa difícil: construir una mezquita aljama sobre el solar de una fundación abasí del siglo X junto al Suq al-Ghazl, conservando el alminar del siglo XIII, único resto medieval del califato que queda en pie en Bagdad. Makiya peleó dos años, sin éxito, por ampliar el estrecho solar. Lo que levantó en su lugar es un conjunto de piezas separadas —una sala de oración cupulada y tres pórticos de ladrillo— dimensionadas y situadas todas en relación con el alminar, que hundió en un patio para que pudiera leerse su base. La fábrica de ladrillo responde a las galerías de mocárabes del fuste medieval sin imitarlas. Es el enunciado fundacional del argumento que Makiya defendió durante cincuenta años.',
@@ -540,14 +513,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Oficinas.',
       it: 'Uffici.',
     },
-    image: {
-      commonsFile: 'File:مبنى اتحاد الصناعات العراقي.jpg',
-      photographer: 'Mohammad Ali Huzam',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:%D9%85%D8%A8%D9%86%D9%89_%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A.jpg',
-      width: 1600,
-      height: 1393,
-    },
+    image: null,
     dossier: {
       en: 'Behind the Federation of Industries building is an ordinary stack of office floors. In front of it Rifat Chadirji hung what he called a flying wall: a free-standing brick screen of projecting balconies and vertical fins, held off the glass, reading from the street as a rhythm of arches and points, protrusions and voids. The device is borrowed from the traditional Baghdadi house, where the shaded outer layer does the environmental work; here it also hides the repetition of the plan and gives a speculative office block the weight of a public building. Chadirji built it in 1966, at the height of his practice Iraq Consult, and it remains the clearest surviving demonstration of what he meant by international regionalism: modern construction, regional shadow.',
       es: 'Detrás del edificio de la Federación de Industrias hay un apilamiento corriente de plantas de oficina. Delante, Rifat Chadirji colgó lo que llamó un muro volante: una pantalla exenta de ladrillo hecha de balcones volados y aletas verticales, separada del vidrio, que desde la calle se lee como un ritmo de arcos y puntas, salientes y vacíos. El recurso procede de la casa tradicional bagdadí, donde la capa exterior sombreada hace el trabajo ambiental; aquí oculta además la repetición de la planta y da a un bloque de oficinas especulativo el peso de un edificio público. Chadirji lo construyó en 1966, en el apogeo de su estudio Iraq Consult, y sigue siendo la demostración conservada más clara de lo que entendía por regionalismo internacional: construcción moderna, sombra regional.',
@@ -607,14 +573,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Depósito de agua, restaurante y mirador público; reabiertas en marzo de 2016 tras cuatro años de reforma.',
       it: 'Riserva idrica, ristorante e terrazza panoramica pubblica; riaperte nel marzo 2016 dopo quattro anni di lavori.',
     },
-    image: {
-      commonsFile: 'File:Kuwait tower at dusk.jpg',
-      photographer: 'Samarstha45',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kuwait_tower_at_dusk.jpg',
-      width: 1600,
-      height: 1200,
-    },
+    image: null,
     dossier: {
       en: 'The Kuwait Towers began as plumbing. The Swedish firm VBB was building the water supply of a country transformed by oil, and its chief architect Sune Lindström had already put up five groups of blunt mushroom-headed reservoirs when the Emir asked for something better at the sixth site. Lindström\'s wife, the Danish designer Malene Bjørn, produced ten schemes; three went to the ruler and one was built between 1971 and 1976. Three concrete shafts rise from a reclaimed headland, two of them pierced by spheres skinned in some forty-one thousand enamelled steel discs in eight blues, greens and greys, spiralled in a pattern that recalls a tiled dome. The lower sphere holds a tank and a restaurant; the upper one turns. A water tower became the emblem on the currency.',
       es: 'Las Torres de Kuwait empezaron siendo fontanería. La empresa sueca VBB construía el abastecimiento de agua de un país transformado por el petróleo, y su jefe de arquitectura, Sune Lindström, había levantado ya cinco grupos de depósitos romos en forma de seta cuando el emir pidió algo mejor para el sexto emplazamiento. La esposa de Lindström, la diseñadora danesa Malene Bjørn, preparó diez propuestas; tres llegaron al gobernante y una se construyó entre 1971 y 1976. Tres fustes de hormigón se alzan sobre una punta ganada al mar; dos están atravesados por esferas revestidas con unos cuarenta y un mil discos de acero esmaltado en ocho tonos de azul, verde y gris, dispuestos en espiral como los alicatados de una cúpula. La esfera baja aloja un depósito y un restaurante; la alta gira. Un depósito de agua acabó en los billetes.',
@@ -758,14 +717,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'La principal mezquita congregacional de Omán, abierta a visitantes no musulmanes fuera de las horas de oración.',
       it: 'La principale moschea congregazionale dell\'Oman, aperta ai visitatori non musulmani al di fuori degli orari di preghiera.',
     },
-    image: {
-      commonsFile: 'File:Muscat, moschea del sultano qaboos, esterno 01.jpg',
-      photographer: 'Francesco Bini',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Muscat,_moschea_del_sultano_qaboos,_esterno_01.jpg',
-      width: 1600,
-      height: 978,
-    },
+    image: null,
     dossier: {
       en: 'Sultan Qaboos launched an international competition for Oman\'s state mosque in 1993 and the commission went to Mohamed Makiya, working with Quad Design of London, with construction running from 1995 to 2001. Makiya was then in his eighties and had spent two decades in exile from Iraq; this is the last and largest work of the argument he had begun with the Khulafa Mosque forty years earlier. The prayer hall carries a single dome on a square base, clad throughout in sandstone, and the whole is held inside an arcaded court with five minarets. He drew on Persian and Ottoman precedent but pulled the ornament back towards the restraint that Ibadi practice in Oman expects — a large building that declines to be florid.',
       es: 'El sultán Qabús convocó en 1993 un concurso internacional para la mezquita del Estado omaní y el encargo recayó en Mohamed Makiya, en colaboración con Quad Design de Londres; las obras se desarrollaron entre 1995 y 2001. Makiya rondaba entonces los noventa años y llevaba dos décadas de exilio de Irak: esta es la última y mayor formulación del argumento que había iniciado cuarenta años antes con la mezquita de Al-Khulafa. La sala de oración se cubre con una única cúpula sobre base cuadrada, revestida por completo de arenisca, y el conjunto se encierra en un patio porticado con cinco alminares. Recurrió a precedentes persas y otomanos, pero contuvo el ornamento hacia la sobriedad que la práctica ibadí omaní espera: un edificio grande que renuncia a ser florido.',
@@ -825,14 +777,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Salas, patios y recorridos públicos de la Sharjah Art Foundation.',
       it: 'Sale, cortili e percorsi pubblici della Sharjah Art Foundation.',
     },
-    image: {
-      commonsFile: 'File:Section of Al Mureijah Square, a part of the Sharjah Art Foundation.jpg',
-      photographer: 'M.Ahmadani',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Section_of_Al_Mureijah_Square,_a_part_of_the_Sharjah_Art_Foundation.jpg',
-      width: 1600,
-      height: 1067,
-    },
+    image: null,
     dossier: {
       en: 'The Sharjah Biennial spent two decades in borrowed rooms before the Art Foundation asked Mona El Mousfy for buildings of its own. Her answer, finished in 2013, refuses the single museum box: five new concrete galleries are threaded through six restored courtyard houses in the old Al Mureijah quarter, and the alleys, stairs and roof terraces between them stay open to the town. Inside, the new volumes are column-free and lit from above; outside, they hold the height and grain of the coral-stone houses they sit against, so that a visitor moves between 1930s plasterwork and a raw concrete gallery without a threshold announcing either. The scheme was shortlisted for the Aga Khan Award for Architecture in 2019, and it is the most sustained argument yet for building contemporary art space inside a Gulf historic centre.',
       es: 'La Bienal de Sharjah pasó dos décadas en salas prestadas antes de que la Fundación de Arte pidiera a Mona El Mousfy edificios propios. Su respuesta, terminada en 2013, rechaza la caja museística única: cinco salas nuevas de hormigón se entretejen con seis casas de patio restauradas en el viejo barrio de Al Mureijah, y los callejones, escaleras y azoteas intermedios siguen abiertos a la ciudad. Por dentro, los volúmenes nuevos carecen de pilares y se iluminan desde arriba; por fuera, mantienen la altura y el grano de las casas de piedra de coral contra las que se apoyan, de modo que el visitante pasa de un revoco de los años treinta a una sala de hormigón visto sin que ningún umbral anuncie el cambio. El proyecto fue finalista del Premio Aga Khan de Arquitectura en 2019.',
@@ -892,14 +837,7 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Museo y centro de visitantes del yacimiento arqueológico de Mleiha.',
       it: 'Museo e centro visitatori del sito archeologico di Mleiha.',
     },
-    image: {
-      commonsFile: 'File:The Mleiha Archaeological Centre, built around a 4,500 year old Umm Al Nar Tomb.jpg',
-      photographer: 'Alexandermcnabb',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:The_Mleiha_Archaeological_Centre,_built_around_a_4,500_year_old_Umm_Al_Nar_Tomb.jpg',
-      width: 1600,
-      height: 1200,
-    },
+    image: null,
     dossier: {
       en: 'At Mleiha, in the desert interior of Sharjah below Fossil Rock, an Umm an-Nar tomb of about 2300 BCE sits in the open. Sumaya Dabbagh\'s centre, opened in January 2016, is generated from that circle: concentric low walls of sand-coloured stone swing around the tomb, setting up a processional approach and then dropping the two thousand square metres of gallery, café and service below the horizon line. The building is deliberately quiet — Dabbagh has said the point was to show the archaeology rather than take the attention — and it works by shade, mass and indirect light rather than by silhouette. It is among the first major public buildings in the Emirates by a practice founded and led by a woman, and it took a Cityscape Global award in its opening year.',
       es: 'En Mleiha, en el interior desértico de Sharjah al pie de Fossil Rock, una tumba de tipo Umm an-Nar de hacia 2300 a. C. permanece al descubierto. El centro de Sumaya Dabbagh, inaugurado en enero de 2016, se genera a partir de ese círculo: muros bajos concéntricos de piedra del color de la arena giran en torno a la tumba, organizan una aproximación ceremonial y luego hunden bajo la línea del horizonte los dos mil metros cuadrados de salas, cafetería y servicios. El edificio es deliberadamente callado —Dabbagh ha dicho que se trataba de mostrar la arqueología y no de acaparar la atención— y trabaja con la sombra, la masa y la luz indirecta antes que con la silueta. Es uno de los primeros grandes edificios públicos de los Emiratos obra de un estudio fundado y dirigido por una mujer.',

@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     locale,
     title: t(locale, 'metaBuildingTitle', names),
     description: metaDescription(building.dossier[locale]),
-    image: { url: `/og/${slug}.jpg`, alt: t(locale, 'metaBuildingTitle', names) },
+    image: building.image ? { url: `/og/${slug}.jpg`, alt: t(locale, 'metaBuildingTitle', names) } : undefined,
     type: 'article',
   });
 }
@@ -109,26 +109,34 @@ export default async function BuildingPage({ params }: { params: Promise<Params>
 
         <div className="flex flex-col gap-6 md:flex-row">
           <div className="flex flex-col gap-3 md:w-1/2">
-            <GalleryFrame
-              width={building.image.width}
-              height={building.image.height}
-            >
-              <Image
-                data-testid="archive-photo"
-                src={`/buildings/${building.id}.avif`}
-                alt={buildingName}
-                width={building.image.width}
-                height={building.image.height}
-                sizes="(min-width: 768px) 50vw, 100vw"
-                style={{ width: '100%', height: 'auto' }}
-                // This is the building page's own hero — the largest
-                // above-the-fold image on first paint, and its likely LCP
-                // element — so it skips next/image's default lazy loading
-                // (design spec §7's performance pass).
-                priority
-              />
-            </GalleryFrame>
-            <PhotoCredit image={building.image} locale={locale} />
+            {building.image ? (
+              <>
+                <GalleryFrame
+                  width={building.image.width}
+                  height={building.image.height}
+                >
+                  <Image
+                    data-testid="archive-photo"
+                    src={`/buildings/${building.id}.avif`}
+                    alt={buildingName}
+                    width={building.image.width}
+                    height={building.image.height}
+                    sizes="(min-width: 768px) 50vw, 100vw"
+                    style={{ width: '100%', height: 'auto' }}
+                    // This is the building page's own hero — the largest
+                    // above-the-fold image on first paint, and its likely LCP
+                    // element — so it skips next/image's default lazy loading
+                    // (design spec §7's performance pass).
+                    priority
+                  />
+                </GalleryFrame>
+                <PhotoCredit image={building.image} locale={locale} />
+              </>
+            ) : (
+              <p data-testid="no-photo" className="bg-mat p-4 text-sm" style={{ fontFamily: theme.type.ui }}>
+                {t(locale, 'noPhotoNote')}
+              </p>
+            )}
             <a
               href={mapHref}
               target="_blank"

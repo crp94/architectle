@@ -3,6 +3,7 @@
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { m49For } from '@/lib/m49';
+import { hasPhoto } from '@/types/building';
 import { LOCALES } from '@/lib/i18n';
 import type { Pool, Violation } from './schema';
 import { DETAIL_DIR, detailRect, type DetailFile } from '../curated/details/shape';
@@ -25,6 +26,7 @@ export function validateGame(
   for (const id of buildingIds) {
     const b = pool.buildings.find((x) => x.id === id);
     if (!b) { fail('game-building-exists', id, `"${id}" is not in the pool`); continue; }
+    if (!hasPhoto(b)) { fail('game-building-photo', id, 'has no photo, so no round can use it'); continue; }
     const own = details[id] ?? [];
     if (own.length < MIN_DETAILS || own.length > MAX_DETAILS) {
       fail('details-count', id, `${own.length} details; ${MIN_DETAILS} to ${MAX_DETAILS} required`);

@@ -577,14 +577,7 @@ export const ASIA_BUILDINGS: Building[] = [
       es: 'Campo del Seoul E-Land FC desde 2015 y sede de encuentros de atletismo, conciertos y actos cívicos; un plan de renovación anunciado en 2018 prevé reducir su aforo y añadir una terraza mirador pública.',
       it: 'Campo di casa del Seoul E-Land FC dal 2015 e sede di manifestazioni di atletica, concerti ed eventi civici; un piano di ristrutturazione annunciato nel 2018 prevede di ridurne la capienza e aggiungere una terrazza panoramica pubblica.',
     },
-    image: {
-      commonsFile: 'File:Seoul_Jamsil_Main_Stadium.jpg',
-      photographer: 'Jeong seolah',
-      license: 'CC0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Seoul_Jamsil_Main_Stadium.jpg',
-      width: 1600,
-      height: 1200,
-    },
+    image: null,
     dossier: {
       en: 'Seoul\'s largest stadium replaced Dongdaemun Stadium, whose 30,000 seats were too small for international competition. Planning began in September 1976; Kim Swoo-geun took the commission and modelled the building\'s silhouette on the unbroken curve of a Joseon white porcelain moon jar, wrapping nearly 70,000 seats in a single continuous concrete rim rather than the tiered, faceted bowls common to stadium design. Piling started in 1977, the main structure in November 1978, and the stadium opened on 29 September 1984, four years before Seoul hosted the Games it was built for. It staged the 10th Asian Games in 1986 and, in 1988, the Olympic opening and closing ceremonies, athletics, the football final and equestrian jumping. Long the home of the national football team, it hosted the side\'s last match there in May 2000, before the team moved to the newly built Seoul World Cup Stadium, and it stood without a permanent tenant until Seoul E-Land FC moved in in 2015. A renovation plan announced in 2018 would cut its capacity and add a public sky deck.',
       es: 'El mayor estadio de Seúl sustituyó al Estadio de Dongdaemun, de aforo insuficiente para la competición internacional. La planificación empezó en septiembre de 1976; Kim Swoo-geun recibió el encargo y modeló la silueta del edificio sobre la curva ininterrumpida de una jarra de porcelana blanca Joseon, envolviendo casi 70 000 asientos en un único borde continuo de hormigón en vez de los tazones escalonados y facetados habituales en el diseño de estadios. La cimentación empezó en 1977, la estructura principal en noviembre de 1978, y el estadio se inauguró el 29 de septiembre de 1984. Albergó los X Juegos Asiáticos de 1986 y, en 1988, las ceremonias olímpicas de apertura y clausura, el atletismo, la final de fútbol y el salto individual de hípica. Sede durante años de la selección nacional de fútbol, acogió allí su último partido en mayo de 2000, antes de que el equipo se trasladara al nuevo Estadio de la Copa Mundial de Seúl, y quedó sin equipo fijo hasta que el Seoul E-Land FC se instaló en 2015. Un plan de renovación de 2018 prevé reducir su aforo y añadir una terraza mirador pública.',

@@ -112,6 +112,10 @@ how-to-play and no longer does):
   OAPI/Bangui Agreement countries of West Africa, where non-commercial-only
   licensing blocked the use of Francis Kéré and Mariam Kamara despite both
   being the region's own pre-assigned architects.
+- **41 buildings are described without a photograph.** They stand in countries
+  where publishing pictures of modern buildings is not clearly allowed, such as
+  Iceland, the Philippines, Nigeria and Iraq. Their pages keep the text and
+  sources, and no round uses them.
 - **Some real, documented architects have no free photograph of their work
   findable at all** — Minnette de Silva, Matilde Ucelay, Salima Naji, Aziza
   Chaouni and Högna Sigurðardóttir among them — set against Frank Lloyd

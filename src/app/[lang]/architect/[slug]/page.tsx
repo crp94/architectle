@@ -4,6 +4,7 @@ import { ARCHITECTS, ArchitectNotFoundError, architectById } from '@/lib/pool';
 import { buildingsByArchitect, contemporariesOf } from '@/lib/archive';
 import { MOVEMENTS } from '@/data/movements';
 import { architectJsonLd, breadcrumbJsonLd } from '@/lib/jsonld';
+import { hasPhoto } from '@/types/building';
 import { t } from '@/lib/i18n';
 import { localeUrl } from '@/lib/locale';
 import { localeParam, metaDescription, pageMetadata } from '@/lib/page';
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params;
   const architect = findArchitect(slug);
   if (!architect) return {};
-  const work = buildingsByArchitect(slug)[0];
+  const work = buildingsByArchitect(slug).find(hasPhoto);
   const facts = `${architect.name}, ${architectSpan(architect, locale)}. ${architectMovementLabel(architect, locale)}.`;
   return pageMetadata({
     pathname: `/architect/${slug}`,

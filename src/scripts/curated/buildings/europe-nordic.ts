@@ -489,14 +489,7 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Espacio privado para eventos; la sala fue restaurada y sigue en uso.',
       it: 'Spazio privato per eventi; la sala è stata restaurata ed è tuttora in uso.',
     },
-    image: {
-      commonsFile: 'Lillepaviljon 2023.jpg',
-      photographer: 'Liblikuefekt',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lillepaviljon_2023.jpg',
-      width: 1600,
-      height: 1200,
-    },
+    image: null,
     dossier: {
       en: 'Valve Pormeister was a landscape architect at the state agricultural design institute, brought in to green the steep ground below the new Song Festival Grounds on Pirita tee. She and Henno Sepmann worked up eight variants for the exhibition hall and put them to the agriculture minister Edgar Tõnurist, who chose the one that gave most ground to the trees. Pormeister therefore designed both the landscape and the building. Where the practice of the day was to clear a site and replant afterwards, she threaded a low brick hall between the alders already standing on the escarpment. The entrance wing steps down the slope in a diagonal, like a run of rapids; the closed north wall carries small windows placed off any grid, and the south and south-east faces are glass from floor to eaves — an extent of glazing almost unheard of in post-Stalinist building. It was her first major work and it made her name.',
       es: 'Valve Pormeister era paisajista en el instituto estatal de proyectos agrarios y fue llamada para ajardinar el terreno abrupto bajo el nuevo recinto de la Fiesta de la Canción, en Pirita tee. Junto a Henno Sepmann preparó ocho variantes del pabellón de exposiciones y las presentó al ministro de Agricultura Edgar Tõnurist, que eligió la que más terreno cedía a los árboles. Pormeister proyectó así el paisaje y el edificio. Cuando la práctica de la época consistía en despejar el solar y replantar después, ella enhebró una sala baja de ladrillo entre los alisos que ya crecían en el escarpe. El cuerpo de entrada baja la pendiente en diagonal, como un tramo de rápidos; el muro norte, ciego, lleva ventanas pequeñas colocadas al margen de toda retícula, y las caras sur y sudeste son vidrio desde el suelo hasta el alero, una superficie acristalada casi inaudita en la construcción postestalinista. Fue su primera obra importante y la que le dio nombre.',
@@ -552,14 +545,7 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo de la Iglesia de Suecia, abierta a los visitantes.',
       it: 'Chiesa parrocchiale attiva della Chiesa di Svezia, aperta ai visitatori.',
     },
-    image: {
-      commonsFile: 'Lewerentz St Petri kyrka Klikppan.JPG',
-      photographer: 'Boberger. Photo: Bengt Oberger',
-      license: 'CC BY 3.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lewerentz_St_Petri_kyrka_Klikppan.JPG',
-      width: 1600,
-      height: 1071,
-    },
+    image: null,
     dossier: {
       en: 'Sigurd Lewerentz was seventy-seven when he began St Peter\'s, and he personally supervised the whole of its construction. The church sits in the town park behind a low wall, an almost windowless mass of dark hard-fired brick, most of it from the Helsingborg steam brickworks. Inside there is no relief from the material: the vaults, the walls, the uneven floor, the altar, the pews, the pulpit and the bishop\'s chair are the same brick, and the light that reaches them is scarce and lateral. The font is a natural shell from the Indian Ocean. At the consecration on 27 November 1966, Bishop Martin Lindström said the building made "no attempt to resemble churches of past ages". The chairs in the nave were originally designed by P. V. Jensen-Klint for Grundtvig\'s Church in Copenhagen.',
       es: 'Sigurd Lewerentz tenía setenta y siete años cuando empezó San Pedro, y supervisó personalmente todo el proceso de obra. La iglesia se alza en el parque urbano tras un muro bajo, como una masa casi ciega de ladrillo oscuro de cocción dura, procedente en su mayor parte de la tejería de vapor de Helsingborg. Dentro no hay tregua respecto del material: las bóvedas, los muros, el pavimento irregular, el altar, los bancos, el púlpito y la cátedra son del mismo ladrillo, y la luz que los alcanza es escasa y lateral. La pila bautismal es una concha natural del océano Índico. En la consagración, el 27 de noviembre de 1966, el obispo Martin Lindström dijo que el edificio no hacía «intento alguno de parecerse a las iglesias de épocas pasadas». Las sillas de la nave fueron diseñadas originalmente por P. V. Jensen-Klint para la iglesia de Grundtvig, en Copenhague.',
@@ -892,14 +878,7 @@ export const EUROPE_NORDIC_BUILDINGS: Building[] = [
       es: 'Sala de conciertos y centro de congresos, abierto a diario; el vestíbulo es un interior público.',
       it: 'Sala da concerto e centro congressi, aperto ogni giorno; il foyer è un interno pubblico.',
     },
-    image: {
-      commonsFile: '*Das Opern- und Konzerthaus in Reykjavik. 02.jpg',
-      photographer: 'Holger Uwe Schmitt',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:*Das_Opern-_und_Konzerthaus_in_Reykjavik._02.jpg',
-      width: 1600,
-      height: 925,
-    },
+    image: null,
     dossier: {
       en: 'Harpa was designed by the Copenhagen firm Henning Larsen Architects with the Icelandic office Batteríið and the Danish-Icelandic artist Olafur Eliasson, as the cultural anchor of a large harbour redevelopment at Austurhöfn. Construction began in 2007 and stopped in 2008 when the Icelandic banking system collapsed, taking the developer with it; the government decided to fund the rest of the half-built hall, and for several years it was the only construction site in the country. That history is part of what the building means in Reykjavík. The façade is its argument: a steel framework clad in geometric glass panels of different colours, worked out with Eliasson from the basalt landscape of Iceland, which turns the whole seaward front into a changing screen of reflections off the harbour. The opening concert was on 4 May 2011, and Harpa won the Mies van der Rohe Award in 2013.',
       es: 'Harpa fue proyectada por el estudio copenhagués Henning Larsen Architects junto al despacho islandés Batteríið y el artista danés-islandés Olafur Eliasson, como pieza cultural de una gran operación portuaria en Austurhöfn. Las obras comenzaron en 2007 y se detuvieron en 2008, cuando se hundió el sistema bancario islandés y arrastró consigo al promotor; el gobierno decidió financiar el resto de la sala a medio construir y durante varios años fue la única obra en marcha del país. Esa historia forma parte de lo que el edificio significa en Reikiavik. La fachada es su argumento: una estructura de acero revestida de paneles geométricos de vidrio de distintos colores, resueltos con Eliasson a partir del paisaje basáltico islandés, que convierte todo el frente al mar en una pantalla cambiante de reflejos del puerto. El concierto inaugural fue el 4 de mayo de 2011 y Harpa obtuvo el Premio Mies van der Rohe en 2013.',
