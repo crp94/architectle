@@ -35,7 +35,7 @@ export default defineConfig({
     command: `npm run build && npm run start -- -p ${PORT}`,
     url: BASE_URL,
     reuseExistingServer: !process.env.CI,
-    timeout: 300_000,
+    timeout: 600_000,
     env: { NEXT_PUBLIC_E2E_TEST_MODE: '1' },
   },
 });

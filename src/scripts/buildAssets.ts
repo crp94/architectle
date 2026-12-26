@@ -46,22 +46,24 @@ function credited(image: (typeof BUILDINGS)[number]['image']): string {
 
 const names = new Map(ARCHITECTS.map((a) => [a.id, a.name]));
 
-async function buildingImages(b: (typeof BUILDINGS)[number]): Promise<void> {
-  const photo = `public/buildings/${b.id}.avif`;
+async function buildingImages(b: (typeof BUILDINGS)[number], brand: Awaited<ReturnType<typeof text>>): Promise<void> {
   const thumb = `public/t/${b.id}.avif`;
   const card = `public/og/${b.id}.jpg`;
-  if (!existsSync(thumb)) await sharp(photo).resize(480, 360, { fit: 'cover' }).avif({ quality: 50, effort: 2 }).toFile(thumb);
+  if (existsSync(thumb) && existsSync(card)) return;
+  // Decoding is the slow part, so both pictures share one.
+  const { data, info } = await sharp(`public/buildings/${b.id}.avif`).raw().toBuffer({ resolveWithObject: true });
+  const photo = () => sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } });
+  if (!existsSync(thumb)) await photo().resize(480, 360, { fit: 'cover' }).avif({ quality: 50, effort: 2 }).toFile(thumb);
   if (existsSync(card)) return;
   const { ink, paper } = theme.color;
-  const [title, architect, credit, brand] = await Promise.all([
+  const [title, architect, credit] = await Promise.all([
     text(b.name.en, 46, W - 80, paper),
     text(names.get(b.architectId) ?? '', 28, W - 420, paper),
     text(`${credited(b.image)}, ${b.image.license}, ${t('en', 'provenanceModified').toLowerCase()}`, 16, 420, paper),
-    text('Architectle', 28, 300, paper),
   ]);
   await sharp({ create: { width: W, height: H, channels: 3, background: ink } })
     .composite([
-      { input: await sharp(photo).resize(W, H - BAND, { fit: 'cover' }).toBuffer(), left: 0, top: 0 },
+      { input: await photo().resize(W, H - BAND, { fit: 'cover' }).png({ compressionLevel: 0 }).toBuffer(), left: 0, top: 0 },
       { input: title.input, left: 40, top: H - BAND + 24 },
       { input: architect.input, left: 40, top: H - 34 - architect.height },
       { input: brand.input, left: W - 40 - brand.width, top: H - 58 - brand.height },
@@ -92,7 +94,8 @@ async function main(): Promise<void> {
   // rather than publish cards nobody can read.
   const [narrow, wide] = await Promise.all(['iiii', 'WWWW'].map((v) => text(v, 40, W, theme.color.ink)));
   if (wide.width <= narrow.width * 1.5) throw new Error('share cards: the font did not load');
-  const jobs = [...LOCALES.map((l) => () => siteCard(l)), ...BUILDINGS.map((b) => () => buildingImages(b))];
+  const brand = await text('Architectle', 28, 300, theme.color.paper);
+  const jobs = [...LOCALES.map((l) => () => siteCard(l)), ...BUILDINGS.map((b) => () => buildingImages(b, brand))];
   const worker = async () => {
     for (let job = jobs.shift(); job; job = jobs.shift()) await job();
   };
