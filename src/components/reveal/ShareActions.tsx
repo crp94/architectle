@@ -40,7 +40,8 @@ export function ShareActions({ text, building, locale }: { text: string; buildin
       link.href = url;
       link.download = 'architectle.png';
       link.click();
-      URL.revokeObjectURL(url);
+      // Some browsers read the file only after the click has returned.
+      setTimeout(() => URL.revokeObjectURL(url), 60_000);
       setStatus(null);
     } catch {
       setStatus('shareImageFailed');
