@@ -88,6 +88,10 @@ async function siteCard(locale: (typeof LOCALES)[number]): Promise<void> {
 
 async function main(): Promise<void> {
   for (const dir of ['public/t', 'public/og']) mkdirSync(dir, { recursive: true });
+  // Without a working font every letter is the same empty box. Stop the build
+  // rather than publish cards nobody can read.
+  const [narrow, wide] = await Promise.all(['iiii', 'WWWW'].map((v) => text(v, 40, W, theme.color.ink)));
+  if (wide.width <= narrow.width * 1.5) throw new Error('share cards: the font did not load');
   const jobs = [...LOCALES.map((l) => () => siteCard(l)), ...BUILDINGS.map((b) => () => buildingImages(b))];
   const worker = async () => {
     for (let job = jobs.shift(); job; job = jobs.shift()) await job();
