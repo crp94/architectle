@@ -5,19 +5,20 @@
 // narrower:
 //   1. run the validators and report violations in a form Task 9's curator
 //      agents can act on directly;
-//   2. derive `architect.workRegions` / `architect.workCentroid` from the
-//      architect's buildings, so those two fields can never be hand-typed
-//      out of sync with the pool that sources them;
-//   3. write the two JSON files `src/lib/pool.ts` imports, and print a
-//      coverage summary so a curator can see how close to the edge the pool
+//   2. write the archive JSON `src/lib/pool.ts` imports and the slim game
+//      files `src/lib/game.ts` imports (see gameFiles.ts);
+//   3. print a coverage summary so a curator can see how close to the edge the pool
 //      sits before adding the next building.
 import { mkdirSync, writeFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { LOCALES } from '@/lib/i18n';
 import type { Building } from '@/types/building';
 import type { Architect } from '@/types/architect';
-import { m49For } from '@/lib/m49';
-import { centroid } from '@/lib/geo';
+import { MOVEMENTS } from '@/data/movements';
+import { PRACTICE } from './curated/practice';
+import { validateGame } from './validators/game';
+import { buildGameFiles, copyGamePhotos, gameContent } from './gameFiles';
 import {
   validateSchema, validateCrossRefs, validateImages, validateProvenance, validateCoverage, validateFeatured,
   ERA_MIN, GEOGRAPHY_MAX, GEOGRAPHY_MIN, GENDER_MIN, MAX_BUILDINGS_PER_ARCHITECT, CANON_TIER_MIN,
@@ -31,81 +32,9 @@ const DIMENSIONS_RULE = 'image-dimensions-recorded';
 // featured.ts) — downgraded together by `--allow-featured-gaps` while Wave
 // V2-3's curation fan-out is still topping architects up to 2+ buildings.
 const FEATURED_RULES = new Set(['featured-architect-exists', 'featured-min-buildings']);
-// M49 spec §4.4: "keep every subregion holding ≥15% of an architect's output."
-const WORK_REGION_THRESHOLD = 0.15;
-const EPSILON = 1e-9;
-
-// The per-item validators (each violation is about one building or
-// architect in isolation) vs. the one pool-global validator (every
-// violation is about the shape of the whole pool). `--skip-coverage` runs
-// only the former — see `main` below.
-const PER_ITEM_VALIDATORS = [validateSchema, validateCrossRefs, validateImages, validateProvenance] as const;
-
-// --- Derivation -----------------------------------------------------------
-// The reason this script exists rather than the two fields being hand-typed:
-// `workRegions` and `workCentroid` are *sourced* facts about an architect's
-// built work, not curatorial judgement, so nothing upstream of this function
-// is allowed to set them — whatever a curated source file supplies for these
-// two fields is discarded and recomputed here, every run.
-//
-// Ruling A: `workRegions` MUST be UN M49 *subregion* strings, verbatim
-// (e.g. "South-eastern Asia"), because `compareRegion` (Task 6) matches
-// against exactly that vocabulary via `REGION_OF_SUBREGION`. A region-level
-// name ("Asia"), free text, or a country name here would make every EXACT
-// and REGION match silently collapse to NONE for every real architect.
-export type ArchitectGeography = { workRegions: string[]; workCentroid: { lat: number; lon: number } };
-
-// Decision: a building co-credited to this architect (via `coArchitects`)
-// DOES contribute here, on equal footing with a building where they hold
-// `architectId`. `workRegions`/`workCentroid` describe where an architect
-// actually worked, not who a game answer credits them as — a co-authored
-// building is real, sourced practice geography, not a curatorial claim
-// about sole authorship. This is the one place `coArchitects` feeds the
-// live game: it feeds compareRegion (src/lib/axes/region.ts) for whichever
-// architect's row this is, on both sides of a guess (whether that
-// architect is today's target or the player's guess). Concretely: an
-// architect who is only ever a co-credit (e.g. Lu Wenyu, if her only pool
-// building is Ningbo Museum under Wang Shu's architectId) still gets a real
-// `workRegions`/`workCentroid` instead of `[]`/`{lat:0,lon:0}` — she is
-// never `roster()`-eligible (that stays keyed strictly to `architectId`, so
-// she can never be the day's target or a guessable answer), but if she is
-// ever curated as a primary architect on a *different* building later, her
-// region axis will already correctly include this co-authored work.
-export function deriveArchitectGeography(architectId: string, buildings: Building[]): ArchitectGeography {
-  const own = buildings.filter(
-    (b) => b.architectId === architectId || (b.coArchitects?.includes(architectId) ?? false),
-  );
-  if (own.length === 0) {
-    // Every architect referenced by no building is already a hard failure
-    // (`architect-orphan`, Task 3) that exits the process before this runs.
-    // Guarded anyway so this function never divides by zero in isolation
-    // (e.g. under direct unit test).
-    return { workRegions: [], workCentroid: { lat: 0, lon: 0 } };
-  }
-
-  const subregionCounts = new Map<string, number>();
-  for (const b of own) {
-    const m49 = m49For(b.location.countryCode);
-    // A country with no M49 assignment contributes to the architect's
-    // output total (denominator) but not to any subregion bucket — mirrors
-    // how `geographyBucketOf` treats an unmapped country in coverage.ts.
-    // In practice this pool already failed `geography-country-unmapped`
-    // before reaching derivation, but the function stays total this way
-    // regardless of call site.
-    if (!m49) continue;
-    subregionCounts.set(m49.subregion, (subregionCounts.get(m49.subregion) ?? 0) + 1);
-  }
-
-  const total = own.length;
-  const workRegions = [...subregionCounts.entries()]
-    .filter(([, count]) => count / total >= WORK_REGION_THRESHOLD - EPSILON)
-    .map(([subregion]) => subregion)
-    .sort();
-
-  const workCentroid = centroid(own.map((b) => b.location));
-
-  return { workRegions, workCentroid };
-}
+// Everything except coverage and the featured roster, which have their own
+// flags below.
+const PER_ITEM_VALIDATORS = [validateSchema, validateCrossRefs, validateImages, validateProvenance];
 
 // --- CLI args ---------------------------------------------------------------
 type Args = { allowMissingDimensions: boolean; skipCoverage: boolean; allowFeaturedGaps: boolean };
@@ -268,7 +197,7 @@ function main(): void {
   // canon-tier/max-buildings-per-architect rules in coverage.ts) — it uses
   // its default argument, the real FEATURED_ARCHITECT_IDS from
   // src/scripts/curated/featured.ts.
-  const perItemViolations = [...PER_ITEM_VALIDATORS.flatMap((v) => v(pool)), ...validateFeatured(pool)];
+  const perItemViolations = [...PER_ITEM_VALIDATORS.flatMap((v) => v(pool)), ...validateFeatured(pool), ...validateGame(pool, gameContent(pool))];
   const allViolations = skipCoverage ? perItemViolations : [...perItemViolations, ...validateCoverage(pool)];
 
   if (skipCoverage) {
@@ -302,22 +231,32 @@ function main(): void {
     process.exit(1);
   }
 
-  const finalArchitects: Architect[] = pool.architects.map((a) => {
-    const { workRegions, workCentroid } = deriveArchitectGeography(a.id, pool.buildings);
-    return { ...a, workRegions, workCentroid };
-  });
-
   const dataDir = path.resolve(process.cwd(), 'src/data');
   mkdirSync(dataDir, { recursive: true });
-  writeFileSync(path.join(dataDir, 'curated-buildings.json'), `${JSON.stringify(pool.buildings, null, 2)}\n`);
-  writeFileSync(path.join(dataDir, 'curated-architects.json'), `${JSON.stringify(finalArchitects, null, 2)}\n`);
+  const write = (name: string, value: unknown, indent?: number) => (
+    writeFileSync(path.join(dataDir, `curated-${name}.json`), `${JSON.stringify(value, null, indent)}\n`)
+  );
+  write('buildings', pool.buildings, 2);
+  write('architects', pool.architects, 2);
+  write('practice', PRACTICE);
+  write('movement-index', Object.fromEntries(
+    Object.values(MOVEMENTS).map((m) => [m.id, { name: m.name, family: m.family }]),
+  ));
+  const { game, guests } = buildGameFiles(pool);
+  write('game', game.data);
+  write('guests', guests.data);
+  for (const locale of LOCALES) {
+    write(`dossiers-${locale}`, game.dossiers[locale]);
+    write(`dossiers-guests-${locale}`, guests.dossiers[locale]);
+  }
+  copyGamePhotos([...game.data.buildings, ...guests.data.buildings]);
 
-  printCoverageSummary(pool.buildings, finalArchitects);
+  printCoverageSummary(pool.buildings, pool.architects);
 }
 
 // Only run the CLI when this file is executed directly (`tsx
 // buildCuratedPool.ts`, i.e. `npm run data:curate`), not when it's imported
-// — e.g. by a unit test importing `deriveArchitectGeography` — where
+// — where
 // running the full I/O path (reading curated/, writing JSON, calling
 // process.exit) would be an unwanted side effect.
 //

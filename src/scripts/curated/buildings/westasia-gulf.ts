@@ -44,7 +44,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Destruido en 2014; el solar está vacío.',
       it: 'Distrutto nel 2014; il sito è spoglio.',
     },
-    detailRect: { x: 0.3, y: 0.2, w: 0.36, h: 0.36 },
     image: {
       commonsFile: 'File:Muhammad Al-Durri Shrine.jpg',
       photographer: 'Mustafa Wahhudi',
@@ -126,7 +125,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'En uso como alminar de una mezquita congregacional activa.',
       it: 'In uso come minareto di una moschea congregazionale attiva.',
     },
-    detailRect: { x: 0.3, y: 0.32, w: 0.4, h: 0.28 },
     image: {
       commonsFile: 'File:Minaret Al Muhdhar Mosque Tarim Yemen.jpg',
       photographer: 'Jialiang Gao www.peace-on-earth.org',
@@ -194,14 +192,13 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Un monumento a los caídos, en mal estado y de difícil acceso.',
       it: 'Un memoriale di guerra, in cattivo stato e difficile da raggiungere.',
     },
-    detailRect: { x: 0.25, y: 0.35, w: 0.45, h: 0.3 },
     image: {
       commonsFile: 'File:Basra Memorial Side View.jpg',
       photographer: 'BMarinca',
       license: 'CC BY-SA 4.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Basra_Memorial_Side_View.jpg',
-      width: 1600,
-      height: 1200,
+      width: 1200,
+      height: 1600,
     },
     dossier: {
       en: 'Unveiled in March 1929, the Basra Memorial is the Imperial War Graves Commission\'s record of the Mesopotamian campaign, in which Britain invaded Ottoman Iraq and then governed it under mandate. It names the missing of 1914 to 1921 across sixty-eight panels, and the way it names them is part of its history: of 40,682 dead commemorated, 7,385 British personnel and Indian officers are listed individually, while 33,256 Indian non-commissioned soldiers appear only by unit. Edward Prioleau Warren, an English Gothic Revivalist with almost no other work outside Britain, gave it a long stone-and-brick colonnade around a court. The building has since been moved once and left almost unvisitable, so that a monument built to make a war legible has itself become hard to read.',
@@ -276,7 +273,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Un cementerio real, restaurado y reabierto a los visitantes en 2021.',
       it: 'Un cimitero reale, restaurato e riaperto ai visitatori nel 2021.',
     },
-    detailRect: { x: 0.32, y: 0.22, w: 0.36, h: 0.36 },
     image: {
       commonsFile: 'File:Royal mausoleum in baghdad.jpg',
       photographer: 'David Stanley',
@@ -364,7 +360,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Demolido en 1982; la plaza que ocupaba es hoy la plaza Firdos.',
       it: 'Demolito nel 1982; la piazza che occupava è oggi piazza Firdos.',
     },
-    detailRect: { x: 0.3, y: 0.3, w: 0.38, h: 0.34 },
     image: {
       commonsFile: 'File:Monument to the Unknown Soldier, Baghdad.jpg',
       photographer: 'Iraqi Post',
@@ -458,7 +453,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Una mezquita congregacional en el centro de Bagdad.',
       it: 'Una moschea congregazionale nel centro di Baghdad.',
     },
-    detailRect: { x: 0.55, y: 0.35, w: 0.16, h: 0.28 },
     image: {
       commonsFile: 'File:مسجد الخلفاء في بغداد.jpg',
       photographer: 'Osamah Ibrahim',
@@ -546,7 +540,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Oficinas.',
       it: 'Uffici.',
     },
-    detailRect: { x: 0.3, y: 0.3, w: 0.38, h: 0.34 },
     image: {
       commonsFile: 'File:مبنى اتحاد الصناعات العراقي.jpg',
       photographer: 'Mohammad Ali Huzam',
@@ -614,7 +607,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Depósito de agua, restaurante y mirador público; reabiertas en marzo de 2016 tras cuatro años de reforma.',
       it: 'Riserva idrica, ristorante e terrazza panoramica pubblica; riaperte nel marzo 2016 dopo quattro anni di lavori.',
     },
-    detailRect: { x: 0.17, y: 0.28, w: 0.18, h: 0.29 },
     image: {
       commonsFile: 'File:Kuwait tower at dusk.jpg',
       photographer: 'Samarstha45',
@@ -696,7 +688,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'El centro cívico del Barrio Diplomático de Riad.',
       it: 'Il centro civico del Quartiere Diplomatico di Riad.',
     },
-    detailRect: { x: 0.28, y: 0.3, w: 0.42, h: 0.32 },
     image: {
       commonsFile: 'File:أزقة ساحة الكِنْدي (8828210090).jpg',
       // Credited verbatim from the file page, including the non-breaking
@@ -705,8 +696,8 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       photographer: 'Ali from Riyadh\u00A0: ) from Riyadh, Saudi Arabia',
       license: 'CC BY 2.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:%D8%A3%D8%B2%D9%82%D8%A9_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%83%D9%90%D9%86%D9%92%D8%AF%D9%8A_(8828210090).jpg',
-      width: 1600,
-      height: 1200,
+      width: 1200,
+      height: 1600,
     },
     dossier: {
       en: 'Riyadh\'s Diplomatic Quarter was laid out in the early 1980s as a self-contained district of embassies and official housing, and Al-Kindi Plaza is the piece that had to make it a place rather than a compound. Ali Al-Shuaibi and Abdul-Rahman Al-Hussaini of the Riyadh practice Beeah strung twenty-six thousand square metres of limestone-faced building along the secondary streets, then cut it with shaded alleys and courtyards that funnel into a maidan facing the district mosque. Almost nothing is tall; the shade comes from mass and narrowness rather than from mechanical cooling. The Aga Khan Award jury gave it the 1989 prize for holding the traditional relationship between the mosque and the other public services, and for landscaping that works with desert plants as a self-sustaining system.',
@@ -767,7 +758,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'La principal mezquita congregacional de Omán, abierta a visitantes no musulmanes fuera de las horas de oración.',
       it: 'La principale moschea congregazionale dell\'Oman, aperta ai visitatori non musulmani al di fuori degli orari di preghiera.',
     },
-    detailRect: { x: 0.32, y: 0.28, w: 0.36, h: 0.34 },
     image: {
       commonsFile: 'File:Muscat, moschea del sultano qaboos, esterno 01.jpg',
       photographer: 'Francesco Bini',
@@ -835,7 +825,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Salas, patios y recorridos públicos de la Sharjah Art Foundation.',
       it: 'Sale, cortili e percorsi pubblici della Sharjah Art Foundation.',
     },
-    detailRect: { x: 0.3, y: 0.32, w: 0.4, h: 0.32 },
     image: {
       commonsFile: 'File:Section of Al Mureijah Square, a part of the Sharjah Art Foundation.jpg',
       photographer: 'M.Ahmadani',
@@ -903,7 +892,6 @@ export const WESTASIA_GULF_BUILDINGS: Building[] = [
       es: 'Museo y centro de visitantes del yacimiento arqueológico de Mleiha.',
       it: 'Museo e centro visitatori del sito archeologico di Mleiha.',
     },
-    detailRect: { x: 0.3, y: 0.35, w: 0.4, h: 0.3 },
     image: {
       commonsFile: 'File:The Mleiha Archaeological Centre, built around a 4,500 year old Umm Al Nar Tomb.jpg',
       photographer: 'Alexandermcnabb',

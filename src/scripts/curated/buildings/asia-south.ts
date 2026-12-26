@@ -35,7 +35,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Monumento y lugar de oración; la mezquita sigue en uso los viernes.',
       it: 'Monumento e luogo di preghiera; la moschea è ancora usata il venerdì.',
     },
-    detailRect: { x: 0.41, y: 0.48, w: 0.21, h: 0.24 },
     image: {
       commonsFile: 'Taj Mahal (Edited).jpeg',
       photographer: 'Yann; edited by Jim Carter',
@@ -84,7 +83,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Mezquita en uso e integrante del sitio Patrimonio Mundial de Meidán Emam.',
       it: 'Moschea in uso e parte del sito Patrimonio Mondiale di Meidan Emam.',
     },
-    detailRect: { x: 0.29, y: 0.16, w: 0.28, h: 0.30 },
     image: {
       commonsFile: '2017-09-5 Iran, Esfahan, Shah Mosque.jpg',
       photographer: 'Laurens R. Krol',
@@ -133,7 +131,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Mezquita aljama en uso y monumento protegido.',
       it: 'Moschea congregazionale in uso e monumento protetto.',
     },
-    detailRect: { x: 0.20, y: 0.45, w: 0.28, h: 0.26 },
     image: {
       commonsFile: 'Badshahi Masjid - Side View.jpg',
       photographer: 'Jalal.shahid',
@@ -192,7 +189,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Residencia oficial del presidente de la India; parte del recinto se visita como museo.',
       it: 'Residenza ufficiale del presidente dell’India; parte della tenuta è visitabile come museo.',
     },
-    detailRect: { x: 0.36, y: 0.33, w: 0.24, h: 0.22 },
     image: {
       commonsFile: 'Back of Rashtrapati Bhavan, New Delhi.jpg',
       photographer: 'Tamjeed Ahmed',
@@ -250,7 +246,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Estación terminal en servicio y sede ferroviaria.',
       it: 'Capolinea ferroviario in servizio e sede della compagnia.',
     },
-    detailRect: { x: 0.30, y: 0.42, w: 0.28, h: 0.24 },
     image: {
       commonsFile: 'Chhatrapati Shivaji Maharaj Terminus , 2025 (front view).jpg',
       photographer: 'SURYATAPA CHATTERJEE',
@@ -314,7 +309,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Restaurado entre 2016 y 2020 y abierto al público.',
       it: 'Restaurato fra il 2016 e il 2020 e aperto al pubblico.',
     },
-    detailRect: { x: 0.40, y: 0.13, w: 0.24, h: 0.24 },
     image: {
       commonsFile: 'Darul Aman Palace in Kabul.jpg',
       photographer: 'Ninaras',
@@ -372,7 +366,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Iglesia en activo de la Church of Bangladesh y monumento visitado de Barishal.',
       it: 'Chiesa in attività della Church of Bangladesh e monumento visitato di Barishal.',
     },
-    detailRect: { x: 0.52, y: 0.10, w: 0.26, h: 0.26 },
     image: {
       commonsFile: 'Oxford Mission Church Barisal.jpg',
       photographer: 'Lonely Explorer',
@@ -428,7 +421,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
     // nothing but creeper foliage, no readable architecture. Re-derived
     // from the actual image — this rect frames the coursed-granite
     // corridor columns and pergola beam the dossier describes.
-    detailRect: { x: 0.03, y: 0.32, w: 0.22, h: 0.30 },
     image: {
       commonsFile: 'Indian Institute of Management Bangalore, Central Pergola in 2015.jpg',
       photographer: 'Burhan.nameer',
@@ -500,14 +492,13 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Galería de arte en funcionamiento, que sigue exhibiendo las pinturas y relieves escultóricos de M. F. Husain y acoge exposiciones temporales.',
       it: 'Galleria d\'arte in funzione, che continua a esporre i dipinti e i rilievi scultorei di M. F. Husain e ospita mostre temporanee.',
     },
-    detailRect: { x: 0.30, y: 0.15, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:Amdavad ni gufa.jpg',
       photographer: 'Vaishal Dalal',
       license: 'CC BY-SA 3.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Amdavad_ni_gufa.jpg',
       width: 1600,
-      height: 900,
+      height: 1243,
     },
     extraImages: [
       {
@@ -558,7 +549,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Centro de artes, museo y complejo teatral en funcionamiento.',
       it: 'Centro d’arte, museo e complesso teatrale in funzione.',
     },
-    detailRect: { x: 0.52, y: 0.33, w: 0.30, h: 0.26 },
     image: {
       commonsFile: '2022 July - JawaharKalaKendra Jaipur 13.jpg',
       photographer: 'Chainwit.',
@@ -607,7 +597,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Hotel en funcionamiento.',
       it: 'Albergo in funzione.',
     },
-    detailRect: { x: 0.56, y: 0.14, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'Kandalama Hotel, Dambulla-Arch.GeoffreyBawa-SriLanka.jpg',
       photographer: 'JanManu',
@@ -656,7 +645,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Sala budista de meditación en uso, dedicada sobre todo a la meditación y el descanso más que al culto.',
       it: 'Sala buddhista di meditazione in uso, dedicata soprattutto alla meditazione e al riposo più che al culto.',
     },
-    detailRect: { x: 0.18, y: 0.21, w: 0.30, h: 0.26 },
     image: {
       commonsFile: 'Seema Malaka side view 01.jpg',
       photographer: 'AKS.9955',
@@ -704,7 +692,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Monumento nacional y mausoleo, abierto a visitas, con guardia ceremonial.',
       it: 'Monumento nazionale e mausoleo, aperto ai visitatori, con guardia d’onore.',
     },
-    detailRect: { x: 0.06, y: 0.48, w: 0.32, h: 0.26 },
     image: {
       commonsFile: 'Mazar-e-Quaid.jpg',
       photographer: 'Saiffakbar',
@@ -763,7 +750,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Campus universitario en uso; la obra del arquitecto figura en la lista indicativa de Patrimonio Mundial de Bangladesh.',
       it: 'Campus universitario in uso; l’opera dell’architetto figura nella lista propositiva del Patrimonio Mondiale del Bangladesh.',
     },
-    detailRect: { x: 0.28, y: 0.42, w: 0.28, h: 0.26 },
     image: {
       commonsFile: 'Faculty of Arts and Humanities at University of Chittagong (15).jpg',
       photographer: 'Moheen Reeyad',
@@ -819,7 +805,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Monumento nacional, museo y parque público.',
       it: 'Monumento nazionale, museo e parco pubblico.',
     },
-    detailRect: { x: 0.30, y: 0.44, w: 0.24, h: 0.26 },
     image: {
       commonsFile: 'Independence Monument glass tower.jpg',
       photographer: 'Masumcity',
@@ -879,7 +864,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Pasarela peatonal pública y lugar de reunión.',
       it: 'Passerella pedonale pubblica e luogo di ritrovo.',
     },
-    detailRect: { x: 0.08, y: 0.36, w: 0.26, h: 0.28 },
     image: {
       commonsFile: 'A view of Tabiat-01.jpg',
       photographer: 'Mahdijiba',
@@ -928,7 +912,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Viviendas y alojamiento para huéspedes en Auroville.',
       it: 'Alloggi e ospitalità ad Auroville.',
     },
-    detailRect: { x: 0.12, y: 0.06, w: 0.30, h: 0.26 },
     image: {
       commonsFile: 'Creativity-Auroville-2.jpg',
       photographer: 'Aradhanaa',
@@ -977,7 +960,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Legislatura en funcionamiento, compartida cámara por cámara por las asambleas de Punyab y Haryana desde que la reorganización de 1966 dividió el Punyab en dos.',
       it: 'Assemblea legislativa in funzione, condivisa aula per aula dai parlamenti di Punjab e Haryana dalla riorganizzazione del 1966 che divise il Punjab in due.',
     },
-    detailRect: { x: 0.36, y: 0.16, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Palace of Assembly Chandigarh.jpg',
       photographer: 'UnpetitproleX',
@@ -1059,14 +1041,13 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Tribunal Superior conjunto en funcionamiento para los estados de Punyab y Haryana y el territorio de la Unión de Chandigarh.',
       it: "Alta Corte congiunta in funzione per gli stati del Punjab e dell'Haryana e per il territorio dell'Unione di Chandigarh.",
     },
-    detailRect: { x: 0.15, y: 0.20, w: 0.30, h: 0.35 },
     image: {
       commonsFile: 'File:Chandigarh High Court.jpg',
       photographer: 'gb pandey',
       license: 'CC BY-SA 2.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chandigarh_High_Court.jpg',
-      width: 1600,
-      height: 669,
+      width: 1024,
+      height: 770,
     },
     extraImages: [
       {
@@ -1124,7 +1105,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Oficinas gubernamentales en funcionamiento, con sus plantas repartidas desde 1966 entre las administraciones de los estados de Punyab y Haryana.',
       it: "Uffici governativi in funzione, con i piani ripartiti dal 1966 tra le amministrazioni degli stati del Punjab e dell'Haryana.",
     },
-    detailRect: { x: 0.30, y: 0.25, w: 0.32, h: 0.35 },
     image: {
       commonsFile: 'File:Secretariat facade.jpg',
       photographer: 'Lian Chang',
@@ -1195,7 +1175,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
       es: 'Jardín público, cafetería y espacio para eventos; el jardín más visitado de Katmandú.',
       it: 'Giardino pubblico, caffetteria e spazio per eventi; il giardino più visitato di Kathmandu.',
     },
-    detailRect: { x: 0.47, y: 0.24, w: 0.22, h: 0.24 },
     image: {
       commonsFile: 'Kaiser Mahal (17209853514).jpg',
       photographer: 'Jorge Láscar',
@@ -1259,7 +1238,6 @@ export const ASIA_SOUTH_BUILDINGS: Building[] = [
     // session: this rect sits over the library facade's diagnostic
     // exposed-brick geometric arches and the giant circular oculus, with
     // no foliage or sky in frame.
-    detailRect: { x: 0.52, y: 0.365, w: 0.19, h: 0.315 },
     image: {
       commonsFile: 'File:Louis Kahn Plaza, IIM Ahmedabad.jpg',
       photographer: 'Perspectives - The Photography Club, IIM Ahmedabad',

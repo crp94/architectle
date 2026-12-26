@@ -4,9 +4,6 @@ import type { Architect } from '@/types/architect';
 //
 // Countries in scope: TH, VN, KH, LA, MM, MY, SG, ID, PH.
 //
-// `workRegions` and `workCentroid` are deliberately left as [] / {0,0}:
-// `npm run data:curate` derives both from each architect's buildings and
-// overwrites whatever is typed here.
 // REMOVED BY THE SECOND CURATOR (buildings pass), with their full entries
 // recoverable from commit 26122ec:
 //   henri-maclaine-pont, vann-molyvann, tep-vattho, rizal-muslimin
@@ -33,8 +30,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 950, end: 962, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -61,8 +56,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1586, end: 1607, override: false },
     movements: [{ id: 'baroque', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -105,8 +98,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: 1694,
     floruit: { start: 1692, end: 1695, override: false },
     movements: [{ id: 'baroque', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -135,8 +126,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: 1972,
     floruit: { start: 1926, end: 1957, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -162,8 +151,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: 1960,
     floruit: { start: 1918, end: 1940, override: false },
     movements: [{ id: 'art-deco', primary: true }, { id: 'beaux-arts', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -189,8 +176,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: 1933,
     floruit: { start: 1917, end: 1932, override: false },
     movements: [{ id: 'beaux-arts', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -218,8 +203,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: 1994,
     floruit: { start: 1955, end: 1994, override: false },
     movements: [{ id: 'brutalism', primary: true }, { id: 'tropical-modernism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -245,8 +228,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1984, end: 2020, override: false },
     movements: [{ id: 'sustainable-architecture', primary: true }, { id: 'high-tech', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'tower',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -272,8 +253,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1990, end: 2020, override: false },
     movements: [{ id: 'expressionism', primary: true }, { id: 'organic-architecture', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -299,8 +278,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: 1999,
     floruit: { start: 1972, end: 1999, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -328,8 +305,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 2015, end: 2021, override: false },
     movements: [{ id: 'sustainable-architecture', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'infrastructure',
     signatureMaterial: 'concrete',
     portrait: {
@@ -355,8 +330,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1994, end: 2020, override: false },
     movements: [{ id: 'sustainable-architecture', primary: true }, { id: 'tropical-modernism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'concrete',
     portrait: {
@@ -386,8 +359,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1994, end: 2020, override: false },
     movements: [{ id: 'sustainable-architecture', primary: true }, { id: 'tropical-modernism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'concrete',
     portrait: {
@@ -413,8 +384,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: 2000,
     floruit: { start: 1961, end: 1990, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -440,8 +409,6 @@ export const ASIA_SOUTHEAST_ARCHITECTS: Architect[] = [
     died: 2017,
     floruit: { start: 1956, end: 1970, override: false },
     movements: [{ id: 'tropical-modernism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {

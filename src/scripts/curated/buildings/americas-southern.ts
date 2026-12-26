@@ -40,7 +40,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Iglesia católica en uso y sede del Museo del Aleijadinho; es el monumento más visitado de Ouro Preto.',
       it: 'Chiesa cattolica in uso e sede del Museu do Aleijadinho, il monumento più visitato di Ouro Preto.',
     },
-    detailRect: { x: 0.34, y: 0.40, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'SFrancisOuroPreto-CCBY.jpg',
       photographer: 'Sarah and Iain',
@@ -104,7 +103,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Sitio arqueológico y museo al aire libre en restauración permanente, con un museo lítico instalado en la antigua sacristía.',
       it: 'Sito archeologico e museo all\'aperto in restauro permanente, con un museo litico allestito nell\'antica sagrestia.',
     },
-    detailRect: { x: 0.40, y: 0.38, w: 0.26, h: 0.28 },
     image: {
       commonsFile: 'Facade of the new church at La Santísima Trinidad de Paraná, Paraguay.jpg',
       photographer: 'Josep M. Gracia',
@@ -160,7 +158,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Oficinas, con visitas guiadas y una cafetería en el piso dieciséis; el faro de la cúspide volvió a encenderse en 2009.',
       it: 'Uffici, con visite guidate e un caffè al sedicesimo piano; il faro sommitale è stato riacceso nel 2009.',
     },
-    detailRect: { x: 0.55, y: 0.31, w: 0.30, h: 0.22 },
     image: {
       commonsFile: 'Palacio Barolo 10.jpg',
       photographer: 'Eugenio Hansen, OFS',
@@ -214,7 +211,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Sigue en uso administrativo y alberga oficinas de los ministerios de Educación, Salud y Cultura.',
       it: 'Tuttora in uso amministrativo, ospita uffici dei ministeri dell\'istruzione, della sanità e della cultura.',
     },
-    detailRect: { x: 0.35, y: 0.35, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'MESP1.JPG',
       photographer: 'Imagens AMB',
@@ -279,7 +275,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Sigue siendo el acceso en uso del cementerio municipal y ancla un circuito turístico señalizado de las obras de Salamone en Azul.',
       it: 'È tuttora l\'ingresso in uso del cimitero comunale e ancora un circuito turistico segnalato delle opere di Salamone ad Azul.',
     },
-    detailRect: { x: 0.34, y: 0.17, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Portal del cementerio de Azul.jpg',
       photographer: 'Mrtngrsbch',
@@ -345,7 +340,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Museo de arte; la explanada bajo el vano funciona como plaza pública y acoge una feria semanal de antigüedades y manifestaciones políticas.',
       it: 'Museo d\'arte; la spianata sotto la campata funziona da piazza pubblica e ospita un mercatino settimanale dell\'antiquariato e manifestazioni politiche.',
     },
-    detailRect: { x: 0.47, y: 0.15, w: 0.28, h: 0.32 },
     image: {
       commonsFile: 'MASP São Paulo (cropped).jpg',
       photographer: 'Naldo Arruda',
@@ -418,7 +412,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Sigue funcionando como centro cultural y deportivo del SESC, con unas cinco mil personas por día.',
       it: 'Funziona tuttora come centro culturale e sportivo del SESC, con circa cinquemila persone al giorno.',
     },
-    detailRect: { x: 0.58, y: 0.25, w: 0.30, h: 0.35 },
     image: {
       commonsFile: 'Lina Bo Bardi, SESC Pompéia (5391718290).jpg',
       photographer: 'paulisson miura',
@@ -481,7 +474,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Casa museo gestionada por el Instituto Bardi, que conserva el mobiliario, el arte y la biblioteca de la pareja, y abierta a visitas concertadas.',
       it: 'Casa museo gestita dall’Instituto Bardi, che conserva l’arredamento, l’arte e la biblioteca della coppia, aperta per visite su prenotazione.',
     },
-    detailRect: { x: 0.55, y: 0.28, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:Fachada frontal da Casa de Vidro.jpg',
       photographer: 'Matheus Carvalho Teixeira',
@@ -545,7 +537,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Sede en funciones del Senado y de la Cámara de Diputados, abierta a visitas guiadas.',
       it: 'Sede in funzione del Senato e della Camera dei Deputati, aperta a visite guidate.',
     },
-    detailRect: { x: 0.30, y: 0.60, w: 0.30, h: 0.24 },
     image: {
       commonsFile: 'Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457677994).jpg',
       photographer: 'Pedro França/Agência Senado',
@@ -619,7 +610,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Catedral en funciones con capacidad para unas cuatro mil personas, con cerca de un millón de visitantes al año; sufrió una gran renovación estructural y de vidriera a partir de 2012.',
       it: 'Cattedrale in funzione con capienza per circa quattromila persone, con quasi un milione di visitatori l’anno; ha subito un importante intervento di rinnovo strutturale e delle vetrate a partire dal 2012.',
     },
-    detailRect: { x: 0.35, y: 0.35, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Catedral Metropolitana de Brasilia.jpg',
       photographer: 'Tissiana de A. de Souza',
@@ -682,7 +672,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Museo en funcionamiento y uno de los hitos más visitados de Niterói, con una galería mirador que enmarca el Pan de Azúcar y Río de Janeiro al otro lado de la bahía.',
       it: 'Museo in funzione e uno dei luoghi più visitati di Niterói, con una galleria panoramica che inquadra il Pan di Zucchero e Rio de Janeiro dall’altra parte della baia.',
     },
-    detailRect: { x: 0.28, y: 0.40, w: 0.35, h: 0.22 },
     image: {
       commonsFile: 'File:Vista Frontal do MUSEU DE ARTE CONTEMPORÂNEA DE NITERÓI... Projeto de Oscar Niemeyer.jpg',
       photographer: 'Maria Fátima Leite',
@@ -745,7 +734,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en uso; la Fundación Getty financió entre 2016 y 2017 un estudio integral de conservación de su fábrica.',
       it: 'Chiesa parrocchiale in uso; la Getty Foundation ha finanziato fra il 2016 e il 2017 uno studio integrale di conservazione della fabbrica.',
     },
-    detailRect: { x: 0.29, y: 0.50, w: 0.30, h: 0.20 },
     image: {
       commonsFile: 'Iglesia Cristo Obrero y Nuestra Señora de Lourdes.JPG',
       photographer: 'María Beatriz Rodriguez',
@@ -798,7 +786,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Sigue en uso residencial, con galerías comerciales y locales sobre la costa en la base; los espacios comunes y los ascensores se renovaron para el cuadragésimo aniversario del edificio, en 2012.',
       it: 'È tuttora in uso residenziale, con gallerie commerciali e locali sul lungomare alla base; le parti comuni e gli ascensori sono stati rinnovati per il quarantesimo anniversario dell\'edificio, nel 2012.',
     },
-    detailRect: { x: 0.13, y: 0.20, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'Edificio Cabo Corrientes.jpg',
       photographer: 'Dario Alpern',
@@ -853,7 +840,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Sitio de memoria público, accesible a toda hora desde la ruta, declarado obra de interés nacional por el Ministerio de Educación y Cultura en 2016.',
       it: 'Luogo pubblico della memoria, accessibile a ogni ora dalla strada, dichiarato opera di interesse nazionale dal Ministero dell\'Istruzione e della Cultura nel 2016.',
     },
-    detailRect: { x: 0.56, y: 0.07, w: 0.30, h: 0.22 },
     image: {
       commonsFile: 'Espacio Memorial Penal de Libertad - San José - Uruguay - 2.jpg',
       photographer: 'PabloGM555',
@@ -916,7 +902,6 @@ export const AMERICAS_SOUTHERN_BUILDINGS: Building[] = [
       es: 'Teatro regional y centro cultural en funcionamiento; desde 2022 alberga, junto al Parque Bicentenario contiguo, el festival Rock en Conce.',
       it: 'Teatro regionale e centro culturale in funzione; dal 2022 ospita, insieme al contiguo Parque Bicentenario, il festival Rock en Conce.',
     },
-    detailRect: { x: 0.42, y: 0.58, w: 0.30, h: 0.22 },
     image: {
       commonsFile: 'Teatro Regional del Biobío 02.jpg',
       photographer: 'Warko',

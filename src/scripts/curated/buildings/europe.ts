@@ -45,7 +45,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sigue siendo la cubierta de una catedral en uso; la cámara entre los dos cascos aloja una escalera pública hasta la linterna.',
       it: 'È ancora la copertura di una cattedrale in uso; il vano fra le due calotte ospita una scala pubblica fino alla lanterna.',
     },
-    detailRect: { x: 0.20, y: 0.58, w: 0.34, h: 0.22 },
     image: {
       commonsFile: 'File:Brunelleschi’s dome seen from the bell tower.jpg',
       photographer: 'Maksim Sokolov (maxergon.com)',
@@ -99,7 +98,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Propiedad privada de la familia Valmarana, abierta a visitas con horario estacional.',
       it: 'Proprietà privata della famiglia Valmarana, aperta alle visite con orario stagionale.',
     },
-    detailRect: { x: 0.30, y: 0.33, w: 0.38, h: 0.22 },
     image: {
       commonsFile: 'File:07-Villa-Rotonda-Palladio.jpg',
       photographer: 'Quinok',
@@ -152,7 +150,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Concatedral de la archidiócesis de Malta, en uso litúrgico y abierta como museo.',
       it: "Concattedrale dell'arcidiocesi di Malta, in uso liturgico e aperta come museo.",
     },
-    detailRect: { x: 0.38, y: 0.58, w: 0.24, h: 0.36 },
     image: {
       commonsFile: "File:Facade of St. John's Co-Cathedral, Valletta, Malta.jpg",
       photographer: 'Julian Lupyan',
@@ -206,7 +203,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'En parte viviendas y en parte centro cultural gestionado por la Fundació Catalunya La Pedrera, con desván y azotea abiertos al público.',
       it: 'In parte residenza e in parte centro culturale gestito dalla Fundació Catalunya La Pedrera, con sottotetto e terrazzo aperti al pubblico.',
     },
-    detailRect: { x: 0.46, y: 0.30, w: 0.28, h: 0.26 },
     image: {
       commonsFile: 'File:Casa Milà, general view.jpg',
       photographer: 'Thomas Ledl',
@@ -270,7 +266,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Basílica menor en activo, con misa diaria y oficios internacionales los domingos, y la atracción de pago más visitada de Barcelona, con un orden de cinco millones de visitantes al año.',
       it: 'Basilica minore attiva, con messa quotidiana e funzioni internazionali la domenica, e l’attrazione a pagamento più visitata di Barcellona, con circa cinque milioni di visitatori l’anno.',
     },
-    detailRect: { x: 0.45, y: 0.08, w: 0.24, h: 0.35 },
     image: {
       commonsFile: 'File:SF maig 2026.jpg',
       photographer: 'Canaan',
@@ -342,7 +337,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Parque público municipal gestionado por el Ayuntamiento de Barcelona, con entrada programada al núcleo monumental y una casa museo de Gaudí en una de las dos villas construidas.',
       it: 'Parco pubblico comunale gestito dal Comune di Barcellona, con ingresso a orario per il nucleo monumentale e una casa museo di Gaudí in una delle due ville costruite.',
     },
-    detailRect: { x: 0.63, y: 0.28, w: 0.30, h: 0.40 },
     image: {
       commonsFile: 'File:Park Güell 02.jpg',
       photographer: 'Bernard Gagnon',
@@ -413,7 +407,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Museo en las plantas principales, gestionado comercialmente por la familia Bernat, que lo compró en 1993, con las plantas superiores conservadas como viviendas y oficinas privadas.',
       it: 'Museo ai piani principali, gestito commercialmente dalla famiglia Bernat, che lo acquistò nel 1993, con i piani superiori mantenuti come abitazioni e uffici privati.',
     },
-    detailRect: { x: 0.24, y: 0.06, w: 0.38, h: 0.24 },
     image: {
       commonsFile: 'File:Casa Batllo Overview Barcelona Spain cut.jpg',
       photographer: 'ChristianSchd',
@@ -484,7 +477,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Comandancia provincial de la Guardia di Finanza, ocupada por ese cuerpo desde 1957 y sin apertura general al público.',
       it: 'Comando provinciale della Guardia di Finanza, occupato da quel corpo dal 1957 e non aperto in generale al pubblico.',
     },
-    detailRect: { x: 0.28, y: 0.28, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'File:Casa del Fascio (Como) 02.jpg',
       photographer: 'Nicola Quirico',
@@ -547,7 +539,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sede de la Academia de Atenas, academia nacional de Grecia, desde 1926.',
       it: "Sede dell'Accademia di Atene, accademia nazionale della Grecia, dal 1926.",
     },
-    detailRect: { x: 0.33, y: 0.32, w: 0.32, h: 0.24 },
     image: {
       commonsFile: 'File:Ακαδημία Αθηνών 5260.jpg',
       photographer: 'C messier',
@@ -600,7 +591,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Instalación de baño pública, abierta por temporada entre junio y septiembre y gestionada por la empresa municipal Matosinhos Sport.',
       it: "Impianto balneare pubblico, aperto stagionalmente fra giugno e settembre e gestito dalla società comunale Matosinhos Sport.",
     },
-    detailRect: { x: 0.12, y: 0.42, w: 0.30, h: 0.24 },
     image: {
       commonsFile: 'File:Piscina das Marés.jpg',
       photographer: 'Ricardo Saraiva de Almeida',
@@ -663,7 +653,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Principal museo de arte contemporánea de Portugal, con exposiciones rotativas en catorce salas y unos 4500 metros cuadrados de superficie expositiva.',
       it: "Principale museo d'arte contemporanea del Portogallo, con mostre a rotazione in quattordici sale e circa 4.500 metri quadrati di superficie espositiva.",
     },
-    detailRect: { x: 0.35, y: 0.18, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:Museu Serralves exterior (Porto).jpg',
       photographer: 'theginjaninja1979',
@@ -725,7 +714,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo, todavía en uso litúrgico regular, y lugar de peregrinación para estudiantes de arquitectura y turistas.',
       it: 'Chiesa parrocchiale attiva, ancora in uso liturgico regolare, e meta di pellegrinaggio per studenti di architettura e turisti.',
     },
-    detailRect: { x: 0.60, y: 0.15, w: 0.28, h: 0.28 },
     image: {
       commonsFile: "File:Marco Canavezes' Church - Alvaro Siza Vieira (1933) (197037227).jpg",
       photographer: 'Pedro Ribeiro Simões',
@@ -788,7 +776,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: "Restaurante en funcionamiento ('Submarino') y puerta de acceso de visitantes al complejo del Oceanográfico, gestionado por la concesionaria Avanqua.",
       it: "Ristorante in funzione ('Submarino') e porta d'accesso dei visitatori al complesso dell'Oceanogràfic, gestito dalla concessionaria Avanqua.",
     },
-    detailRect: { x: 0.28, y: 0.22, w: 0.30, h: 0.32 },
     image: {
       commonsFile: "File:L'Oceanografic (Valencia, Spain) 01.jpg",
       photographer: 'Felipe Gabaldón',
@@ -850,7 +837,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Museo nacional de España dependiente del Ministerio de Cultura, con más de 36.000 piezas; la ampliación del propio Moneo se inauguró en 2026.',
       it: "Museo nazionale di Spagna dipendente dal Ministero della Cultura, con oltre 36.000 pezzi; l'ampliamento dello stesso Moneo è stato inaugurato nel 2026.",
     },
-    detailRect: { x: 0.28, y: 0.40, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'File:Museo Nacional de Arte Romano 2019An002.jpg',
       photographer: 'Anual',
@@ -910,14 +896,13 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Cementerio municipal en uso de Igualada; en él está enterrado Enric Miralles, fallecido en 2000.',
       it: 'Cimitero comunale in uso di Igualada; vi è sepolto Enric Miralles, morto nel 2000.',
     },
-    detailRect: { x: 0.34, y: 0.36, w: 0.34, h: 0.22 },
     image: {
       commonsFile: "File:Nou cementiri d'Igualada - 2014 - 02.JPG",
       photographer: 'Jordiferrer',
       license: 'CC BY-SA 4.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Nou_cementiri_d%27Igualada_-_2014_-_02.JPG',
-      width: 1600,
-      height: 1200,
+      width: 1200,
+      height: 1600,
     },
     dossier: {
       en: 'Pinós and Miralles won the competition in 1984 and built the cemetery between 1985 and 1994. Instead of a walled enclosure on flat ground, they cut a shallow ravine into the hillside and made the retaining walls themselves the burial niches, so that the visitor walks downwards between the dead rather than past them; the Catalan name for the project, a riu de vides, a river of lives, describes the section rather than a metaphor. The concrete is left raw and the niche fronts rake outwards to shed rain and take flowers, which is why the wall reads as a set of tilted shelves rather than a grid. Weathering steel is used for gates and edges and rusts deliberately; timber railway sleepers are set into the ground plane in a loose scatter. The work is jointly authored — the standard credit is Miralles–Pinós — and it is often, wrongly, attributed to Miralles alone.',
@@ -963,7 +948,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sigue en uso mixto residencial y de oficinas, y figura entre los edificios singulares catalogados por el Ayuntamiento de Madrid.',
       it: "Ancora in uso misto residenziale e per uffici, e figura fra gli edifici singolari catalogati dal Comune di Madrid.",
     },
-    detailRect: { x: 0.22, y: 0.32, w: 0.34, h: 0.22 },
     image: {
       commonsFile: 'File:Torres Blancas (Madrid) 04.jpg',
       photographer: 'Luis García (Zaqarbal)',
@@ -1028,7 +1012,6 @@ export const EUROPE_BUILDINGS: Building[] = [
     // precast-concrete relief on the near facade, including several
     // perforated cells revealing the glazing behind, which is the
     // diagnostic detail described in the dossier.
-    detailRect: { x: 0.02, y: 0.27, w: 0.27, h: 0.25 },
     image: {
       commonsFile: 'File:Centro de Creación Contemporánea de Andalucía (52019071256).jpg',
       photographer: 'Kent Wang',
@@ -1081,7 +1064,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Museo de arte, arquitectura y tecnología gestionado por la Fundación EDP, emparejado con la Central Tejo a través de un jardín.',
       it: 'Museo di arte, architettura e tecnologia gestito dalla Fondazione EDP, accoppiato alla Central Tejo attraverso un giardino.',
     },
-    detailRect: { x: 0.66, y: 0.18, w: 0.28, h: 0.34 },
     image: {
       commonsFile: 'File:The MAAT (34943440096).jpg',
       photographer: 'Susanne Nilsson',
@@ -1140,7 +1122,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Museo de arte en activo y edificio ancla del distrito regenerado de Abandoibarra, en el frente fluvial de Bilbao.',
       it: 'Museo d\'arte in attività ed edificio-simbolo del distretto rigenerato di Abandoibarra, sul lungofiume di Bilbao.',
     },
-    detailRect: { x: 0.45, y: 0.10, w: 0.35, h: 0.40 },
     image: {
       commonsFile: 'File:Bilbao - Guggenheim Bilbao Museoa (28620586434).jpg',
       photographer: 'Fred Romero',
@@ -1204,13 +1185,12 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Oficinas y, desde 2022, un espacio de mirador público y eventos ("La Cloud") en sus plantas superiores.',
       it: 'Uffici e, dal 2022, uno spazio di belvedere pubblico ed eventi ("La Cloud") ai piani superiori.',
     },
-    detailRect: { x: 0.25, y: 0.40, w: 0.40, h: 0.28 },
     image: {
       commonsFile: 'File:Torre Agbar Barcelona 2015.jpg',
       photographer: 'Bjørn Erik Pedersen',
       license: 'CC BY-SA 4.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Torre_Agbar_Barcelona_2015.jpg',
-      width: 1200,
+      width: 1393,
       height: 1600,
     },
     extraImages: [
@@ -1270,7 +1250,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sede del centro de investigación Innocenti de UNICEF desde 1988, junto a un museo del arte renacentista reunido por la institución, con obras de Luca della Robbia y Botticelli.',
       it: 'Sede del centro di ricerca Innocenti dell\'UNICEF dal 1988, insieme a un museo dell\'arte rinascimentale raccolta dall\'istituzione, con opere di Luca della Robbia e Botticelli.',
     },
-    detailRect: { x: 0.55, y: 0.42, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Firenze - Florence - Piazza della Santissima Annunziata - View East on Ospedale degli Innocenti - Hospital for Foundlings, designed by Filippo Brunelleschi (1419-45) - Loggia built in 1432.jpg',
       photographer: 'Txllxt TxllxT',
@@ -1333,7 +1312,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Parte del complejo museístico de Santa Croce, todavía consagrada y usada ocasionalmente para oficios dentro del claustro de los franciscanos.',
       it: 'Parte del complesso museale di Santa Croce, ancora consacrata e usata occasionalmente per funzioni all\'interno del chiostro dei francescani.',
     },
-    detailRect: { x: 0.40, y: 0.45, w: 0.28, h: 0.28 },
     image: {
       commonsFile: 'File:Florence, Santa Croce, Cappella dei Pazzi, 1440s-70s.jpg',
       photographer: 'Armin Kleiner',
@@ -1388,7 +1366,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sala municipal de exposiciones bajo su gran salón de cubierta de cobre, tras una restauración terminada en 2012 que obtuvo un premio europeo de patrimonio en 2014.',
       it: 'Sala espositiva comunale sotto il grande salone dal tetto in rame, dopo un restauro concluso nel 2012 che ha ottenuto un premio europeo per il patrimonio nel 2014.',
     },
-    detailRect: { x: 0.15, y: 0.30, w: 0.30, h: 0.35 },
     image: {
       commonsFile: 'File:Basilica Palladiana (Vicenza) - facade on Piazza dei signori.jpg',
       photographer: 'Didier Descouens',
@@ -1451,7 +1428,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Iglesia en uso y, desde la supresión del monasterio, sede de la Fundación Cini, cuyo centro cultural ocupa los antiguos edificios monásticos que la rodean.',
       it: 'Chiesa officiata e, dalla soppressione del monastero, sede della Fondazione Cini, il cui centro culturale occupa gli antichi edifici monastici che la circondano.',
     },
-    detailRect: { x: 0.40, y: 0.30, w: 0.28, h: 0.28 },
     image: {
       commonsFile: 'File:San Giorgio Maggiore dal campanile di San Marco.jpg',
       photographer: 'TeKappa',
@@ -1520,14 +1496,13 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sigue siendo la iglesia principal del papa; el espacio entre los dos cascos aloja una escalera y un ascensor hasta una galería pública en la base de la linterna.',
       it: 'È ancora la chiesa principale del papa; lo spazio fra le due calotte ospita una scala e un ascensore fino a una galleria pubblica alla base della lanterna.',
     },
-    detailRect: { x: 0.30, y: 0.40, w: 0.40, h: 0.22 },
     image: {
       commonsFile: "File:Saint Peter's Basilica Dome 2020 P01.jpg",
       photographer: 'Fallaner',
       license: 'CC BY-SA 4.0',
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Basilica_Dome_2020_P01.jpg",
-      width: 1600,
-      height: 1200,
+      width: 1067,
+      height: 1600,
     },
     dossier: {
       en: "When Pope Paul III appointed Michelangelo chief architect of St Peter's in 1547, at seventy-one, he inherited a rebuilding already a generation old and abandoned Antonio da Sangallo the Younger's model wholesale, returning to Bramante's original centralized Greek-cross plan and designing a single crossing dome to crown it: a double shell of brick and stone, sixteen ribs pairing an inner structural vault with an outer weathering skin, raised on a drum ringed by paired Corinthian columns and sixteen tall windows. Michelangelo left only a wooden model and drawings at his death in 1564; Giacomo della Porta, entrusted with construction, raised the profile from Michelangelo's flatter hemisphere to a taller, more pointed curve before completing it in 1590, a change scholars still debate as improvement or departure. The long nave and the travertine facade seen from the piazza are not this design at all: Carlo Maderno added them between 1607 and 1614, extending the plan and burying Michelangelo's centralized silhouette from ground level. Only from a distance, or from the Vatican gardens, does the dome read as his.",
@@ -1573,7 +1548,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sede del gobierno municipal de Roma en el Palazzo Senatorio y entrada a los Museos Capitolinos en los dos palacios laterales.',
       it: 'Sede del governo comunale di Roma nel Palazzo Senatorio e ingresso ai Musei Capitolini nei due palazzi laterali.',
     },
-    detailRect: { x: 0.30, y: 0.55, w: 0.35, h: 0.28 },
     image: {
       commonsFile: 'File:Piazza del Campidoglio 2015.jpg',
       photographer: 'Kameister',
@@ -1625,7 +1599,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Biblioteca de investigación en funcionamiento del sistema de la Biblioteca Medicea Laurenciana, con la sala de lectura y el vestíbulo abiertos a los visitantes con entrada horaria junto con las Capillas Medici.',
       it: 'Biblioteca di ricerca funzionante del sistema della Biblioteca Medicea Laurenziana, con la sala di lettura e il ricetto aperti ai visitatori con biglietto a orario insieme alle Cappelle Medicee.',
     },
-    detailRect: { x: 0.05, y: 0.25, w: 0.40, h: 0.35 },
     image: {
       commonsFile: 'File:Staircase of the Laurentian LIbrary, 15th century, designed by Michelangelo; Florence (2) (48768620157).jpg',
       photographer: 'Richard Mortel',
@@ -1691,14 +1664,13 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sala de conciertos en funcionamiento, sede de la Orquesta Nacional de Oporto, el Coral Casa da Música y el Remix Ensemble, con una escuela de música anexa.',
       it: "Sala da concerto in funzione, sede dell'Orchestra Nazionale di Porto, del Coral Casa da Música e del Remix Ensemble, con una scuola di musica annessa.",
     },
-    detailRect: { x: 0.62, y: 0.30, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Casa da Música - Porto, Portugal, 2012 - 001.jpg',
       photographer: 'Rafael Lemieszek (Rkieferbaum)',
       license: 'CC BY-SA 4.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Casa_da_M%C3%BAsica_-_Porto,_Portugal,_2012_-_001.jpg',
       width: 1600,
-      height: 1045,
+      height: 931,
     },
     extraImages: [
       {
@@ -1757,7 +1729,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Sala de conciertos en funcionamiento, sede de la Orquesta Sinfónica de Tenerife, que además acoge ópera, congresos y rodajes; representada en una moneda española de cinco euros de 2011.',
       it: "Sala da concerto in funzione, sede dell'Orquesta Sinfónica de Tenerife, che ospita anche opera, congressi e riprese cinematografiche; raffigurata su una moneta spagnola da cinque euro del 2011.",
     },
-    detailRect: { x: 0.25, y: 0.65, w: 0.35, h: 0.30 },
     image: {
       commonsFile: 'File:Auditorio de Tenerife Pano.jpg',
       photographer: 'Wladyslaw (Taxiarchos228)',
@@ -1819,7 +1790,6 @@ export const EUROPE_BUILDINGS: Building[] = [
       es: 'Cine IMAX y planetario en funcionamiento dentro del complejo cultural de la Ciutat de les Arts i les Ciències.',
       it: "Cinema IMAX e planetario in funzione all'interno del complesso culturale della Ciutat de les Arts i les Ciències.",
     },
-    detailRect: { x: 0.55, y: 0.28, w: 0.32, h: 0.32 },
     image: {
       commonsFile: "File:L'Hemisfèric (Valencia) 01.jpg",
       photographer: 'Blanca García Gil',

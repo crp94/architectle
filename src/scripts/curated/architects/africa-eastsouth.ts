@@ -42,10 +42,6 @@ import type { Architect } from '@/types/architect';
 // Mutiso as primary is Kenyan and first- or second-hand. `architectId` was
 // flipped to `david-mutiso` with `karl-henrik-nostvik` moved to
 // `coArchitects`, and both portraits below rewritten accordingly.
-//
-// `workRegions` and `workCentroid` are deliberately left empty/zeroed: the
-// curation script derives both from each architect's buildings and overwrites
-// whatever is typed here.
 export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
   {
     id: 'giovanni-battista-cairati',
@@ -57,8 +53,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 1596,
     floruit: { start: 1560, end: 1596, override: false },
     movements: [{ id: 'renaissance', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -85,8 +79,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 1815,
     floruit: { start: 1786, end: 1815, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -112,8 +104,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 1946,
     floruit: { start: 1892, end: 1939, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -139,8 +129,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 1958,
     floruit: { start: 1921, end: 1949, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -166,8 +154,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 2025,
     floruit: { start: 1965, end: 1978, override: false },
     movements: [{ id: 'brutalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -195,8 +181,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1990, end: 2020, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'brick',
     portrait: {
@@ -222,8 +206,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 2022,
     floruit: { start: 1990, end: 2020, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -249,8 +231,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1998, end: 2020, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'mixed',
     portrait: {
@@ -277,8 +257,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 1871,
     floruit: { start: 1848, end: 1871, override: false },
     movements: [{ id: 'gothic-revival', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -309,8 +287,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
       { id: 'gothic-revival', primary: true },
       { id: 'art-nouveau', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -336,8 +312,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 1992,
     floruit: { start: 1965, end: 1990, override: false },
     movements: [{ id: 'brutalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -367,8 +341,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
       { id: 'sustainable-architecture', primary: true },
       { id: 'critical-regionalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'concrete',
     portrait: {
@@ -394,8 +366,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: 1987,
     floruit: { start: 1938, end: 1970, override: false },
     movements: [{ id: 'international-style', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -421,8 +391,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1990, end: 2020, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'brick',
     portrait: {
@@ -449,8 +417,6 @@ export const AFRICA_EASTSOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1980, end: 2020, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {

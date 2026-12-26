@@ -35,8 +35,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: 1668,
     floruit: { start: 1650, end: 1672, override: false },
     movements: [{ id: 'baroque', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'mixed',
     portrait: {
@@ -62,8 +60,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: 1764,
     floruit: { start: 1750, end: 1773, override: false },
     movements: [{ id: 'baroque', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'industrial',
     signatureMaterial: 'stone',
     portrait: {
@@ -90,8 +86,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1929, end: 1930, override: true },
     movements: [{ id: 'art-deco', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'mixed',
     portrait: {
@@ -122,8 +116,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1929, end: 1930, override: true },
     movements: [{ id: 'art-deco', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'mixed',
     portrait: {
@@ -154,8 +146,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1929, end: 1930, override: true },
     movements: [{ id: 'art-deco', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'mixed',
     portrait: {
@@ -184,8 +174,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
       { id: 'tropical-modernism', primary: true },
       { id: 'international-style', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -215,8 +203,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
       { id: 'organic-architecture', primary: true },
       { id: 'expressionism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'brick',
     portrait: {
@@ -243,8 +229,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: 2007,
     floruit: { start: 1959, end: 2007, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {
@@ -271,8 +255,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1994, end: 2025, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -298,8 +280,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 2005, end: 2015, override: true },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -328,8 +308,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
       { id: 'beaux-arts', primary: true },
       { id: 'neoclassicism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -356,8 +334,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1965, end: 1975, override: true },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -384,8 +360,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1881, end: 1881, override: true },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'brick',
     portrait: {
@@ -412,8 +386,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1902, end: 1907, override: true },
     movements: [{ id: 'beaux-arts', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -447,8 +419,6 @@ export const AMERICAS_ANDEAN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1958, end: 1971, override: true },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {

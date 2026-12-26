@@ -1,8 +1,6 @@
 import type { Architect } from '@/types/architect';
 
 // Western Asia — Turkey, the Levant and the Caucasus.
-// workRegions/workCentroid are deliberately left empty here: buildCuratedPool
-// derives both from each architect's buildings and overwrites whatever is typed.
 export const WESTASIA_ARCHITECTS: Architect[] = [
   {
     id: 'mimar-sinan',
@@ -17,8 +15,6 @@ export const WESTASIA_ARCHITECTS: Architect[] = [
     // appointment as chief court architect; he was still building at his death.
     floruit: { start: 1537, end: 1588, override: false },
     movements: [{ id: 'ottoman-classical', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -55,8 +51,6 @@ export const WESTASIA_ARCHITECTS: Architect[] = [
     // that the closed MOVEMENTS vocabulary does not carry, and inventing one
     // would misdescribe him.
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -91,8 +85,6 @@ export const WESTASIA_ARCHITECTS: Architect[] = [
     // The Second National Architectural Movement, to which his work belongs,
     // has no entry in the closed MOVEMENTS vocabulary.
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -129,8 +121,6 @@ export const WESTASIA_ARCHITECTS: Architect[] = [
     // Café Fantasy (both 1975), and the Russia–Georgia Friendship Monument (1983).
     floruit: { start: 1975, end: 1983, override: false },
     movements: [{ id: 'brutalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -172,8 +162,6 @@ export const WESTASIA_ARCHITECTS: Architect[] = [
     // Architects, the practice she left to found her own; the label is a
     // curatorial judgement about lineage and method, not a self-description.
     movements: [{ id: 'parametricism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'tower',
     signatureMaterial: 'concrete',
     portrait: {

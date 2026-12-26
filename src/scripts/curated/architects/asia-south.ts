@@ -18,8 +18,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 1649,
     floruit: { start: 1631, end: 1653, override: false },
     movements: [{ id: 'mughal', primary: true }, { id: 'timurid', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -45,8 +43,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1611, end: 1638, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -72,8 +68,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 1685,
     floruit: { start: 1671, end: 1673, override: false },
     movements: [{ id: 'mughal', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -100,8 +94,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 1944,
     floruit: { start: 1897, end: 1935, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -128,8 +120,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 1900,
     floruit: { start: 1878, end: 1900, override: false },
     movements: [{ id: 'gothic-revival', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'infrastructure',
     signatureMaterial: 'stone',
     portrait: {
@@ -155,8 +145,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1925, end: 1927, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -191,8 +179,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1925, end: 1927, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -218,8 +204,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1925, end: 1927, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -245,8 +229,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 1959,
     floruit: { start: 1903, end: 1907, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -273,8 +255,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 2023,
     floruit: { start: 1958, end: 2014, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }, { id: 'brutalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -301,8 +281,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 2015,
     floruit: { start: 1963, end: 2010, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -329,8 +307,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 2003,
     floruit: { start: 1958, end: 1998, override: false },
     movements: [{ id: 'tropical-modernism', primary: true }, { id: 'critical-regionalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'concrete',
     portrait: {
@@ -357,8 +333,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 1990,
     floruit: { start: 1960, end: 1975, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -385,8 +359,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 2012,
     floruit: { start: 1955, end: 1990, override: false },
     movements: [{ id: 'tropical-modernism', primary: true }, { id: 'brutalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'brick',
     portrait: {
@@ -414,8 +386,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1997, end: 2025, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -452,8 +422,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1997, end: 2017, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -480,8 +448,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 2011, end: 2020, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'infrastructure',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -508,8 +474,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1994, end: 2024, override: false },
     movements: [{ id: 'sustainable-architecture', primary: true }, { id: 'critical-regionalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'brick',
     portrait: {
@@ -541,8 +505,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: 1965,
     floruit: { start: 1907, end: 1965, override: false },
     movements: [{ id: 'international-style', primary: true }, { id: 'brutalism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -580,8 +542,6 @@ export const ASIA_SOUTH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1920, end: 1920, override: false },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'brick',
     portrait: {

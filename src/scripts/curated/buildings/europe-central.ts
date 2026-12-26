@@ -44,7 +44,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial y lugar de peregrinación, inscrita en la Lista del Patrimonio Mundial de la UNESCO en 1994.',
       it: 'Chiesa parrocchiale e luogo di pellegrinaggio, iscritta nella Lista del Patrimonio Mondiale UNESCO nel 1994.',
     },
-    detailRect: { x: 0.35, y: 0.56, w: 0.30, h: 0.28 },
     image: {
       // Re-verified on the live Commons page during this pass: the file
       // originally recorded here (Kostel svatého Jana Nepomuckého (3).jpg)
@@ -110,7 +109,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Puente peatonal y centro del conjunto del Puente Viejo del casco antiguo de Mostar, inscrito por la UNESCO en 2005.',
       it: 'Ponte pedonale e centro dell\'area del Ponte Vecchio della città storica di Mostar, iscritta dall\'UNESCO nel 2005.',
     },
-    detailRect: { x: 0.50, y: 0.36, w: 0.32, h: 0.24 },
     image: {
       commonsFile: 'File:Mostar bridge cloudy.jpg',
       photographer: 'Hibasi',
@@ -178,7 +176,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Sigue siendo el Museo de Artes Aplicadas; el edificio permanece cerrado al público por una reconstrucción iniciada a raíz de un concurso de proyectos convocado en 2012.',
       it: 'È tuttora il Museo delle Arti Applicate; l\'edificio è chiuso al pubblico per una ricostruzione avviata a seguito di un concorso di progettazione bandito nel 2012.',
     },
-    detailRect: { x: 0.45, y: 0.18, w: 0.32, h: 0.30 },
     image: {
       commonsFile: 'File:Museum of Applied Arts. Main facade from south. BudapestDSCN3639.jpg',
       photographer: 'Yoav Dothan',
@@ -231,7 +228,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial católica en uso, declarada monumento cultural nacional checo desde 2010.',
       it: 'Chiesa parrocchiale cattolica in uso, dichiarata monumento culturale nazionale ceco dal 2010.',
     },
-    detailRect: { x: 0.30, y: 0.36, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Praha kostel NSP bok 1.jpg',
       photographer: 'VitVit',
@@ -283,7 +279,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Museo Mélnikov, filial del Museo Estatal de Arquitectura Shchúsev desde 2014; los interiores están cerrados por restauración desde 2022, aunque el jardín y el exterior siguen accesibles.',
       it: 'Museo Mel\'nikov, sezione del Museo statale di architettura Ščusev dal 2014; gli interni sono chiusi per restauro dal 2022, mentre il giardino e l\'esterno restano accessibili.',
     },
-    detailRect: { x: 0.14, y: 0.52, w: 0.32, h: 0.30 },
     image: {
       commonsFile: 'File:Melnikov House, May 2021.jpg',
       photographer: 'Paulkuz',
@@ -336,7 +331,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Emisor de televisión en servicio, hotel y restaurante; monumento cultural nacional checo desde 2006 y en la lista indicativa de la UNESCO desde 2007.',
       it: 'Trasmettitore televisivo in funzione, albergo e ristorante; monumento culturale nazionale ceco dal 2006 e nella lista propositiva UNESCO dal 2007.',
     },
-    detailRect: { x: 0.32, y: 0.58, w: 0.34, h: 0.26 },
     image: {
       commonsFile: 'File:2022-12-15-Jested-Tower-01.jpg',
       photographer: 'Gunnar Klack',
@@ -396,7 +390,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Museo de Arte Contemporáneo, reabierto en octubre de 2017 tras diez años de reconstrucción; monumento cultural protegido de Serbia.',
       it: 'Museo d\'arte contemporanea, riaperto nell\'ottobre 2017 dopo dieci anni di ricostruzione; monumento culturale protetto della Serbia.',
     },
-    detailRect: { x: 0.18, y: 0.12, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'File:Beograd - Muzej Savremene Umetnosti (MoCAB) (crop).jpg',
       photographer: 'Fred Romero',
@@ -449,7 +442,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Viviendas ocupadas y comercios en planta baja; las fachadas de hormigón se repararon y pintaron de blanco en una rehabilitación de 2015.',
       it: 'Alloggi occupati e negozi al piano terra; le facciate in calcestruzzo furono riparate e dipinte di bianco in un intervento del 2015.',
     },
-    detailRect: { x: 0.54, y: 0.12, w: 0.32, h: 0.30 },
     image: {
       commonsFile: 'File:Wrocław - Zespół mieszkalno-usługowy przy pl. Grunwaldzkim (3).jpg',
       photographer: 'Fred Romero',
@@ -502,7 +494,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Viviendas ocupadas, inscritas en el registro municipal de monumentos de Varsovia; en 1992 se trazó un parque público en el terreno de huertos restante.',
       it: 'Alloggi occupati, iscritti nel registro comunale dei monumenti di Varsavia; nel 1992 fu realizzato un parco pubblico sull\'area dei frutteti residui.',
     },
-    detailRect: { x: 0.18, y: 0.28, w: 0.28, h: 0.34 },
     image: {
       commonsFile: 'File:Sady Żoliborskie w Warszawie w latach 60.jpg',
       photographer: 'Zbyszko Siemaszko',
@@ -555,7 +546,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Sigue en uso postal y de telecomunicaciones; la sala de ventanillas de correos contigua permanece dañada desde que un incendio destruyó su cubierta en 2013.',
       it: 'Tuttora in uso postale e per le telecomunicazioni; l\'attigua sala sportelli delle poste resta danneggiata da quando un incendio ne distrusse il tetto nel 2013.',
     },
-    detailRect: { x: 0.40, y: 0.46, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Pošta vo Skopje, Macedonia.jpg',
       photographer: 'yeowatzup',
@@ -608,7 +598,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Museo nacional croata de arte contemporáneo, con unos 14.600 metros cuadrados construidos, biblioteca, sala multimedia y librería.',
       it: 'Museo nazionale croato d\'arte contemporanea, con circa 14.600 metri quadrati di superficie, biblioteca, sala multimediale e libreria.',
     },
-    detailRect: { x: 0.16, y: 0.20, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Msu-museum-contemporary-art-zagreb-2.jpg',
       photographer: 'Myriam Thyes',
@@ -661,7 +650,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Sede de la Filarmónica Bohuslav Martinů y recinto de congresos de la ciudad; sus dos salas llevan los nombres de Eva Jiřičná y de la exalcaldesa Irena Ondrová.',
       it: 'Sede della Filarmonica Bohuslav Martinů e struttura congressuale della città; le sue due sale portano i nomi di Eva Jiřičná e dell\'ex sindaca Irena Ondrová.',
     },
-    detailRect: { x: 0.42, y: 0.24, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Zlín, Kongresové centrum, od severovýchodu.jpg',
       photographer: 'ŠJů',
@@ -714,7 +702,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Sigue siendo el edificio ocupado más alto de Varsovia, con salas culturales, una terraza mirador pública, oficinas y las salas del ayuntamiento; inscrito en el Registro polaco de Objetos del Patrimonio Cultural desde 2007.',
       it: 'Resta l\'edificio occupato più alto di Varsavia, con sale culturali, una terrazza panoramica pubblica, uffici e le sale del consiglio comunale; iscritto nel Registro polacco degli Oggetti del Patrimonio Culturale dal 2007.',
     },
-    detailRect: { x: 0.36, y: 0.44, w: 0.28, h: 0.30 },
     image: {
       // Exterior daytime street-level view from Roman Dmowski's roundabout,
       // showing the tiered set-back profile of the tower. Rudnev has been
@@ -782,7 +769,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Sigue siendo un pabellón en activo con aforo para más de 10.000 personas, renovado en 2011 y ampliado con un centro de congresos anexo en 2015; inscrito en el registro polaco de monumentos culturales inmuebles.',
       it: 'Resta un palazzetto attivo con posti per oltre 10.000 persone, rinnovato nel 2011 e affiancato da un centro congressi annesso nel 2015; iscritto nel registro polacco dei monumenti culturali immobili.',
     },
-    detailRect: { x: 0.30, y: 0.32, w: 0.34, h: 0.30 },
     image: {
       // Close exterior view of the dome's cable roof and upper facade,
       // shot 2024-08-08 during Wikimania Katowice. Both architects are long
@@ -793,8 +779,8 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       photographer: 'Abzeronow',
       license: 'CC BY 4.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Spodek,_20240808.jpg',
-      width: 1600,
-      height: 1200,
+      width: 1200,
+      height: 1600,
     },
     dossier: {
       en: 'Katowice\'s coal seams run directly beneath the city centre, and any building set there has to survive the tremors of mining subsidence. A closed 1959 competition for a hall to replace an earlier venue asked for exactly that, and the entry from architects Maciej Gintowt and Maciej Krasiński, developed with structural engineer Wacław Zalewski, answered with a shape rather than a cage: an inverted concrete cone standing on forty flexible supports, roofed by a saucer of 120 radial steel cables strung from a central ring and anchored to a reinforced concrete rim, so the whole structure can flex under a shock instead of resisting it rigidly. It was among the first tensegrity roofs attempted anywhere at this span. Ground was broken in 1964; the hall opened on 9 May 1971, seating over ten thousand under a dome unbroken by any internal column. Katowice nicknamed it Spodek, the saucer, well before it was finished, and the name displaced whatever the commission had originally intended to call it.',
@@ -840,7 +826,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Sigue funcionando como grandes almacenes en sus plantas inferiores mientras las superiores se reconvierten en oficinas; monumento cultural checo protegido desde 2019.',
       it: 'Continua a funzionare come grande magazzino ai piani inferiori mentre quelli superiori vengono convertiti in uffici; monumento culturale ceco protetto dal 2019.',
     },
-    detailRect: { x: 0.32, y: 0.30, w: 0.32, h: 0.30 },
     image: {
       // Exterior street view of the hexagonal-module facade, taken 2013.
       // Machoninová is living (b. 1928) and Machonin died 1990 (36 years,
@@ -911,7 +896,6 @@ export const EUROPE_CENTRAL_BUILDINGS: Building[] = [
       es: 'Uso mixto de oficinas, una galería de arte, un restaurante en la azotea y un hotel boutique abierto en el edificio en 2018.',
       it: 'Uso misto di uffici, una galleria d\'arte, un ristorante panoramico e un hotel boutique aperto nell\'edificio nel 2018.',
     },
-    detailRect: { x: 0.25, y: 0.45, w: 0.32, h: 0.28 },
     image: {
       commonsFile: 'File:Prague - Dancing House.jpg',
       photographer: 'Maros Mraz',

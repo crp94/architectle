@@ -49,7 +49,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Templo en ruinas y apenas visitado dentro del Parque Arqueológico de Angkor, unos 400 metros al sur del estanque de Srah Srang.',
       it: 'Tempio in rovina e assai poco visitato dentro il Parco archeologico di Angkor, circa 400 metri a sud del bacino di Srah Srang.',
     },
-    detailRect: { x: 0.34, y: 0.3, w: 0.3, h: 0.4 },
     image: {
       commonsFile: 'Bat Chum 2020 - 01.jpg',
       photographer: 'Mx. Granger',
@@ -102,7 +101,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Santuario y parroquia católicos en activo, con el convento contiguo abierto como museo por los agustinos.',
       it: 'Santuario e parrocchia cattolici tuttora in uso, con il convento attiguo gestito come museo dagli agostiniani.',
     },
-    detailRect: { x: 0.3, y: 0.32, w: 0.36, h: 0.34 },
     image: {
       commonsFile: 'San Agustin Church, Intramuros, Manila, Philippines.jpg',
       photographer: 'Anyo Niminus',
@@ -154,7 +152,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Parroquia protestante en activo de la GPIB, que sigue celebrando culto en la sala para la que fue construida.',
       it: 'Parrocchia protestante attiva della GPIB, che celebra ancora il culto nella sala per cui fu costruita.',
     },
-    detailRect: { x: 0.33, y: 0.32, w: 0.32, h: 0.36 },
     image: {
       commonsFile: 'Tampak Depan GPIB Sion Jakarta (2025).jpg',
       photographer: 'Medelam',
@@ -217,7 +214,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Sede del Comité de Desarrollo de la Ciudad de Yangón, órgano administrativo de la urbe.',
       it: 'Sede dello Yangon City Development Committee, organo amministrativo della città.',
     },
-    detailRect: { x: 0.36, y: 0.28, w: 0.3, h: 0.36 },
     image: {
       commonsFile: '2016 Rangun, Ratusz (04).jpg',
       photographer: 'Marcin Konsek',
@@ -279,14 +275,13 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'De nuevo teatro en funcionamiento desde su reapertura en diciembre de 2021, gestionado por la Comisión Nacional de Cultura y las Artes.',
       it: 'Di nuovo teatro in funzione dalla riapertura del dicembre 2021, gestito dalla Commissione nazionale per la cultura e le arti.',
     },
-    detailRect: { x: 0.28, y: 0.3, w: 0.36, h: 0.3 },
     image: {
       commonsFile: 'Manila Metropolitan Theater Manila (Metro Manila; 2023-08-14) E911a 04.jpg',
       photographer: 'E911a',
       license: 'CC BY-SA 4.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Manila_Metropolitan_Theater_Manila_(Metro_Manila;_2023-08-14)_E911a_04.jpg',
-      width: 1600,
-      height: 1200,
+      width: 1200,
+      height: 1600,
     },
     dossier: {
       en: 'Juan M. Arellano had spent a decade producing Beaux-Arts set pieces for the American colonial government when it sent him back to the United States in 1927 to study theatre design under Thomas W. Lamb. He returned a different architect. The Metropolitan Theater, inaugurated on 10 December 1931, is where Art Deco arrives in the Philippines, and it arrives localised: banana and bird-of-paradise foliage cast into the concrete, a stepped frontispiece, coloured glass and relief sculpture by Francesco Riccardo Monti and Isabelo Tampinco. The Battle of Manila in 1945 wrecked it, and the seventy years that followed brought a run of restorations of varying seriousness and long stretches of abandonment. The building was declared a National Historical Landmark in 1976 and a National Cultural Treasure in 2010, and reopened on 10 December 2021, ninety years to the day after its first night.',
@@ -331,7 +326,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Devastada por un incendio en mayo de 2023 y sometida a un programa de restauración anunciado por la Corporación Postal de Filipinas, previsto hasta 2026.',
       it: 'Devastato da un incendio nel maggio 2023 e oggetto di un programma di restauro annunciato dalla Philippine Postal Corporation, previsto fino al 2026.',
     },
-    detailRect: { x: 0.4, y: 0.3, w: 0.2, h: 0.45 },
     image: {
       commonsFile: 'Oficina central de correos, Manila, Filipinas, 2023-08-27, DD 41.jpg',
       photographer: 'Diego Delso',
@@ -393,7 +387,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Museo Nacional de Historia de Vietnam, con unos 200.000 objetos ordenados en cuatro secciones cronológicas.',
       it: 'Museo nazionale di storia del Vietnam, con circa 200.000 oggetti ordinati in quattro sezioni cronologiche.',
     },
-    detailRect: { x: 0.34, y: 0.22, w: 0.3, h: 0.4 },
     image: {
       commonsFile: 'Vietnam National Museum of History, Hanoi, Vietnam.jpg',
       photographer: 'Alistair Morrenger',
@@ -457,7 +450,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo de la diócesis de Cubao, en uso diario por la universidad.',
       it: 'Chiesa parrocchiale attiva della diocesi di Cubao, in uso quotidiano da parte dell’università.',
     },
-    detailRect: { x: 0.33, y: 0.33, w: 0.34, h: 0.34 },
     image: {
       commonsFile: 'Church of the Holy Sacrifice UP Diliman.JPG',
       photographer: 'Nickrds09',
@@ -509,7 +501,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo de la archidiócesis de Manila, al servicio de los barrios de Bel-Air, Salcedo, Rizal, Santiago y San Miguel.',
       it: 'Chiesa parrocchiale attiva dell’arcidiocesi di Manila, al servizio dei quartieri di Bel-Air, Salcedo, Rizal, Santiago e San Miguel.',
     },
-    detailRect: { x: 0.3, y: 0.35, w: 0.36, h: 0.32 },
     image: {
       commonsFile: '06575jfSaint Andrew the Apostle Church Bel-Air Kalayaan Nicanor Garcia Street Makati Cityfvf 05.jpg',
       photographer: 'Judgefloro',
@@ -561,7 +552,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Sede principal y espacio insignia del Centro Cultural de Filipinas, bajo la Comisión Nacional de Cultura y las Artes.',
       it: 'Sede principale e spazio di punta del Centro culturale delle Filippine, sotto la Commissione nazionale per la cultura e le arti.',
     },
-    detailRect: { x: 0.32, y: 0.34, w: 0.34, h: 0.32 },
     image: {
       commonsFile: 'CULTURAL CENTER OF THE PHILIPPINES MAIN BUILDING 3 - Flickr.jpg',
       photographer: 'Michael Francis McCarthy',
@@ -623,7 +613,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Oficinas corporativas, todavía en propiedad de Mesiniaga Berhad, junto a la vía de enlace Subang–Kelana Jaya.',
       it: 'Uffici aziendali, ancora di proprietà di Mesiniaga Berhad, lungo la strada di collegamento Subang–Kelana Jaya.',
     },
-    detailRect: { x: 0.3, y: 0.32, w: 0.38, h: 0.28 },
     image: {
       commonsFile: 'Cmglee Mesiniaga Tower.jpg',
       photographer: 'Cmglee',
@@ -687,7 +676,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
     // arch. Embedded GPS (1.329528, 103.802667) sits ~85 m from the recorded
     // building location. Dual-licensed GFDL / CC BY-SA 3.0; CC BY-SA 3.0 is
     // recorded as the allowed licence actually used.
-    detailRect: { x: 0.29, y: 0.08, w: 0.24, h: 0.38 },
     image: {
       commonsFile: 'NYGH-SG.JPG',
       photographer: 'mailer_diablo',
@@ -740,7 +728,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Sigue funcionando como hospedería y atracción turística de pago, y sigue ampliándose.',
       it: 'Funziona tuttora come pensione e attrazione turistica a pagamento, ed è ancora in ampliamento.',
     },
-    detailRect: { x: 0.3, y: 0.35, w: 0.35, h: 0.3 },
     image: {
       commonsFile: 'Dalat Crazy House.jpg',
       photographer: 'Caitlin Childs',
@@ -794,7 +781,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Parque público en el campus universitario, de uso diario y que funciona como cuenca de retención de lluvia durante el monzón.',
       it: 'Parco pubblico nel campus universitario, in uso quotidiano e funzionante come bacino di ritenzione delle piogge durante il monsone.',
     },
-    detailRect: { x: 0.32, y: 0.34, w: 0.34, h: 0.32 },
     image: {
       commonsFile: 'Chulalongkorn University Centenary Park.jpg',
       photographer: 'Crcolas',
@@ -847,7 +833,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Hotel, hoy rebautizado Parkroyal Collection Pickering, en el área central de Singapur.',
       it: 'Albergo, oggi ribattezzato Parkroyal Collection Pickering, nell’area centrale di Singapore.',
     },
-    detailRect: { x: 0.3, y: 0.28, w: 0.36, h: 0.36 },
     image: {
       commonsFile: 'Parkroyal on Pickering (8579805153).crop.jpg',
       photographer: 'Erwin Soo',
@@ -900,7 +885,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Hotel y edificio de oficinas en funcionamiento, gestionado bajo la marca Oasia por Far East Hospitality Management.',
       it: 'Albergo e edificio per uffici in esercizio, gestito con il marchio Oasia da Far East Hospitality Management.',
     },
-    detailRect: { x: 0.3, y: 0.34, w: 0.36, h: 0.3 },
     image: {
       commonsFile: 'Oasia Hotel Downtown, Singapore - Facade A (2019).jpg',
       photographer: '100pss',
@@ -952,7 +936,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Residencia de Estado y museo público de historia en Ho Chi Minh City, con sus interiores de 1966 conservados en gran parte tal como estaban el 30 de abril de 1975.',
       it: 'Foresteria di Stato e museo pubblico di storia a Ho Chi Minh City, con gli interni del 1966 conservati in gran parte come si trovavano il 30 aprile 1975.',
     },
-    detailRect: { x: 0.34, y: 0.40, w: 0.32, h: 0.30 },
     image: {
       // Exterior daytime front view, CC0-dedicated. Ngô Viết Thụ d.2000
       // (26 years, well inside the 70-year window), so exterior-only
@@ -1020,7 +1003,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Monumento nacional a la independencia de Camboya y escenario de las ceremonias oficiales en las fiestas nacionales, cuando se enciende una llama en su base.',
       it: 'Monumento nazionale all\'indipendenza della Cambogia e sede delle cerimonie ufficiali nelle festività nazionali, quando alla sua base viene accesa una fiamma.',
     },
-    detailRect: { x: 0.36, y: 0.28, w: 0.28, h: 0.34 },
     image: {
       // Exterior daytime view of the tiered concrete tower. Vann Molyvann
       // d.2017 (9 years, well inside the 70-year window), so exterior-only
@@ -1082,7 +1064,6 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Complejo integrado en funcionamiento (hotel, casino, centro de convenciones, ArtScience Museum, centro comercial) y elemento fijo del perfil urbano de Singapur.',
       it: 'Resort integrato in funzione (hotel, casinò, centro congressi, ArtScience Museum, centro commerciale) ed elemento fisso dello skyline di Singapore.',
     },
-    detailRect: { x: 0.28, y: 0.14, w: 0.35, h: 0.25 },
     image: {
       commonsFile: 'File:Marina Bay Sands, Singapore, August 2023.jpg',
       photographer: 'Ralff Nestor Nacor',

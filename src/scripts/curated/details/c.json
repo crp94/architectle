@@ -1,0 +1,2668 @@
+{
+  "casa-mila": [
+    {
+      "x": 0.48,
+      "y": 0.27,
+      "w": 0.17,
+      "label": {
+        "en": "Windows",
+        "es": "Ventanas",
+        "it": "Finestre"
+      },
+      "note": {
+        "en": "Windows are set deep into a pale stone front whose floor edges swell and dip instead of running straight.",
+        "es": "Las ventanas se hunden en una fachada de piedra clara cuyos forjados suben y bajan en lugar de ir rectos.",
+        "it": "Le finestre sono incassate in una facciata di pietra chiara i cui marcapiani si gonfiano e si abbassano invece di correre dritti."
+      }
+    },
+    {
+      "x": 0.46,
+      "y": 0.15,
+      "w": 0.18,
+      "label": {
+        "en": "Openings",
+        "es": "Huecos",
+        "it": "Aperture"
+      },
+      "note": {
+        "en": "Small square openings dot a smooth, rippling crown. Behind it the attic is carried on a long run of brick catenary arches.",
+        "es": "Pequeños huecos cuadrados salpican un remate liso y ondulante. Detrás, el desván se sostiene con una serie de arcos catenarios de ladrillo.",
+        "it": "Piccole aperture quadrate punteggiano un coronamento liscio e ondulato. Dietro, il sottotetto è retto da una serie di archi catenari in mattoni."
+      }
+    },
+    {
+      "x": 0.555,
+      "y": 0.61,
+      "w": 0.16,
+      "label": {
+        "en": "Balcony",
+        "es": "Balcón",
+        "it": "Balcone"
+      },
+      "note": {
+        "en": "The wrought-iron balcony twists like seaweed against the stone. These railings are attributed to Josep Maria Jujol.",
+        "es": "El balcón de hierro forjado se retuerce como algas contra la piedra. Estas barandillas se atribuyen a Josep Maria Jujol.",
+        "it": "Il balcone in ferro battuto si contorce come alghe contro la pietra. Queste ringhiere sono attribuite a Josep Maria Jujol."
+      }
+    },
+    {
+      "x": 0.53,
+      "y": 0.04,
+      "w": 0.17,
+      "label": {
+        "en": "Rooftop",
+        "es": "Azotea",
+        "it": "Tetto"
+      },
+      "note": {
+        "en": "On the roof terrace, stairs and ventilation shafts become sculpted forms like helmeted figures.",
+        "es": "En la azotea, las cajas de escalera y los conductos de ventilación se convierten en esculturas que parecen figuras con yelmo.",
+        "it": "Sul terrazzo di copertura, scale e condotti di ventilazione diventano forme scolpite simili a figure con l'elmo."
+      }
+    }
+  ],
+  "casa-batllo": [
+    {
+      "x": 0.5,
+      "y": 0.31,
+      "w": 0.21,
+      "label": {
+        "en": "Wall surface",
+        "es": "Paramento",
+        "it": "Rivestimento"
+      },
+      "note": {
+        "en": "A shuttered window floats in a field of small coloured fragments that turn the whole wall into a shimmering mosaic.",
+        "es": "Una ventana con contraventanas flota en un campo de pequeños fragmentos de color que convierten el muro en un mosaico tornasolado.",
+        "it": "Una finestra con persiane galleggia in un campo di piccoli frammenti colorati che trasformano il muro in un mosaico cangiante."
+      }
+    },
+    {
+      "x": 0.245,
+      "y": 0.455,
+      "w": 0.21,
+      "label": {
+        "en": "Balconies",
+        "es": "Balcones",
+        "it": "Balconi"
+      },
+      "note": {
+        "en": "The pale balcony fronts have large eye-like openings and bulge from the wall like masks.",
+        "es": "Los antepechos claros tienen grandes aberturas como ojos y sobresalen del muro como antifaces.",
+        "it": "I parapetti chiari hanno grandi aperture simili a occhi e sporgono dal muro come maschere."
+      }
+    },
+    {
+      "x": 0.355,
+      "y": 0.705,
+      "w": 0.22,
+      "label": {
+        "en": "Bay windows",
+        "es": "Ventanales",
+        "it": "Vetrate"
+      },
+      "note": {
+        "en": "Curved stone frames and slender bone-like columns divide broad windows filled with round coloured panes.",
+        "es": "Marcos curvos de piedra y finas columnas que parecen huesos dividen amplios ventanales con vidrios redondos de colores.",
+        "it": "Cornici curve in pietra e sottili colonne simili a ossa dividono ampie vetrate con dischi di vetro colorato."
+      }
+    },
+    {
+      "x": 0.29,
+      "y": 0.11,
+      "w": 0.27,
+      "label": {
+        "en": "Roofline",
+        "es": "Cubierta",
+        "it": "Copertura"
+      },
+      "note": {
+        "en": "Iridescent scaled tiles and a turret with a cross: the roof is widely read as a dragon pierced by Saint George's lance.",
+        "es": "Tejas irisadas como escamas y una torrecilla con cruz: la cubierta suele leerse como un dragón atravesado por la lanza de san Jorge.",
+        "it": "Tegole iridescenti a scaglie e una torretta con la croce: il tetto è spesso letto come un drago trafitto dalla lancia di san Giorgio."
+      }
+    }
+  ],
+  "igreja-santa-maria-marco-de-canaveses": [
+    {
+      "x": 0.19,
+      "y": 0.8,
+      "w": 0.22,
+      "label": {
+        "en": "Base",
+        "es": "Zócalo",
+        "it": "Basamento"
+      },
+      "note": {
+        "en": "Large stone blocks form a low base under the smooth white render, anchoring the tall volumes to the ground.",
+        "es": "Grandes sillares forman un zócalo bajo el enfoscado blanco y liso, que ancla al suelo los altos volúmenes.",
+        "it": "Grandi blocchi di pietra formano un basamento sotto l'intonaco bianco e liscio, ancorando al suolo gli alti volumi."
+      }
+    },
+    {
+      "x": 0.57,
+      "y": 0.175,
+      "w": 0.21,
+      "label": {
+        "en": "Opening",
+        "es": "Hueco",
+        "it": "Apertura"
+      },
+      "note": {
+        "en": "A single deep opening is cut high into the white volume, with no frame or moulding around it.",
+        "es": "Un único hueco profundo se recorta en lo alto del volumen blanco, sin marco ni molduras.",
+        "it": "Un'unica apertura profonda è ritagliata in alto nel volume bianco, senza cornici né modanature."
+      }
+    },
+    {
+      "x": 0.2,
+      "y": 0.075,
+      "w": 0.24,
+      "label": {
+        "en": "Corner",
+        "es": "Esquina",
+        "it": "Spigolo"
+      },
+      "note": {
+        "en": "A tower rises past the recessed central wall. Flat planes and a thin dark edge are all that finish the top.",
+        "es": "Una torre sobresale sobre el muro central retranqueado. Planos lisos y un fino borde oscuro rematan la parte alta.",
+        "it": "Una torre supera la parete centrale arretrata. Solo piani lisci e un sottile bordo scuro concludono la sommità."
+      }
+    },
+    {
+      "x": 0.33,
+      "y": 0.46,
+      "w": 0.26,
+      "label": {
+        "en": "Door",
+        "es": "Puerta",
+        "it": "Portale"
+      },
+      "note": {
+        "en": "The ten-metre steel door, rarely opened, sits between two flanking towers that stand in for a traditional west front.",
+        "es": "La puerta de acero de diez metros, que rara vez se abre, queda entre dos torres que sustituyen a la fachada tradicional.",
+        "it": "La porta d'acciaio alta dieci metri, aperta di rado, sta tra due torri che sostituiscono la facciata tradizionale."
+      }
+    }
+  ],
+  "torre-glories": [
+    {
+      "x": 0.64,
+      "y": 0.56,
+      "w": 0.2,
+      "label": {
+        "en": "Screen",
+        "es": "Celosía",
+        "it": "Schermatura"
+      },
+      "note": {
+        "en": "A screen of thin horizontal louvres wraps the curved wall and veils the windows behind it.",
+        "es": "Una piel de finas lamas horizontales envuelve el muro curvo y vela las ventanas que hay detrás.",
+        "it": "Una pelle di sottili lamelle orizzontali avvolge la parete curva e vela le finestre retrostanti."
+      }
+    },
+    {
+      "x": 0.31,
+      "y": 0.82,
+      "w": 0.22,
+      "label": {
+        "en": "Colours",
+        "es": "Colores",
+        "it": "Colori"
+      },
+      "note": {
+        "en": "Behind the louvres, the inner skin glows in reds and oranges, broken by small irregularly placed windows.",
+        "es": "Tras las lamas, la piel interior brilla en rojos y naranjas, salpicada de pequeñas ventanas dispuestas de forma irregular.",
+        "it": "Dietro le lamelle, l'involucro interno si accende di rossi e arancioni, interrotto da piccole finestre disposte irregolarmente."
+      }
+    },
+    {
+      "x": 0.4,
+      "y": 0.33,
+      "w": 0.21,
+      "label": {
+        "en": "Windows",
+        "es": "Ventanas",
+        "it": "Finestre"
+      },
+      "note": {
+        "en": "Higher up the palette turns to blue. The coloured facade uses some forty shades of red, orange and blue.",
+        "es": "Más arriba la paleta vira al azul. La fachada de color emplea unos cuarenta tonos de rojo, naranja y azul.",
+        "it": "Più in alto la tavolozza vira al blu. La facciata colorata usa una quarantina di toni di rosso, arancio e blu."
+      }
+    },
+    {
+      "x": 0.35,
+      "y": 0.01,
+      "w": 0.27,
+      "label": {
+        "en": "Summit",
+        "es": "Remate",
+        "it": "Sommità"
+      },
+      "note": {
+        "en": "The walls curve inward into a smooth rounded tip, the profile the architect compared to a rising geyser.",
+        "es": "Los muros se curvan hasta una punta redondeada y lisa, el perfil que el arquitecto comparó con un géiser.",
+        "it": "Le pareti si incurvano fino a una punta liscia e arrotondata, il profilo che l'architetto paragonò a un geyser."
+      }
+    }
+  ],
+  "basilica-palladiana": [
+    {
+      "x": 0.345,
+      "y": 0.625,
+      "w": 0.15,
+      "label": {
+        "en": "Spandrel",
+        "es": "Enjuta",
+        "it": "Pennacchio"
+      },
+      "note": {
+        "en": "Round openings pierce the pale stone between arch and column, under a lower storey of the sturdy Doric order.",
+        "es": "Unos óculos perforan la piedra clara entre arco y columna, en una planta baja del robusto orden dórico.",
+        "it": "Oculi forano la pietra chiara tra arco e colonna, nel piano inferiore del robusto ordine dorico."
+      }
+    },
+    {
+      "x": 0.165,
+      "y": 0.15,
+      "w": 0.15,
+      "label": {
+        "en": "Statues",
+        "es": "Estatuas",
+        "it": "Statue"
+      },
+      "note": {
+        "en": "Standing figures crown the corner of the parapet, silhouetted above a stone balustrade.",
+        "es": "Figuras en pie coronan la esquina del remate, recortadas sobre una balaustrada de piedra.",
+        "it": "Figure in piedi coronano l'angolo del coronamento, stagliate sopra una balaustra di pietra."
+      }
+    },
+    {
+      "x": 0.34,
+      "y": 0.2,
+      "w": 0.17,
+      "label": {
+        "en": "Roof",
+        "es": "Cubierta",
+        "it": "Copertura"
+      },
+      "note": {
+        "en": "A ribbed green copper roof covers the old medieval hall that the stone loggias wrap around.",
+        "es": "Una cubierta de cobre verde con nervios cubre la antigua sala medieval que las logias de piedra envuelven.",
+        "it": "Un tetto di rame verde a costoloni copre l'antico salone medievale che le logge di pietra avvolgono."
+      }
+    },
+    {
+      "x": 0.375,
+      "y": 0.44,
+      "w": 0.15,
+      "label": {
+        "en": "Arched bay",
+        "es": "Vano con arco",
+        "it": "Campata"
+      },
+      "note": {
+        "en": "A wide arch flanked by narrow flat-topped openings: the serliana, also called the Palladian window.",
+        "es": "Un arco ancho flanqueado por vanos estrechos adintelados: la serliana, también llamada ventana palladiana.",
+        "it": "Un ampio arco affiancato da strette aperture architravate: la serliana, detta anche finestra palladiana."
+      }
+    }
+  ],
+  "piazza-del-campidoglio": [
+    {
+      "x": 0.85,
+      "y": 0.29,
+      "w": 0.15,
+      "label": {
+        "en": "Window",
+        "es": "Ventana",
+        "it": "Finestra"
+      },
+      "note": {
+        "en": "A window crowned by a pediment sits between tall flat pilasters that tie two storeys into a single giant order.",
+        "es": "Una ventana coronada por un frontón queda entre altas pilastras que unen dos plantas en un solo orden gigante.",
+        "it": "Una finestra coronata da un frontone sta tra alte lesene che uniscono due piani in un unico ordine gigante."
+      }
+    },
+    {
+      "x": 0.6,
+      "y": 0.17,
+      "w": 0.17,
+      "label": {
+        "en": "Balustrade",
+        "es": "Balaustrada",
+        "it": "Balaustra"
+      },
+      "note": {
+        "en": "A stone balustrade with statues runs above a deep cornice, finishing the flat-topped palace front.",
+        "es": "Una balaustrada de piedra con estatuas corre sobre una cornisa profunda y remata la fachada plana del palacio.",
+        "it": "Una balaustra in pietra con statue corre sopra un profondo cornicione e conclude il fronte piatto del palazzo."
+      }
+    },
+    {
+      "x": 0.44,
+      "y": 0.45,
+      "w": 0.15,
+      "label": {
+        "en": "Statue",
+        "es": "Estatua",
+        "it": "Statua"
+      },
+      "note": {
+        "en": "The ancient equestrian statue of Marcus Aurelius stands at the centre, the point the pavement radiates from.",
+        "es": "La antigua estatua ecuestre de Marco Aurelio se alza en el centro, el punto del que irradia el pavimento.",
+        "it": "L'antica statua equestre di Marco Aurelio si erge al centro, il punto da cui si irradia la pavimentazione."
+      }
+    },
+    {
+      "x": 0.5,
+      "y": 0.69,
+      "w": 0.22,
+      "label": {
+        "en": "Paving",
+        "es": "Pavimento",
+        "it": "Pavimento"
+      },
+      "note": {
+        "en": "Pale bands interlace in an oval star pattern. Michelangelo drew it, but it was only laid in 1940.",
+        "es": "Bandas claras se entrelazan en un dibujo estrellado ovalado. Miguel Ángel lo dibujó, pero no se ejecutó hasta 1940.",
+        "it": "Fasce chiare si intrecciano in un disegno stellare ovale. Michelangelo lo disegnò, ma fu realizzato solo nel 1940."
+      }
+    }
+  ],
+  "auditorio-de-tenerife": [
+    {
+      "x": 0.075,
+      "y": 0.73,
+      "w": 0.13,
+      "label": {
+        "en": "Stair",
+        "es": "Escalera",
+        "it": "Scala"
+      },
+      "note": {
+        "en": "A stair climbs along a sharply angled white wall, its thin handrails tracing the zigzag edge.",
+        "es": "Una escalera sube junto a un muro blanco de ángulos marcados, con finas barandillas que siguen el borde en zigzag.",
+        "it": "Una scala sale lungo un muro bianco dagli angoli netti, con sottili corrimano che seguono il bordo a zigzag."
+      }
+    },
+    {
+      "x": 0.44,
+      "y": 0.725,
+      "w": 0.13,
+      "label": {
+        "en": "Glazing",
+        "es": "Acristalado",
+        "it": "Vetrata"
+      },
+      "note": {
+        "en": "A dark screen of repeated uprights is set deep beneath a curved white vault, in strong contrast with the shell.",
+        "es": "Un paño oscuro de montantes repetidos queda retranqueado bajo una bóveda blanca curva, en fuerte contraste.",
+        "it": "Una parete scura di montanti ripetuti è arretrata sotto una volta bianca curva, in forte contrasto col guscio."
+      }
+    },
+    {
+      "x": 0.22,
+      "y": 0.17,
+      "w": 0.15,
+      "label": {
+        "en": "Tip",
+        "es": "Punta",
+        "it": "Punta"
+      },
+      "note": {
+        "en": "The great arch tapers to a point in mid-air, cantilevered over open space as if nothing held it.",
+        "es": "El gran arco se afila hasta una punta en el aire, volada sobre el vacío como si nada la sostuviera.",
+        "it": "Il grande arco si assottiglia fino a una punta in aria, a sbalzo sul vuoto come se nulla la reggesse."
+      }
+    },
+    {
+      "x": 0.57,
+      "y": 0.08,
+      "w": 0.19,
+      "label": {
+        "en": "Underside",
+        "es": "Intradós",
+        "it": "Intradosso"
+      },
+      "note": {
+        "en": "The freestanding concrete arch sweeps over the white shell without resting on it, carrying no load from the halls.",
+        "es": "El arco exento de hormigón pasa sobre la cáscara blanca sin apoyarse en ella y no carga con las salas.",
+        "it": "L'arco libero in calcestruzzo scavalca il guscio bianco senza poggiarvi e non porta alcun carico delle sale."
+      }
+    }
+  ],
+  "hotel-van-eetvelde": [
+    {
+      "x": 0.22,
+      "y": 0.47,
+      "w": 0.31,
+      "label": {
+        "en": "Panels",
+        "es": "Paneles",
+        "it": "Pannelli"
+      },
+      "note": {
+        "en": "Flat panels between storeys carry flowing, whiplash lines, framed by slender vertical members.",
+        "es": "Los paneles entre plantas muestran líneas sinuosas de latigazo, enmarcadas por finos elementos verticales.",
+        "it": "I pannelli tra i piani mostrano linee sinuose a colpo di frusta, incorniciate da sottili elementi verticali."
+      }
+    },
+    {
+      "x": 0.14,
+      "y": 0.15,
+      "w": 0.37,
+      "label": {
+        "en": "Eaves",
+        "es": "Alero",
+        "it": "Cornicione"
+      },
+      "note": {
+        "en": "A projecting cornice on closely spaced brackets shades the top floor's windows and their slim posts.",
+        "es": "Una cornisa volada sobre ménsulas muy juntas protege las ventanas del último piso y sus finos soportes.",
+        "it": "Un cornicione sporgente su mensole ravvicinate ripara le finestre dell'ultimo piano e i loro esili sostegni."
+      }
+    },
+    {
+      "x": 0.45,
+      "y": 0.265,
+      "w": 0.34,
+      "label": {
+        "en": "Railing",
+        "es": "Barandilla",
+        "it": "Ringhiera"
+      },
+      "note": {
+        "en": "A lacy railing and curving panels crown tall windows, all held between thin uprights like a light screen.",
+        "es": "Una barandilla calada y paneles curvilíneos coronan altos ventanales, todo entre finos montantes como una piel ligera.",
+        "it": "Una ringhiera traforata e pannelli curvilinei coronano alte finestre, tra sottili montanti come una parete leggera."
+      }
+    },
+    {
+      "x": 0.13,
+      "y": 0.578,
+      "w": 0.38,
+      "label": {
+        "en": "Arched bays",
+        "es": "Vanos en arco",
+        "it": "Arcate"
+      },
+      "note": {
+        "en": "The front hangs from a steel frame instead of carrying it, letting wide arched windows fill the bays.",
+        "es": "La fachada cuelga de una estructura de acero en lugar de cargarla, y así los ventanales en arco llenan los vanos.",
+        "it": "La facciata è appesa a un telaio d'acciaio anziché reggerlo, così ampie finestre ad arco riempiono le campate."
+      }
+    }
+  ],
+  "garabit-viaduct": [
+    {
+      "x": 0.42,
+      "y": 0.74,
+      "w": 0.17,
+      "label": {
+        "en": "Footing",
+        "es": "Apoyo",
+        "it": "Imposta"
+      },
+      "note": {
+        "en": "Red latticed iron comes to rest on a masonry base on the steep rocky slope.",
+        "es": "La celosía de hierro roja se apoya en una base de fábrica sobre la ladera rocosa y empinada.",
+        "it": "Il traliccio di ferro rosso si posa su una base in muratura sul ripido pendio roccioso."
+      }
+    },
+    {
+      "x": 0.31,
+      "y": 0.18,
+      "w": 0.16,
+      "label": {
+        "en": "Girder",
+        "es": "Viga",
+        "it": "Trave"
+      },
+      "note": {
+        "en": "The deck is itself a deep lattice girder, crossed diagonals keeping it light and letting the wind pass through.",
+        "es": "El tablero es una viga de celosía de gran canto: las diagonales cruzadas la aligeran y dejan pasar el viento.",
+        "it": "L'impalcato è una profonda trave reticolare: le diagonali incrociate la alleggeriscono e lasciano passare il vento."
+      }
+    },
+    {
+      "x": 0.41,
+      "y": 0.4,
+      "w": 0.16,
+      "label": {
+        "en": "Pier",
+        "es": "Pila",
+        "it": "Pila"
+      },
+      "note": {
+        "en": "A tapering iron pier, braced in crosses, carries the railway deck high above the gorge.",
+        "es": "Una pila de hierro que se estrecha, arriostrada en cruces, sostiene el tablero del tren muy por encima del desfiladero.",
+        "it": "Una pila di ferro rastremata, controventata a croce, regge l'impalcato ferroviario alto sopra la gola."
+      }
+    },
+    {
+      "x": 0.6,
+      "y": 0.27,
+      "w": 0.22,
+      "label": {
+        "en": "Arch",
+        "es": "Arco",
+        "it": "Arco"
+      },
+      "note": {
+        "en": "The latticed wrought-iron arch sweeps upward in a parabola. It spans 165 metres across the gorge.",
+        "es": "El arco de celosía de hierro forjado asciende en parábola y salva 165 metros sobre el desfiladero.",
+        "it": "L'arco reticolare in ferro battuto sale a parabola e scavalca la gola con una luce di 165 metri."
+      }
+    }
+  ],
+  "sheldonian-theatre": [
+    {
+      "x": 0.304,
+      "y": 0.353,
+      "w": 0.151,
+      "label": {
+        "en": "Windows",
+        "es": "Ventanas",
+        "it": "Finestre"
+      },
+      "note": {
+        "en": "Rectangular windows ring the upper storey, following the curve of the warm stone wall between flat pilasters.",
+        "es": "Ventanas rectangulares rodean la planta alta y siguen la curva del muro de piedra cálida entre pilastras planas.",
+        "it": "Finestre rettangolari cingono il piano superiore, seguendo la curva del muro in pietra calda tra lesene piatte."
+      }
+    },
+    {
+      "x": 0.09,
+      "y": 0.58,
+      "w": 0.15,
+      "label": {
+        "en": "Stone heads",
+        "es": "Bustos",
+        "it": "Teste"
+      },
+      "note": {
+        "en": "Bearded stone heads top the fence posts. They are popularly called the Emperors' Heads, though none is identified.",
+        "es": "Cabezas barbudas de piedra coronan los postes de la verja. Se las llama los emperadores, aunque ninguna está identificada.",
+        "it": "Teste barbute in pietra coronano i pilastri della recinzione. Sono dette gli imperatori, ma nessuna è identificata."
+      }
+    },
+    {
+      "x": 0.424,
+      "y": 0.531,
+      "w": 0.151,
+      "label": {
+        "en": "Carving",
+        "es": "Relieve",
+        "it": "Intaglio"
+      },
+      "note": {
+        "en": "Carved swags hang above a round-headed opening cut in deeply grooved stone, concentrating ornament on the entrance axis.",
+        "es": "Guirnaldas talladas cuelgan sobre un vano de medio punto en un almohadillado profundo y concentran el ornamento en la entrada.",
+        "it": "Festoni scolpiti pendono sopra un'apertura a tutto sesto in un bugnato profondo, concentrando l'ornamento sull'ingresso."
+      }
+    },
+    {
+      "x": 0.42,
+      "y": 0.14,
+      "w": 0.16,
+      "label": {
+        "en": "Lantern",
+        "es": "Linterna",
+        "it": "Lanterna"
+      },
+      "note": {
+        "en": "A small white lantern with arched windows and a green cap rises above the balustraded roof.",
+        "es": "Una pequeña linterna blanca con ventanas en arco y remate verde se alza sobre la cubierta con balaustrada.",
+        "it": "Una piccola lanterna bianca con finestre ad arco e cupolino verde si alza sopra il tetto con balaustra."
+      }
+    }
+  ],
+  "hill-house-helensburgh": [
+    {
+      "x": 0.385,
+      "y": 0.59,
+      "w": 0.15,
+      "label": {
+        "en": "Windows",
+        "es": "Ventanas",
+        "it": "Finestre"
+      },
+      "note": {
+        "en": "Small-paned windows are cut cleanly into the rough grey render, without stone surrounds or ornament.",
+        "es": "Ventanas de cuarterones pequeños se recortan limpias en el revoco gris y rugoso, sin recercos ni adornos.",
+        "it": "Finestre a piccoli riquadri sono ritagliate nette nell'intonaco grigio e ruvido, senza cornici né ornamenti."
+      }
+    },
+    {
+      "x": 0.17,
+      "y": 0.42,
+      "w": 0.17,
+      "label": {
+        "en": "Eaves",
+        "es": "Alero",
+        "it": "Gronda"
+      },
+      "note": {
+        "en": "A plain slated roof sits on harled walls, with tall narrow windows tucked right under the eaves.",
+        "es": "Una sencilla cubierta de pizarra apoya en muros revocados, con ventanas altas y estrechas bajo el mismo alero.",
+        "it": "Un semplice tetto in ardesia poggia su muri intonacati, con finestre alte e strette subito sotto la gronda."
+      }
+    },
+    {
+      "x": 0.39,
+      "y": 0.14,
+      "w": 0.19,
+      "label": {
+        "en": "Chimneys",
+        "es": "Chimeneas",
+        "it": "Camini"
+      },
+      "note": {
+        "en": "Tall, stepped chimney stacks rise sheer from the wall. Water getting in around them caused decades of damage.",
+        "es": "Las chimeneas altas y escalonadas suben a plomo desde el muro. El agua filtrada en torno a ellas causó años de daños.",
+        "it": "Alti camini a gradoni salgono a filo del muro. Le infiltrazioni d'acqua attorno a essi causarono decenni di danni."
+      }
+    },
+    {
+      "x": 0.575,
+      "y": 0.2,
+      "w": 0.16,
+      "label": {
+        "en": "Turret",
+        "es": "Torrecilla",
+        "it": "Torretta"
+      },
+      "note": {
+        "en": "A round stair turret with a conical slate cap breaks the massing, a Scottish echo without copying any one style.",
+        "es": "Una torrecilla de escalera con chapitel cónico de pizarra rompe los volúmenes: un eco escocés sin copiar ningún estilo.",
+        "it": "Una torretta scala con cono di ardesia spezza i volumi: un'eco scozzese senza copiare uno stile preciso."
+      }
+    }
+  ],
+  "senedd-cardiff": [
+    {
+      "x": 0.75,
+      "y": 0.76,
+      "w": 0.16,
+      "label": {
+        "en": "Steps",
+        "es": "Gradas",
+        "it": "Gradoni"
+      },
+      "note": {
+        "en": "Broad steps built of thin layers of slate form a plinth that lifts the building above the ground.",
+        "es": "Amplias gradas de pizarra en lajas finas forman un zócalo que eleva el edificio sobre el suelo.",
+        "it": "Ampi gradoni di ardesia a strati sottili formano un basamento che solleva l'edificio dal suolo."
+      }
+    },
+    {
+      "x": 0.3,
+      "y": 0.41,
+      "w": 0.15,
+      "label": {
+        "en": "Column",
+        "es": "Columna",
+        "it": "Colonna"
+      },
+      "note": {
+        "en": "A slender white steel column, tapered at its ends and braced by thin cables, holds up the great roof.",
+        "es": "Una esbelta columna blanca de acero, afilada en los extremos y atirantada con cables finos, sostiene la gran cubierta.",
+        "it": "Una snella colonna bianca d'acciaio, rastremata alle estremità e controventata da cavi, regge il grande tetto."
+      }
+    },
+    {
+      "x": 0.71,
+      "y": 0.39,
+      "w": 0.155,
+      "label": {
+        "en": "Glazing",
+        "es": "Acristalado",
+        "it": "Vetrata"
+      },
+      "note": {
+        "en": "Everything under the roof is glazed, a wall of dark panes with small opening lights set above the slate.",
+        "es": "Todo bajo la cubierta está acristalado: un paño de vidrios oscuros con pequeñas hojas practicables sobre la pizarra.",
+        "it": "Tutto sotto il tetto è vetrato: una parete di lastre scure con piccole ante apribili sopra l'ardesia."
+      }
+    },
+    {
+      "x": 0.185,
+      "y": 0.24,
+      "w": 0.17,
+      "label": {
+        "en": "Soffit",
+        "es": "Sofito",
+        "it": "Intradosso"
+      },
+      "note": {
+        "en": "The timber ceiling runs out under the roof and swells into a rounded funnel that leads down to the chamber.",
+        "es": "El techo de madera sale bajo la cubierta y se abomba en un embudo redondeado que baja hacia el hemiciclo.",
+        "it": "Il soffitto in legno prosegue all'esterno e si gonfia in un imbuto arrotondato che scende verso l'aula."
+      }
+    }
+  ],
+  "london-aquatics-centre": [
+    {
+      "x": 0.76,
+      "y": 0.81,
+      "w": 0.16,
+      "label": {
+        "en": "Concrete",
+        "es": "Hormigón",
+        "it": "Calcestruzzo"
+      },
+      "note": {
+        "en": "A pale concrete wall, dotted with regular tie holes, forms a crisp sloping base under the railing.",
+        "es": "Un muro de hormigón claro, punteado por los orificios del encofrado, forma una base inclinada bajo la barandilla.",
+        "it": "Un muro di calcestruzzo chiaro, punteggiato dai fori dei casseri, forma una base inclinata sotto la ringhiera."
+      }
+    },
+    {
+      "x": 0.775,
+      "y": 0.6,
+      "w": 0.16,
+      "label": {
+        "en": "Glazing",
+        "es": "Acristalado",
+        "it": "Vetrata"
+      },
+      "note": {
+        "en": "Behind a fence of thin uprights, dark glazing is tucked into the curve beneath the roof.",
+        "es": "Tras una barandilla de barrotes finos, el vidrio oscuro se recoge en la curva bajo la cubierta.",
+        "it": "Dietro una ringhiera di sottili montanti, la vetrata scura si raccoglie nella curva sotto il tetto."
+      }
+    },
+    {
+      "x": 0.47,
+      "y": 0.55,
+      "w": 0.19,
+      "label": {
+        "en": "Soffit",
+        "es": "Sofito",
+        "it": "Intradosso"
+      },
+      "note": {
+        "en": "Closely spaced strips line the underside of the roof and follow its curve. The strips are Red Louro timber.",
+        "es": "Lamas muy juntas revisten la cara inferior de la cubierta y siguen su curva: son piezas de madera de louro rojo.",
+        "it": "Listelli ravvicinati rivestono l'intradosso del tetto seguendone la curva: sono elementi in legno di louro rosso."
+      }
+    },
+    {
+      "x": 0.73,
+      "y": 0.06,
+      "w": 0.24,
+      "label": {
+        "en": "Roof edge",
+        "es": "Borde",
+        "it": "Bordo"
+      },
+      "note": {
+        "en": "A thin bright edge sweeps up in one long curve, part of a single steel roof likened to moving water.",
+        "es": "Un fino borde claro asciende en una larga curva: es parte de una única cubierta de acero inspirada en el agua.",
+        "it": "Un sottile bordo chiaro sale in un'unica lunga curva: è parte di un solo tetto d'acciaio ispirato all'acqua."
+      }
+    }
+  ],
+  "sainsbury-wing": [
+    {
+      "x": 0.19,
+      "y": 0.295,
+      "w": 0.16,
+      "label": {
+        "en": "Blank panel",
+        "es": "Panel ciego",
+        "it": "Riquadro"
+      },
+      "note": {
+        "en": "A blind window, only a shallow frame in the stone, sits beside a fluted Corinthian pilaster.",
+        "es": "Una ventana ciega, apenas un marco rehundido en la piedra, acompaña a una pilastra corintia estriada.",
+        "it": "Una finestra cieca, appena una cornice incavata nella pietra, affianca una lesena corinzia scanalata."
+      }
+    },
+    {
+      "x": 0.63,
+      "y": 0.66,
+      "w": 0.16,
+      "label": {
+        "en": "Base",
+        "es": "Basamento",
+        "it": "Basamento"
+      },
+      "note": {
+        "en": "Pilaster bases step out beside plain dark openings cut straight into the stone front.",
+        "es": "Las basas de las pilastras sobresalen junto a huecos oscuros y lisos recortados en la fachada de piedra.",
+        "it": "Le basi delle lesene sporgono accanto ad aperture scure e spoglie tagliate nella facciata di pietra."
+      }
+    },
+    {
+      "x": 0.29,
+      "y": 0.085,
+      "w": 0.19,
+      "label": {
+        "en": "Rooflight",
+        "es": "Lucernario",
+        "it": "Lucernario"
+      },
+      "note": {
+        "en": "Glazed roof lanterns peep over the stone parapet. Inside, the galleries are lit from above.",
+        "es": "Unos lucernarios asoman sobre el antepecho de piedra. Dentro, las salas reciben luz cenital.",
+        "it": "I lucernari spuntano sopra il parapetto di pietra. All'interno le sale sono illuminate dall'alto."
+      }
+    },
+    {
+      "x": 0.68,
+      "y": 0.19,
+      "w": 0.21,
+      "label": {
+        "en": "Capitals",
+        "es": "Capiteles",
+        "it": "Capitelli"
+      },
+      "note": {
+        "en": "Corinthian pilasters crowd together here, quoting the older gallery next door, then thin out along the wall.",
+        "es": "Las pilastras corintias se apiñan aquí, citando la galería antigua contigua, y luego se espacian a lo largo del muro.",
+        "it": "Qui le lesene corinzie si affollano, citando la galleria antica accanto, poi si diradano lungo il muro."
+      }
+    }
+  ],
+  "gropius-house-lincoln": [
+    {
+      "x": 0.5,
+      "y": 0.265,
+      "w": 0.17,
+      "label": {
+        "en": "Ribbon window",
+        "es": "Ventanal",
+        "it": "Finestra lunga"
+      },
+      "note": {
+        "en": "A long band of windows runs across a flat white timber wall under a thin roof edge.",
+        "es": "Una banda continua de ventanas recorre un muro blanco de madera bajo el fino borde de la cubierta.",
+        "it": "Una lunga fascia di finestre corre su una parete bianca in legno sotto il sottile bordo del tetto."
+      }
+    },
+    {
+      "x": 0.185,
+      "y": 0.41,
+      "w": 0.17,
+      "label": {
+        "en": "Canopy",
+        "es": "Marquesina",
+        "it": "Pensilina"
+      },
+      "note": {
+        "en": "A thin flat canopy rests on slim dark posts, shading a low band of windows.",
+        "es": "Una marquesina plana y delgada se apoya en finos postes oscuros y da sombra a una banda baja de ventanas.",
+        "it": "Una sottile pensilina piana poggia su esili pilastrini scuri e ombreggia una fascia bassa di finestre."
+      }
+    },
+    {
+      "x": 0.465,
+      "y": 0.43,
+      "w": 0.165,
+      "label": {
+        "en": "Glass wall",
+        "es": "Pavés",
+        "it": "Vetrocemento"
+      },
+      "note": {
+        "en": "A panel of glass blocks lets in light while screening the view: one of the house's machine-age notes.",
+        "es": "Un paño de pavés deja pasar la luz y protege la intimidad: uno de los toques industriales de la casa.",
+        "it": "Una parete in vetrocemento lascia entrare la luce e scherma la vista: una delle note industriali della casa."
+      }
+    },
+    {
+      "x": 0.73,
+      "y": 0.38,
+      "w": 0.21,
+      "label": {
+        "en": "Stair",
+        "es": "Escalera",
+        "it": "Scala"
+      },
+      "note": {
+        "en": "An open spiral stair in dark metal climbs outside the white wall to an upper doorway.",
+        "es": "Una escalera de caracol de metal oscuro, abierta, sube por fuera del muro blanco hasta una puerta en alto.",
+        "it": "Una scala a chiocciola in metallo scuro sale all'esterno della parete bianca fino a una porta in alto."
+      }
+    }
+  ],
+  "bruder-klaus-feldkapelle": [
+    {
+      "x": 0.24,
+      "y": 0.409,
+      "w": 0.15,
+      "label": {
+        "en": "Surface",
+        "es": "Superficie",
+        "it": "Superficie"
+      },
+      "note": {
+        "en": "Rows of small holes dot the rammed concrete. These formwork tie holes were stopped with mouth-blown glass plugs.",
+        "es": "Hileras de orificios salpican el hormigón apisonado. Son huecos del encofrado, tapados con piezas de vidrio soplado.",
+        "it": "File di piccoli fori punteggiano il calcestruzzo battuto. Sono i fori dei casseri, chiusi con tappi di vetro soffiato."
+      }
+    },
+    {
+      "x": 0.375,
+      "y": 0.11,
+      "w": 0.17,
+      "label": {
+        "en": "Corner",
+        "es": "Esquina",
+        "it": "Spigolo"
+      },
+      "note": {
+        "en": "A sharp corner and sloping top edge: the windowless block has five sides and rises twelve metres.",
+        "es": "Una arista viva y un borde superior inclinado: el volumen sin ventanas tiene cinco lados y alcanza doce metros.",
+        "it": "Uno spigolo netto e un bordo superiore inclinato: il volume senza finestre ha cinque lati e sale per dodici metri."
+      }
+    },
+    {
+      "x": 0.42,
+      "y": 0.359,
+      "w": 0.15,
+      "label": {
+        "en": "Layers",
+        "es": "Capas",
+        "it": "Strati"
+      },
+      "note": {
+        "en": "Wavy bands record each pour. The wall was rammed in 24 layers of about fifty centimetres using local sand and gravel.",
+        "es": "Las franjas onduladas registran cada tongada: 24 capas de unos cincuenta centímetros, con arena y grava del lugar.",
+        "it": "Le fasce ondulate registrano ogni getto: 24 strati di circa cinquanta centimetri, con sabbia e ghiaia del posto."
+      }
+    },
+    {
+      "x": 0.425,
+      "y": 0.649,
+      "w": 0.15,
+      "label": {
+        "en": "Door",
+        "es": "Puerta",
+        "it": "Porta"
+      },
+      "note": {
+        "en": "A sharp triangular opening with a metal door leads in, the only large break in the solid walls.",
+        "es": "Un afilado vano triangular con puerta metálica da acceso: es la única gran abertura en los muros macizos.",
+        "it": "Un'affilata apertura triangolare con porta metallica fa da ingresso: l'unica grande interruzione nei muri pieni."
+      }
+    }
+  ],
+  "vitra-design-museum": [
+    {
+      "x": 0.21,
+      "y": 0.2,
+      "w": 0.16,
+      "label": {
+        "en": "Window",
+        "es": "Ventana",
+        "it": "Finestra"
+      },
+      "note": {
+        "en": "A single tall window is cut flush into a tilted white plaster volume with a thin dark edge.",
+        "es": "Una única ventana alta se recorta a ras en un volumen blanco enlucido e inclinado, rematado por un fino borde oscuro.",
+        "it": "Un'unica finestra alta è ritagliata a filo in un volume bianco intonacato e inclinato, con un sottile bordo scuro."
+      }
+    },
+    {
+      "x": 0.29,
+      "y": 0.66,
+      "w": 0.21,
+      "label": {
+        "en": "Underside",
+        "es": "Intradós",
+        "it": "Intradosso"
+      },
+      "note": {
+        "en": "A curved white wall lifts off the ground, opening a shadowed wedge beneath the winding stair.",
+        "es": "Un muro blanco curvo se despega del suelo y abre una cuña en sombra bajo la escalera que se enrosca.",
+        "it": "Un muro bianco curvo si stacca da terra e apre un cuneo d'ombra sotto la scala che si avvolge."
+      }
+    },
+    {
+      "x": 0.6,
+      "y": 0.23,
+      "w": 0.22,
+      "label": {
+        "en": "Cladding",
+        "es": "Metal",
+        "it": "Metallo"
+      },
+      "note": {
+        "en": "A box wrapped in seamed dark metal juts out over the white walls, as if twisted out of line.",
+        "es": "Una caja forrada de metal oscuro con juntas vuela sobre los muros blancos, como girada fuera de eje.",
+        "it": "Una scatola rivestita di metallo scuro a giunti in rilievo sporge sui muri bianchi, come ruotata fuori asse."
+      }
+    },
+    {
+      "x": 0.29,
+      "y": 0.41,
+      "w": 0.21,
+      "label": {
+        "en": "Spiral",
+        "es": "Espiral",
+        "it": "Spirale"
+      },
+      "note": {
+        "en": "The external stair corkscrews up the outside, linking the galleries under a zinc-titanium covering.",
+        "es": "La escalera exterior sube en espiral por fuera y enlaza las salas bajo un revestimiento de cinc-titanio.",
+        "it": "La scala esterna sale a spirale all'esterno e collega le sale sotto un rivestimento in zinco-titanio."
+      }
+    }
+  ],
+  "kkl-luzern": [
+    {
+      "x": 0.62,
+      "y": 0.455,
+      "w": 0.14,
+      "label": {
+        "en": "Water",
+        "es": "Agua",
+        "it": "Acqua"
+      },
+      "note": {
+        "en": "A pool and terrace sit right against the building, part of a design that brings water up to and beneath it.",
+        "es": "Una lámina de agua y una terraza llegan hasta el edificio, pensado para que el agua parezca pasar por debajo.",
+        "it": "Uno specchio d'acqua e una terrazza arrivano all'edificio, pensato perché l'acqua sembri scorrergli sotto."
+      }
+    },
+    {
+      "x": 0.406,
+      "y": 0.391,
+      "w": 0.138,
+      "label": {
+        "en": "Facade",
+        "es": "Fachada",
+        "it": "Facciata"
+      },
+      "note": {
+        "en": "Dark glass and reddish volumes stay in shadow beneath the roof, which shelters separate parts as one.",
+        "es": "Vidrio oscuro y volúmenes rojizos quedan a la sombra de la cubierta, que reúne partes distintas en una sola.",
+        "it": "Vetro scuro e volumi rossastri restano in ombra sotto il tetto, che riunisce parti distinte in una sola."
+      }
+    },
+    {
+      "x": 0.56,
+      "y": 0.34,
+      "w": 0.14,
+      "label": {
+        "en": "Overhang",
+        "es": "Voladizo",
+        "it": "Aggetto"
+      },
+      "note": {
+        "en": "The roof projects far past the walls toward the lake, a thin flat plane cantilevered over the forecourt.",
+        "es": "La cubierta vuela mucho más allá de los muros hacia el lago, un plano delgado en ménsula sobre la explanada.",
+        "it": "Il tetto sporge molto oltre i muri verso il lago, un piano sottile a sbalzo sopra il piazzale."
+      }
+    },
+    {
+      "x": 0.256,
+      "y": 0.318,
+      "w": 0.138,
+      "label": {
+        "en": "Roof",
+        "es": "Cubierta",
+        "it": "Copertura"
+      },
+      "note": {
+        "en": "One thin steel roof, 110 by 105 metres, covers a concert hall, a congress centre and an art museum.",
+        "es": "Una sola cubierta delgada de acero, de 110 por 105 metros, cubre sala de conciertos, congresos y museo de arte.",
+        "it": "Un solo sottile tetto d'acciaio, di 110 per 105 metri, copre sala da concerto, centro congressi e museo d'arte."
+      }
+    }
+  ],
+  "finlandia-hall": [
+    {
+      "x": 0.33,
+      "y": 0.48,
+      "w": 0.12,
+      "label": {
+        "en": "Fins",
+        "es": "Lamas",
+        "it": "Lamelle"
+      },
+      "note": {
+        "en": "Closely spaced white uprights turn a long window band into a steady vertical rhythm.",
+        "es": "Montantes blancos muy juntos convierten la larga banda de ventanas en un ritmo vertical constante.",
+        "it": "Montanti bianchi ravvicinati trasformano la lunga fascia di finestre in un ritmo verticale costante."
+      }
+    },
+    {
+      "x": 0.17,
+      "y": 0.48,
+      "w": 0.13,
+      "label": {
+        "en": "Blank wall",
+        "es": "Muro ciego",
+        "it": "Muro cieco"
+      },
+      "note": {
+        "en": "A broad, mostly blank white face with a slanted cut and small windows, raised over a dark base.",
+        "es": "Un amplio paño blanco casi ciego, con un corte inclinado y huecos pequeños, sobre un basamento oscuro.",
+        "it": "Un'ampia parete bianca quasi cieca, con un taglio obliquo e piccole aperture, sopra un basamento scuro."
+      }
+    },
+    {
+      "x": 0.69,
+      "y": 0.48,
+      "w": 0.13,
+      "label": {
+        "en": "Projection",
+        "es": "Saliente",
+        "it": "Sporto"
+      },
+      "note": {
+        "en": "A slanting white volume juts out over the windows and the dark, recessed ground floor.",
+        "es": "Un volumen blanco inclinado sobresale por encima de las ventanas y de la planta baja oscura y retranqueada.",
+        "it": "Un volume bianco inclinato sporge sopra le finestre e il piano terra scuro e arretrato."
+      }
+    },
+    {
+      "x": 0.625,
+      "y": 0.3,
+      "w": 0.15,
+      "label": {
+        "en": "Upper block",
+        "es": "Volumen alto",
+        "it": "Volume alto"
+      },
+      "note": {
+        "en": "Faceted white blocks step up above the low wing, marking the auditorium. Their cladding was once Carrara marble.",
+        "es": "Bloques blancos facetados sobresalen del ala baja y señalan el auditorio. Antes iban revestidos de mármol de Carrara.",
+        "it": "Blocchi bianchi sfaccettati si elevano sull'ala bassa e segnalano l'auditorium. Erano rivestiti in marmo di Carrara."
+      }
+    }
+  ],
+  "utzon-center": [
+    {
+      "x": 0.435,
+      "y": 0.5,
+      "w": 0.15,
+      "label": {
+        "en": "Brickwork",
+        "es": "Ladrillo",
+        "it": "Mattoni"
+      },
+      "note": {
+        "en": "Pale brick panels are framed by slim white uprights, with low timber-edged windows set into them.",
+        "es": "Paños de ladrillo claro quedan enmarcados por finos pilares blancos, con ventanas bajas de cerco de madera.",
+        "it": "Pannelli di mattoni chiari sono incorniciati da sottili pilastri bianchi, con finestre basse dal profilo in legno."
+      }
+    },
+    {
+      "x": 0.005,
+      "y": 0.414,
+      "w": 0.15,
+      "label": {
+        "en": "Bay windows",
+        "es": "Miradores",
+        "it": "Bovindi"
+      },
+      "note": {
+        "en": "Two boxy metal-framed windows project from the wall, just under the edge of the roof.",
+        "es": "Dos miradores en forma de caja, con marco metálico, sobresalen del muro justo bajo el borde de la cubierta.",
+        "it": "Due bovindi scatolari con telaio metallico sporgono dal muro, appena sotto il bordo della copertura."
+      }
+    },
+    {
+      "x": 0.34,
+      "y": 0.345,
+      "w": 0.2,
+      "label": {
+        "en": "Skylights",
+        "es": "Lucernarios",
+        "it": "Lucernari"
+      },
+      "note": {
+        "en": "Square lanterns rise from small pyramid roofs to bring daylight into the exhibition halls from above.",
+        "es": "Linternas cuadradas brotan de pequeñas cubiertas piramidales y llevan luz cenital a las salas de exposición.",
+        "it": "Lanterne quadrate spuntano da piccoli tetti piramidali e portano luce dall'alto nelle sale espositive."
+      }
+    },
+    {
+      "x": 0.03,
+      "y": 0.13,
+      "w": 0.23,
+      "label": {
+        "en": "Roof shell",
+        "es": "Cubierta",
+        "it": "Falda curva"
+      },
+      "note": {
+        "en": "A tent-like steel roof sweeps up to a sharp peak, recalling sails and Danish coastal boat sheds.",
+        "es": "Una cubierta de acero a modo de tienda sube en curva hasta una punta y evoca velas y cobertizos de barcos daneses.",
+        "it": "Un tetto d'acciaio a tenda sale in curva fino a una punta, ricordando le vele e le rimesse per barche danesi."
+      }
+    }
+  ],
+  "kanazawa-21st-century-museum": [
+    {
+      "x": 0.555,
+      "y": 0.524,
+      "w": 0.15,
+      "label": {
+        "en": "Glass wall",
+        "es": "Vidrio",
+        "it": "Parete vetrata"
+      },
+      "note": {
+        "en": "Tall glass panes with almost no visible frame let curtains, chairs and visitors show straight through.",
+        "es": "Altos vidrios casi sin carpintería visible dejan ver cortinas, sillas y visitantes al otro lado.",
+        "it": "Alte lastre quasi senza telaio visibile lasciano vedere tende, sedie e visitatori all'interno."
+      }
+    },
+    {
+      "x": 0.333,
+      "y": 0.562,
+      "w": 0.15,
+      "label": {
+        "en": "Entrance",
+        "es": "Acceso",
+        "it": "Ingresso"
+      },
+      "note": {
+        "en": "Glazed doors sit flush in the curve, with no steps and no plinth between the lawn and the floor.",
+        "es": "Las puertas de vidrio quedan a ras de la curva, sin escalones ni zócalo entre el césped y el interior.",
+        "it": "Le porte in vetro sono a filo della curva, senza gradini né basamento tra il prato e l'interno."
+      }
+    },
+    {
+      "x": 0.42,
+      "y": 0.425,
+      "w": 0.18,
+      "label": {
+        "en": "Volumes",
+        "es": "Volúmenes",
+        "it": "Volumi"
+      },
+      "note": {
+        "en": "Plain white boxes of different heights rise through the flat roof: each one is a separate gallery.",
+        "es": "Cajas blancas lisas de distinta altura atraviesan la cubierta plana: cada una es una sala independiente.",
+        "it": "Scatole bianche e lisce di diversa altezza bucano il tetto piano: ciascuna è una galleria a sé."
+      }
+    },
+    {
+      "x": 0.215,
+      "y": 0.515,
+      "w": 0.17,
+      "label": {
+        "en": "Curve",
+        "es": "Curva",
+        "it": "Curva"
+      },
+      "note": {
+        "en": "The glass wall simply bends away. The plan is a circle 112.5 metres across, with no front and no back.",
+        "es": "El muro de vidrio simplemente se curva. La planta es un círculo de 112,5 metros, sin frente ni espalda.",
+        "it": "La parete di vetro semplicemente curva. La pianta è un cerchio di 112,5 metri, senza fronte né retro."
+      }
+    }
+  ],
+  "miho-museum": [
+    {
+      "x": 0.065,
+      "y": 0.769,
+      "w": 0.15,
+      "label": {
+        "en": "Lamp",
+        "es": "Farol",
+        "it": "Lampione"
+      },
+      "note": {
+        "en": "A square stone post frames a white box of light, one of a matched series lining the approach.",
+        "es": "Un poste cuadrado de piedra enmarca una caja de luz blanca, parte de una serie que flanquea el acceso.",
+        "it": "Un pilastrino squadrato di pietra incornicia un corpo luminoso bianco, parte di una serie lungo l'accesso."
+      }
+    },
+    {
+      "x": 0.28,
+      "y": 0.735,
+      "w": 0.18,
+      "label": {
+        "en": "Steps",
+        "es": "Escalones",
+        "it": "Gradini"
+      },
+      "note": {
+        "en": "A broad flight of grey stone steps climbs gently, edged by smooth ramps of the same material.",
+        "es": "Una amplia escalinata de piedra gris sube con suavidad, bordeada por planos lisos del mismo material.",
+        "it": "Un'ampia scalinata in pietra grigia sale dolcemente, bordata da piani lisci dello stesso materiale."
+      }
+    },
+    {
+      "x": 0.427,
+      "y": 0.467,
+      "w": 0.15,
+      "label": {
+        "en": "Round door",
+        "es": "Puerta redonda",
+        "it": "Porta rotonda"
+      },
+      "note": {
+        "en": "A circular opening with a latticed glass centre marks the way in, like a window onto the landscape.",
+        "es": "Una abertura circular con celosía acristalada marca la entrada, como una ventana hacia el paisaje.",
+        "it": "Un'apertura circolare con traliccio vetrato segna l'ingresso, come una finestra sul paesaggio."
+      }
+    },
+    {
+      "x": 0.37,
+      "y": 0.215,
+      "w": 0.22,
+      "label": {
+        "en": "Roof",
+        "es": "Cubierta",
+        "it": "Copertura"
+      },
+      "note": {
+        "en": "A faceted glass roof on a triangulated steel frame is the one part the design allows to stand out.",
+        "es": "Una cubierta facetada de vidrio sobre acero triangulado es la única parte que el proyecto deja destacar.",
+        "it": "Un tetto sfaccettato di vetro su telaio triangolato d'acciaio è l'unica parte che il progetto fa emergere."
+      }
+    }
+  ],
+  "guangzhou-opera-house": [
+    {
+      "x": 0.83,
+      "y": 0.38,
+      "w": 0.14,
+      "label": {
+        "en": "Panels",
+        "es": "Paneles",
+        "it": "Pannelli"
+      },
+      "note": {
+        "en": "Pale stone panels cut into triangles wrap the folding surface like the skin of a weathered boulder.",
+        "es": "Paneles de piedra clara cortados en triángulos envuelven la superficie plegada como la piel de una roca.",
+        "it": "Pannelli di pietra chiara tagliati a triangoli avvolgono la superficie piegata come la pelle di un masso."
+      }
+    },
+    {
+      "x": 0.18,
+      "y": 0.445,
+      "w": 0.16,
+      "label": {
+        "en": "Small volume",
+        "es": "Cuerpo menor",
+        "it": "Corpo minore"
+      },
+      "note": {
+        "en": "A second, smaller faceted shell stands apart, the little boulder beside the large one.",
+        "es": "Un segundo cuerpo facetado, más pequeño, se separa del principal: la roca menor junto a la grande.",
+        "it": "Un secondo guscio sfaccettato, più piccolo, sta in disparte: il masso minore accanto a quello grande."
+      }
+    },
+    {
+      "x": 0.5,
+      "y": 0.42,
+      "w": 0.17,
+      "label": {
+        "en": "Lattice",
+        "es": "Retícula",
+        "it": "Reticolo"
+      },
+      "note": {
+        "en": "A dense web of triangles holds the glass where the stone skin opens into faceted glazing.",
+        "es": "Una densa malla de triángulos sostiene el vidrio allí donde la piel de piedra se abre en facetas acristaladas.",
+        "it": "Una fitta maglia di triangoli regge il vetro dove la pelle di pietra si apre in facce trasparenti."
+      }
+    },
+    {
+      "x": 0.245,
+      "y": 0.17,
+      "w": 0.19,
+      "label": {
+        "en": "Prow",
+        "es": "Proa",
+        "it": "Prua"
+      },
+      "note": {
+        "en": "The shell overhangs in a sharp faceted corner, leaning out above the water like a stone washed ashore.",
+        "es": "La cáscara vuela en una esquina facetada y afilada, sobre el agua, como una piedra arrastrada por el río.",
+        "it": "Il guscio sporge in uno spigolo sfaccettato e affilato sull'acqua, come un sasso lasciato dal fiume."
+      }
+    }
+  ],
+  "sendai-mediatheque": [
+    {
+      "x": 0.635,
+      "y": 0.409,
+      "w": 0.15,
+      "label": {
+        "en": "Floor edge",
+        "es": "Forjado",
+        "it": "Solaio"
+      },
+      "note": {
+        "en": "Thin dark floor slabs show through a taut glass skin that turns the corner and mirrors the city.",
+        "es": "Finos forjados oscuros asoman tras una piel de vidrio tensa que dobla la esquina y refleja la ciudad.",
+        "it": "Sottili solai scuri traspaiono da una pelle di vetro tesa che gira l'angolo e riflette la città."
+      }
+    },
+    {
+      "x": 0.675,
+      "y": 0.279,
+      "w": 0.15,
+      "label": {
+        "en": "Balcony",
+        "es": "Balcón",
+        "it": "Balcone"
+      },
+      "note": {
+        "en": "A small open metal platform hangs off the glass front, which carries no structural frame of its own.",
+        "es": "Una pequeña plataforma metálica sobresale de la fachada de vidrio, que no tiene estructura portante propia.",
+        "it": "Una piccola piattaforma metallica sporge dalla facciata di vetro, che non ha una struttura portante propria."
+      }
+    },
+    {
+      "x": 0.495,
+      "y": 0.359,
+      "w": 0.15,
+      "label": {
+        "en": "Glazing",
+        "es": "Acristalado",
+        "it": "Vetrata"
+      },
+      "note": {
+        "en": "Floor after floor of clear glass reads as stacked thin layers, reflecting sky and trees.",
+        "es": "Planta tras planta de vidrio se lee como una pila de finas capas que refleja el cielo y los árboles.",
+        "it": "Piano dopo piano, il vetro appare come una pila di strati sottili che riflette cielo e alberi."
+      }
+    },
+    {
+      "x": 0.748,
+      "y": 0.707,
+      "w": 0.15,
+      "label": {
+        "en": "Struts",
+        "es": "Puntales",
+        "it": "Puntoni"
+      },
+      "note": {
+        "en": "Slanting steel rods seen through the glass form lattice tubes that replace ordinary columns.",
+        "es": "Las barras de acero inclinadas tras el vidrio forman tubos de celosía que sustituyen a los pilares.",
+        "it": "Le aste d'acciaio inclinate dietro il vetro formano tubi reticolari che sostituiscono i pilastri."
+      }
+    }
+  ],
+  "ningbo-tengtou-pavilion": [
+    {
+      "x": 0.738,
+      "y": 0.308,
+      "w": 0.135,
+      "label": {
+        "en": "Opening",
+        "es": "Hueco",
+        "it": "Apertura"
+      },
+      "note": {
+        "en": "A pale frame cuts a small opening out of the dense, striped masonry.",
+        "es": "Un recerco claro recorta un pequeño hueco en la densa fábrica estriada.",
+        "it": "Una cornice chiara ritaglia una piccola apertura nella fitta muratura a strisce."
+      }
+    },
+    {
+      "x": 0.042,
+      "y": 0.098,
+      "w": 0.135,
+      "label": {
+        "en": "Corner",
+        "es": "Esquina",
+        "it": "Spigolo"
+      },
+      "note": {
+        "en": "At the corner the reused brick runs redder near the top and greyer below, the courses uneven.",
+        "es": "En la esquina, el ladrillo reutilizado es más rojo arriba y más gris abajo, con hiladas irregulares.",
+        "it": "Sullo spigolo il mattone di recupero è più rosso in alto e più grigio in basso, a corsi irregolari."
+      }
+    },
+    {
+      "x": 0.108,
+      "y": 0.268,
+      "w": 0.145,
+      "label": {
+        "en": "Recess",
+        "es": "Hueco hondo",
+        "it": "Nicchia"
+      },
+      "note": {
+        "en": "A deep, white-framed void with curving shapes inside breaks open the rough wall of salvaged material.",
+        "es": "Un vano profundo de marco blanco, con formas curvas dentro, abre el muro rugoso de material recuperado.",
+        "it": "Un vano profondo dalla cornice bianca, con forme curve all'interno, apre il ruvido muro di recupero."
+      }
+    },
+    {
+      "x": 0.55,
+      "y": 0.25,
+      "w": 0.17,
+      "label": {
+        "en": "Brickwork",
+        "es": "Aparejo",
+        "it": "Muratura"
+      },
+      "note": {
+        "en": "Salvaged brick and roof tile from demolished village houses, laid by hand in thin overlapping courses.",
+        "es": "Ladrillo y teja recuperados de casas de pueblo derribadas, colocados a mano en finas hiladas superpuestas.",
+        "it": "Mattoni e tegole recuperati da case di villaggio demolite, posati a mano in sottili corsi sovrapposti."
+      }
+    }
+  ],
+  "hyogo-prefectural-museum-of-art": [
+    {
+      "x": 0.43,
+      "y": 0.332,
+      "w": 0.159,
+      "label": {
+        "en": "Blocks",
+        "es": "Sillares",
+        "it": "Blocchi"
+      },
+      "note": {
+        "en": "A plain pale wall built of small regular blocks stands forward of the darker volumes behind.",
+        "es": "Un muro claro y liso de piezas pequeñas y regulares se adelanta a los volúmenes oscuros del fondo.",
+        "it": "Un muro chiaro e liscio a piccoli blocchi regolari avanza rispetto ai volumi scuri retrostanti."
+      }
+    },
+    {
+      "x": 0.235,
+      "y": 0.251,
+      "w": 0.159,
+      "label": {
+        "en": "Dark wall",
+        "es": "Paño oscuro",
+        "it": "Parete scura"
+      },
+      "note": {
+        "en": "A tall, dark, finely ribbed volume with only narrow slot windows.",
+        "es": "Un volumen alto y oscuro, de acanalado fino, abierto solo con estrechas ranuras verticales.",
+        "it": "Un volume alto e scuro, a nervature sottili, aperto solo da strette feritoie verticali."
+      }
+    },
+    {
+      "x": 0.555,
+      "y": 0.235,
+      "w": 0.19,
+      "label": {
+        "en": "Canopy",
+        "es": "Alero",
+        "it": "Pensilina"
+      },
+      "note": {
+        "en": "Thin flat roofs project far over deep shaded voids between the solid gallery volumes.",
+        "es": "Cubiertas planas y delgadas vuelan mucho sobre profundos huecos en sombra entre los volúmenes macizos.",
+        "it": "Tetti piani e sottili sporgono molto su profondi vuoti in ombra tra i volumi pieni."
+      }
+    },
+    {
+      "x": 0.751,
+      "y": 0.251,
+      "w": 0.159,
+      "label": {
+        "en": "Volumes",
+        "es": "Volúmenes",
+        "it": "Volumi"
+      },
+      "note": {
+        "en": "A further dark block with its own thin flat roof repeats the rhythm of separate, solid gallery volumes.",
+        "es": "Otro bloque oscuro con su propia cubierta plana y delgada repite el ritmo de volúmenes macizos separados.",
+        "it": "Un altro blocco scuro con il suo sottile tetto piano ripete il ritmo di volumi pieni e separati."
+      }
+    }
+  ],
+  "cctv-headquarters": [
+    {
+      "x": 0.135,
+      "y": 0.69,
+      "w": 0.16,
+      "label": {
+        "en": "Grid",
+        "es": "Retícula",
+        "it": "Reticolo"
+      },
+      "note": {
+        "en": "Dark diagonal lines cross the glass in an irregular grid, tighter in some places than others.",
+        "es": "Líneas diagonales oscuras cruzan el vidrio en una malla irregular, más densa en unas zonas que en otras.",
+        "it": "Linee diagonali scure attraversano il vetro in una maglia irregolare, più fitta in certi punti che in altri."
+      }
+    },
+    {
+      "x": 0.266,
+      "y": 0.066,
+      "w": 0.159,
+      "label": {
+        "en": "Seams",
+        "es": "Juntas",
+        "it": "Giunti"
+      },
+      "note": {
+        "en": "The diagonals thin out and break into odd angles. Their density follows the calculated stress.",
+        "es": "Las diagonales se espacian y quiebran en ángulos dispares. Su densidad responde a las tensiones calculadas.",
+        "it": "Le diagonali si diradano e si spezzano in angoli diversi. La loro densità segue le sollecitazioni calcolate."
+      }
+    },
+    {
+      "x": 0.63,
+      "y": 0.5,
+      "w": 0.17,
+      "label": {
+        "en": "Glass",
+        "es": "Vidrio",
+        "it": "Vetro"
+      },
+      "note": {
+        "en": "Low sun lights the leaning glass face, showing the exposed structural diagonals over a fine square mesh.",
+        "es": "El sol bajo ilumina la cara inclinada de vidrio: las diagonales estructurales destacan sobre una trama fina.",
+        "it": "Il sole basso illumina la faccia inclinata in vetro: le diagonali strutturali spiccano su una trama fine."
+      }
+    },
+    {
+      "x": 0.49,
+      "y": 0.17,
+      "w": 0.18,
+      "label": {
+        "en": "Overhang",
+        "es": "Voladizo",
+        "it": "Sbalzo"
+      },
+      "note": {
+        "en": "The underside of a huge cantilever joins two leaning towers high in the air, closing them into a loop.",
+        "es": "La cara inferior de un enorme voladizo une en lo alto dos torres inclinadas y cierra el conjunto en un bucle.",
+        "it": "L'intradosso di un enorme sbalzo unisce in alto due torri inclinate, chiudendole in un anello."
+      }
+    }
+  ],
+  "palace-of-assembly-chandigarh": [
+    {
+      "x": 0.628,
+      "y": 0.474,
+      "w": 0.164,
+      "label": {
+        "en": "Opening",
+        "es": "Hueco",
+        "it": "Apertura"
+      },
+      "note": {
+        "en": "A rounded opening is punched through a raw concrete slab, whose surface still shows the joints left by the formwork.",
+        "es": "Un vano redondeado perfora una pantalla de hormigón visto cuya superficie aún muestra las juntas del encofrado.",
+        "it": "Un'apertura arrotondata fora una lastra di calcestruzzo a vista che mostra ancora i giunti lasciati dai casseri."
+      }
+    },
+    {
+      "x": 0.333,
+      "y": 0.428,
+      "w": 0.164,
+      "label": {
+        "en": "Sun screen",
+        "es": "Parasol",
+        "it": "Frangisole"
+      },
+      "note": {
+        "en": "A deep concrete grid shades the windows, a brise-soleil that turns the whole wall into relief.",
+        "es": "Una profunda retícula de hormigón protege las ventanas del sol y convierte el muro entero en relieve.",
+        "it": "Una profonda griglia di calcestruzzo ombreggia le finestre e trasforma l'intera parete in rilievo."
+      }
+    },
+    {
+      "x": 0.793,
+      "y": 0.453,
+      "w": 0.164,
+      "label": {
+        "en": "Portico",
+        "es": "Pórtico",
+        "it": "Portico"
+      },
+      "note": {
+        "en": "Behind broad concrete piers lies a deep, shaded, unglazed space that runs along the entrance front.",
+        "es": "Tras anchos pilares de hormigón se abre un espacio profundo, en sombra y sin vidrio, a lo largo de la entrada.",
+        "it": "Dietro larghi setti di calcestruzzo si apre uno spazio profondo, ombroso e senza vetri lungo l'ingresso."
+      }
+    },
+    {
+      "x": 0.52,
+      "y": 0.16,
+      "w": 0.22,
+      "label": {
+        "en": "Canopy",
+        "es": "Marquesina",
+        "it": "Pensilina"
+      },
+      "note": {
+        "en": "The great concrete roof curls up at its edge like a scoop, sheltering the entrance below.",
+        "es": "La gran cubierta de hormigón se curva hacia arriba en el borde, como una cuchara, y cobija la entrada.",
+        "it": "La grande copertura di calcestruzzo si incurva all'insù sul bordo, come una pala, e ripara l'ingresso."
+      }
+    }
+  ],
+  "iim-ahmedabad": [
+    {
+      "x": 0.276,
+      "y": 0.318,
+      "w": 0.138,
+      "label": {
+        "en": "Windows",
+        "es": "Ventanas",
+        "it": "Finestre"
+      },
+      "note": {
+        "en": "Deep window openings with pale lintels are cut in a regular rhythm into load-bearing brick walls.",
+        "es": "Huecos profundos con dinteles claros se abren a ritmo regular en muros portantes de ladrillo.",
+        "it": "Aperture profonde con architravi chiari si ripetono con ritmo regolare in muri portanti di mattoni."
+      }
+    },
+    {
+      "x": 0.861,
+      "y": 0.44,
+      "w": 0.138,
+      "label": {
+        "en": "Recesses",
+        "es": "Vanos hondos",
+        "it": "Vani profondi"
+      },
+      "note": {
+        "en": "Unframed rectangular voids leave the thick brick wall in deep shadow, open to the breeze.",
+        "es": "Vanos rectangulares sin carpintería dejan el grueso muro de ladrillo en sombra y abierto a la brisa.",
+        "it": "Vani rettangolari senza cornici lasciano il grosso muro di mattoni in ombra profonda, aperto alla brezza."
+      }
+    },
+    {
+      "x": 0.596,
+      "y": 0.393,
+      "w": 0.138,
+      "label": {
+        "en": "Oval",
+        "es": "Óculo",
+        "it": "Oculo"
+      },
+      "note": {
+        "en": "A huge round opening sits high in a brick front, part of a geometry of circles and squares.",
+        "es": "Una enorme abertura redondeada ocupa lo alto de la fachada de ladrillo, en una geometría de círculos y cuadrados.",
+        "it": "Un'enorme apertura tondeggiante occupa l'alto della facciata in mattoni, in una geometria di cerchi e quadrati."
+      }
+    },
+    {
+      "x": 0.862,
+      "y": 0.188,
+      "w": 0.138,
+      "label": {
+        "en": "Circle",
+        "es": "Círculo",
+        "it": "Cerchio"
+      },
+      "note": {
+        "en": "A giant circle is cut straight through the brick, a shape that recurs across the campus.",
+        "es": "Un círculo gigante atraviesa el ladrillo, una forma que se repite por todo el campus.",
+        "it": "Un cerchio gigante è tagliato nel mattone, una forma che ritorna in tutto il campus."
+      }
+    }
+  ],
+  "solomon-r-guggenheim-museum": [
+    {
+      "x": 0.155,
+      "y": 0.579,
+      "w": 0.15,
+      "label": {
+        "en": "Low wing",
+        "es": "Ala baja",
+        "it": "Ala bassa"
+      },
+      "note": {
+        "en": "Smooth rounded walls and a thin slab step out in layers along the lower wing.",
+        "es": "Muros lisos redondeados y una losa delgada se escalonan en capas a lo largo del ala baja.",
+        "it": "Muri lisci arrotondati e una soletta sottile si sovrappongono a strati lungo l'ala bassa."
+      }
+    },
+    {
+      "x": 0.49,
+      "y": 0.525,
+      "w": 0.155,
+      "label": {
+        "en": "Parapet",
+        "es": "Antepecho",
+        "it": "Parapetto"
+      },
+      "note": {
+        "en": "A broad curved wall of smooth painted concrete swells out, with no joint or ornament to break it.",
+        "es": "Un amplio muro curvo de hormigón liso y pintado sobresale sin juntas ni ornamentos que lo interrumpan.",
+        "it": "Un'ampia parete curva in calcestruzzo liscio e dipinto sporge senza giunti né ornamenti."
+      }
+    },
+    {
+      "x": 0.58,
+      "y": 0.27,
+      "w": 0.17,
+      "label": {
+        "en": "Bands",
+        "es": "Franjas",
+        "it": "Fasce"
+      },
+      "note": {
+        "en": "White curved bands alternate with deep shadow slots, tracing the ramp that winds up inside.",
+        "es": "Franjas curvas blancas alternan con ranuras de sombra y dibujan la rampa que asciende por dentro.",
+        "it": "Fasce curve bianche si alternano a fessure d'ombra, disegnando la rampa che sale all'interno."
+      }
+    },
+    {
+      "x": 0.34,
+      "y": 0.105,
+      "w": 0.25,
+      "label": {
+        "en": "Drum",
+        "es": "Tambor",
+        "it": "Tamburo"
+      },
+      "note": {
+        "en": "The drum grows wider as it rises, the outward sign of one continuous spiral ramp.",
+        "es": "El tambor se ensancha a medida que sube, la señal exterior de una única rampa continua en espiral.",
+        "it": "Il tamburo si allarga salendo, segno esterno di un'unica rampa continua a spirale."
+      }
+    }
+  ],
+  "dulles-main-terminal": [
+    {
+      "x": 0.609,
+      "y": 0.487,
+      "w": 0.141,
+      "label": {
+        "en": "Glazing",
+        "es": "Acristalado",
+        "it": "Vetrata"
+      },
+      "note": {
+        "en": "A tall glass wall, lit from within, tilts and curves beneath the low dip of the roof.",
+        "es": "Un alto paño de vidrio, iluminado desde dentro, se inclina y curva bajo la parte baja de la cubierta.",
+        "it": "Un'alta parete di vetro, illuminata dall'interno, si inclina e curva sotto il punto basso del tetto."
+      }
+    },
+    {
+      "x": 0.195,
+      "y": 0.448,
+      "w": 0.141,
+      "label": {
+        "en": "Piers",
+        "es": "Pilares",
+        "it": "Piloni"
+      },
+      "note": {
+        "en": "A row of concrete piers leans outward in step, bracing against the pull of the hanging roof.",
+        "es": "Una hilera de pilares de hormigón se inclina hacia fuera al unísono para resistir el tiro de la cubierta colgada.",
+        "it": "Una fila di piloni in calcestruzzo si inclina in fuori all'unisono per contrastare il tiro del tetto sospeso."
+      }
+    },
+    {
+      "x": 0.74,
+      "y": 0.48,
+      "w": 0.14,
+      "label": {
+        "en": "Roof end",
+        "es": "Borde",
+        "it": "Bordo"
+      },
+      "note": {
+        "en": "The roof edge dips and then lifts again. Precast panels rest on steel cables slung like a hammock.",
+        "es": "El borde de la cubierta baja y vuelve a subir: paneles prefabricados sobre cables de acero, como una hamaca.",
+        "it": "Il bordo del tetto scende e risale: pannelli prefabbricati su cavi d'acciaio tesi come un'amaca."
+      }
+    },
+    {
+      "x": 0.425,
+      "y": 0.415,
+      "w": 0.14,
+      "label": {
+        "en": "Crest",
+        "es": "Cresta",
+        "it": "Cresta"
+      },
+      "note": {
+        "en": "The pale roof peaks in a crisp upturned point above a massive slanting pier with glass alongside.",
+        "es": "La cubierta clara culmina en una punta alzada y nítida sobre un robusto pilar inclinado junto al vidrio.",
+        "it": "Il tetto chiaro culmina in una punta rialzata e netta sopra un massiccio pilone inclinato accanto al vetro."
+      }
+    }
+  ],
+  "carson-pirie-scott-building": [
+    {
+      "x": 0.09,
+      "y": 0.38,
+      "w": 0.22,
+      "label": {
+        "en": "Windows",
+        "es": "Ventanas",
+        "it": "Finestre"
+      },
+      "note": {
+        "en": "Wide three-part windows fill almost the whole bay, leaving only narrow strips of white terracotta.",
+        "es": "Anchas ventanas tripartitas llenan casi todo el vano y solo dejan finas franjas de terracota blanca.",
+        "it": "Ampie finestre tripartite occupano quasi tutta la campata, lasciando solo strette fasce di terracotta bianca."
+      }
+    },
+    {
+      "x": 0.555,
+      "y": 0.205,
+      "w": 0.23,
+      "label": {
+        "en": "Cornice",
+        "es": "Cornisa",
+        "it": "Cornicione"
+      },
+      "note": {
+        "en": "A thin flat roof edge overhangs a recessed top floor marked by small columns.",
+        "es": "Un fino alero plano vuela sobre una última planta retranqueada marcada por pequeñas columnas.",
+        "it": "Un sottile cornicione piatto sporge sopra un ultimo piano arretrato scandito da piccole colonne."
+      }
+    },
+    {
+      "x": 0.27,
+      "y": 0.36,
+      "w": 0.23,
+      "label": {
+        "en": "Corner",
+        "es": "Esquina",
+        "it": "Angolo"
+      },
+      "note": {
+        "en": "The corner rounds into a tower of narrow windows and slender vertical shafts, unlike the wide bays beside it.",
+        "es": "La esquina se redondea en una torre de ventanas estrechas y finos fustes, distinta de los anchos vanos contiguos.",
+        "it": "L'angolo si arrotonda in una torre di finestre strette e sottili fusti, diversa dalle ampie campate accanto."
+      }
+    },
+    {
+      "x": 0.449,
+      "y": 0.715,
+      "w": 0.212,
+      "label": {
+        "en": "Ironwork",
+        "es": "Hierro",
+        "it": "Ferro"
+      },
+      "note": {
+        "en": "Dense dark foliage in cast iron wraps the rounded base, an ornament kept at pedestrian height.",
+        "es": "Una densa vegetación oscura de hierro fundido envuelve la base redondeada, ornamento a la altura del peatón.",
+        "it": "Un fitto fogliame scuro in ghisa avvolge la base arrotondata, un ornamento tenuto all'altezza dei passanti."
+      }
+    }
+  ],
+  "gateway-arch": [
+    {
+      "x": 0.084,
+      "y": 0.522,
+      "w": 0.192,
+      "label": {
+        "en": "Panels",
+        "es": "Paneles",
+        "it": "Pannelli"
+      },
+      "note": {
+        "en": "Horizontal joints divide the smooth skin into plates. The outer layer is welded stainless steel.",
+        "es": "Juntas horizontales dividen la piel lisa en planchas. La capa exterior es de acero inoxidable soldado.",
+        "it": "Giunti orizzontali dividono la pelle liscia in lastre. Lo strato esterno è in acciaio inossidabile saldato."
+      }
+    },
+    {
+      "x": 0.724,
+      "y": 0.482,
+      "w": 0.192,
+      "label": {
+        "en": "Faces",
+        "es": "Caras",
+        "it": "Facce"
+      },
+      "note": {
+        "en": "Flat faces meet at a sharp edge, one lit and one shaded: the cross-section is an equilateral triangle.",
+        "es": "Las caras planas se unen en una arista, una iluminada y otra en sombra: la sección es un triángulo equilátero.",
+        "it": "Facce piane si incontrano in uno spigolo, una in luce e una in ombra: la sezione è un triangolo equilatero."
+      }
+    },
+    {
+      "x": 0.185,
+      "y": 0.24,
+      "w": 0.19,
+      "label": {
+        "en": "Curve",
+        "es": "Curva",
+        "it": "Curva"
+      },
+      "note": {
+        "en": "The shaft narrows as it bends inward, following a weighted catenary that keeps it in compression.",
+        "es": "El fuste se estrecha al curvarse hacia dentro y sigue una catenaria ponderada que lo mantiene a compresión.",
+        "it": "Il fusto si assottiglia piegando verso l'interno, lungo una catenaria pesata che lo tiene in compressione."
+      }
+    },
+    {
+      "x": 0.36,
+      "y": 0.06,
+      "w": 0.28,
+      "label": {
+        "en": "Crown",
+        "es": "Cima",
+        "it": "Sommità"
+      },
+      "note": {
+        "en": "At the top the two legs merge in one slim curve, where the observation room sits.",
+        "es": "En lo alto, las dos ramas se funden en una curva esbelta, donde se encuentra la sala mirador.",
+        "it": "In cima le due gambe si fondono in un'unica curva sottile, dove si trova la sala panoramica."
+      }
+    }
+  ],
+  "ppg-place": [
+    {
+      "x": 0.33,
+      "y": 0.41,
+      "w": 0.22,
+      "label": {
+        "en": "Glass ribs",
+        "es": "Nervios",
+        "it": "Nervature"
+      },
+      "note": {
+        "en": "Sharp vertical folds of reflective glass run up the wall, catching the light in alternating stripes.",
+        "es": "Agudos pliegues verticales de vidrio reflectante recorren el muro y atrapan la luz en franjas alternas.",
+        "it": "Pieghe verticali e acute di vetro riflettente corrono sulla parete, catturando la luce a strisce alterne."
+      }
+    },
+    {
+      "x": 0.69,
+      "y": 0.765,
+      "w": 0.23,
+      "label": {
+        "en": "Low wing",
+        "es": "Ala baja",
+        "it": "Ala bassa"
+      },
+      "note": {
+        "en": "A low block wears the same dark reflective glass, its edge lined with a row of small pointed tips.",
+        "es": "Un cuerpo bajo viste el mismo vidrio reflectante oscuro, con el borde erizado de pequeñas puntas.",
+        "it": "Un corpo basso veste lo stesso vetro riflettente scuro, con il bordo ornato da una fila di piccole punte."
+      }
+    },
+    {
+      "x": 0.4,
+      "y": 0.725,
+      "w": 0.23,
+      "label": {
+        "en": "Pinnacles",
+        "es": "Pináculos",
+        "it": "Pinnacoli"
+      },
+      "note": {
+        "en": "Little glass spikes repeat along the rooftops, a Gothic outline translated from stone into glass.",
+        "es": "Pequeñas agujas de vidrio se repiten en las cubiertas: una silueta gótica traducida de la piedra al vidrio.",
+        "it": "Piccole guglie di vetro si ripetono sui tetti: un profilo gotico tradotto dalla pietra al vetro."
+      }
+    },
+    {
+      "x": 0.29,
+      "y": 0.095,
+      "w": 0.35,
+      "label": {
+        "en": "Spires",
+        "es": "Agujas",
+        "it": "Guglie"
+      },
+      "note": {
+        "en": "The tower ends in a crown of pointed glass spires, the tallest rising like a steeple.",
+        "es": "La torre termina en una corona de agujas de vidrio puntiagudas, la más alta como la de un campanario.",
+        "it": "La torre termina in una corona di guglie di vetro appuntite, la più alta come quella di un campanile."
+      }
+    }
+  ],
+  "walt-disney-concert-hall": [
+    {
+      "x": 0.02,
+      "y": 0.66,
+      "w": 0.15,
+      "label": {
+        "en": "Plates",
+        "es": "Chapas",
+        "it": "Lamiere"
+      },
+      "note": {
+        "en": "Brushed stainless-steel plates overlap in staggered rows across a gently bending wall.",
+        "es": "Chapas de acero inoxidable cepillado se disponen en hiladas alternas sobre un muro suavemente curvado.",
+        "it": "Lastre di acciaio inox spazzolato si dispongono a corsi sfalsati su una parete dolcemente curva."
+      }
+    },
+    {
+      "x": 0.285,
+      "y": 0.795,
+      "w": 0.17,
+      "label": {
+        "en": "Steps",
+        "es": "Escalinata",
+        "it": "Scalinata"
+      },
+      "note": {
+        "en": "A broad stair with thin metal handrails climbs between the curving walls to the entrance.",
+        "es": "Una amplia escalinata con finos pasamanos metálicos sube entre los muros curvos hacia la entrada.",
+        "it": "Un'ampia scalinata con sottili corrimano metallici sale tra le pareti curve verso l'ingresso."
+      }
+    },
+    {
+      "x": 0.825,
+      "y": 0.539,
+      "w": 0.15,
+      "label": {
+        "en": "Edge",
+        "es": "Borde",
+        "it": "Bordo"
+      },
+      "note": {
+        "en": "The top edge of a curving metal wall glares where the sun strikes it, then fades to a soft grey as it turns away.",
+        "es": "El borde de un muro metálico curvo deslumbra donde le da el sol y se apaga en un gris suave al girar.",
+        "it": "Il bordo di una parete metallica curva abbaglia dove batte il sole e sfuma in un grigio tenue girando."
+      }
+    },
+    {
+      "x": 0.33,
+      "y": 0.15,
+      "w": 0.21,
+      "label": {
+        "en": "Shell",
+        "es": "Caparazón",
+        "it": "Guscio"
+      },
+      "note": {
+        "en": "A tall rounded volume swells above, one of the curved steel shells wrapped around a wood-lined hall.",
+        "es": "Un alto volumen redondeado se abomba arriba: una de las cáscaras de acero que envuelven una sala de madera.",
+        "it": "Un alto volume arrotondato si gonfia in alto: uno dei gusci d'acciaio che avvolgono una sala in legno."
+      }
+    }
+  ],
+  "montreal-biosphere": [
+    {
+      "x": 0.205,
+      "y": 0.236,
+      "w": 0.18,
+      "label": {
+        "en": "Struts",
+        "es": "Barras",
+        "it": "Aste"
+      },
+      "note": {
+        "en": "Slim steel struts form triangles in two layers, spreading loads through the whole lattice.",
+        "es": "Finas barras de acero forman triángulos en dos capas y reparten las cargas por toda la malla.",
+        "it": "Sottili aste d'acciaio formano triangoli su due strati e distribuiscono i carichi in tutta la maglia."
+      }
+    },
+    {
+      "x": 0.63,
+      "y": 0.612,
+      "w": 0.18,
+      "label": {
+        "en": "Behind",
+        "es": "Interior",
+        "it": "Interno"
+      },
+      "note": {
+        "en": "Seen through the open frame, an independent structure of slim columns and stairs stands inside.",
+        "es": "A través de la malla abierta se ve en el interior una estructura independiente de pilares finos y escaleras.",
+        "it": "Attraverso il telaio aperto si vede all'interno una struttura indipendente di pilastri sottili e scale."
+      }
+    },
+    {
+      "x": 0.39,
+      "y": 0.52,
+      "w": 0.23,
+      "label": {
+        "en": "Platforms",
+        "es": "Plataformas",
+        "it": "Piattaforme"
+      },
+      "note": {
+        "en": "Flat platforms sit inside an unglazed shell. The acrylic skin burned away in a 1976 fire.",
+        "es": "Unas plataformas planas quedan dentro de una envolvente sin cerramiento: la piel acrílica ardió en 1976.",
+        "it": "Piattaforme piane stanno dentro un involucro senza tamponamento: la pelle acrilica bruciò nel 1976."
+      }
+    },
+    {
+      "x": 0.72,
+      "y": 0.15,
+      "w": 0.2,
+      "label": {
+        "en": "Edge",
+        "es": "Borde",
+        "it": "Bordo"
+      },
+      "note": {
+        "en": "The triangles crowd together toward the rim, where the surface curves away into a near-perfect sphere.",
+        "es": "Los triángulos parecen apretarse hacia el borde, donde la superficie se curva en una esfera casi completa.",
+        "it": "I triangoli paiono infittirsi verso il bordo, dove la superficie si incurva in una sfera quasi completa."
+      }
+    }
+  ],
+  "guthrie-theater": [
+    {
+      "x": 0.253,
+      "y": 0.231,
+      "w": 0.15,
+      "label": {
+        "en": "Panels",
+        "es": "Paneles",
+        "it": "Pannelli"
+      },
+      "note": {
+        "en": "Dark blue metal panels are broken by a few short, irregularly placed strips of yellow light.",
+        "es": "Paneles metálicos azul oscuro interrumpidos por unas pocas rendijas amarillas, cortas y dispuestas al azar.",
+        "it": "Pannelli metallici blu scuro interrotti da poche brevi strisce gialle disposte irregolarmente."
+      }
+    },
+    {
+      "x": 0.455,
+      "y": 0.389,
+      "w": 0.15,
+      "label": {
+        "en": "Blocks",
+        "es": "Volúmenes",
+        "it": "Volumi"
+      },
+      "note": {
+        "en": "Flat-roofed dark boxes of different heights step along beside the tall tower.",
+        "es": "Cajas oscuras de cubierta plana y distinta altura se escalonan junto a la torre alta.",
+        "it": "Scatole scure a tetto piano e di diversa altezza si scalano accanto alla torre alta."
+      }
+    },
+    {
+      "x": 0.735,
+      "y": 0.439,
+      "w": 0.15,
+      "label": {
+        "en": "Roofline",
+        "es": "Alero",
+        "it": "Gronda"
+      },
+      "note": {
+        "en": "A long, low dark volume ends in a thin, sharp edge that projects over the space below.",
+        "es": "Un volumen largo, bajo y oscuro termina en un borde fino y afilado que vuela sobre el espacio inferior.",
+        "it": "Un volume lungo, basso e scuro termina in un bordo sottile e affilato che sporge sullo spazio sotto."
+      }
+    },
+    {
+      "x": 0.37,
+      "y": 0.268,
+      "w": 0.15,
+      "label": {
+        "en": "Cantilever",
+        "es": "Voladizo",
+        "it": "Sbalzo"
+      },
+      "note": {
+        "en": "A yellow-glazed box juts out into mid-air high up the wall, a lobby cantilevered toward the river.",
+        "es": "Una caja de vidrio amarillo sobresale en el aire en lo alto del muro: un vestíbulo en voladizo hacia el río.",
+        "it": "Una scatola di vetro giallo sporge a mezz'aria in alto: un foyer a sbalzo verso il fiume."
+      }
+    }
+  ],
+  "national-gallery-of-canada": [
+    {
+      "x": 0.14,
+      "y": 0.5,
+      "w": 0.23,
+      "label": {
+        "en": "Piers",
+        "es": "Pilares",
+        "it": "Pilastri"
+      },
+      "note": {
+        "en": "Slender square piers stand in front of the glass, linked by short beams at the top.",
+        "es": "Esbeltos pilares cuadrados se adelantan al vidrio, unidos en lo alto por vigas cortas.",
+        "it": "Snelli pilastri quadrati stanno davanti al vetro, uniti in cima da brevi travi."
+      }
+    },
+    {
+      "x": 0.46,
+      "y": 0.47,
+      "w": 0.26,
+      "label": {
+        "en": "Windows",
+        "es": "Ventanas",
+        "it": "Finestre"
+      },
+      "note": {
+        "en": "Tall faceted glass bays with dark horizontal frames project between the piers.",
+        "es": "Altos miradores facetados de vidrio, con carpintería horizontal oscura, sobresalen entre los pilares.",
+        "it": "Alte campate vetrate sfaccettate, con telai orizzontali scuri, sporgono tra i pilastri."
+      }
+    },
+    {
+      "x": 0.35,
+      "y": 0.275,
+      "w": 0.3,
+      "label": {
+        "en": "Facets",
+        "es": "Facetas",
+        "it": "Sfaccettature"
+      },
+      "note": {
+        "en": "Sloping glazed planes on a visible steel web cluster like the faces of a crystal.",
+        "es": "Planos de vidrio inclinados sobre una trama de acero a la vista se agrupan como las caras de un cristal.",
+        "it": "Piani vetrati inclinati su una trama d'acciaio a vista si raggruppano come le facce di un cristallo."
+      }
+    },
+    {
+      "x": 0.44,
+      "y": 0.115,
+      "w": 0.33,
+      "label": {
+        "en": "Lantern",
+        "es": "Linterna",
+        "it": "Lanterna"
+      },
+      "note": {
+        "en": "The stepped glass tower tops out in a faceted cap, echoing the spire of the library across the way.",
+        "es": "La torre de vidrio escalonada culmina en un remate facetado que evoca la aguja de la biblioteca de enfrente.",
+        "it": "La torre di vetro a gradoni culmina in un cappello sfaccettato che richiama la guglia della biblioteca di fronte."
+      }
+    }
+  ],
+  "seattle-art-museum-downtown": [
+    {
+      "x": 0.68,
+      "y": 0.456,
+      "w": 0.159,
+      "label": {
+        "en": "Small windows",
+        "es": "Huecos",
+        "it": "Aperture"
+      },
+      "note": {
+        "en": "Tiny square windows are punched at intervals into a smooth, pale limestone wall.",
+        "es": "Pequeñas ventanas cuadradas se perforan a intervalos en un muro liso de caliza clara.",
+        "it": "Piccole finestre quadrate forano a intervalli una parete liscia di calcare chiaro."
+      }
+    },
+    {
+      "x": 0.61,
+      "y": 0.111,
+      "w": 0.159,
+      "label": {
+        "en": "Top glazing",
+        "es": "Acristalado",
+        "it": "Vetrata"
+      },
+      "note": {
+        "en": "A band of gridded glazing curves along the top, set back above the stone.",
+        "es": "Una banda de vidrio cuadriculado se curva en lo alto, retranqueada sobre la piedra.",
+        "it": "Una fascia vetrata a griglia curva in cima, arretrata sopra la pietra."
+      }
+    },
+    {
+      "x": 0.288,
+      "y": 0.373,
+      "w": 0.159,
+      "label": {
+        "en": "Fluting",
+        "es": "Estrías",
+        "it": "Scanalature"
+      },
+      "note": {
+        "en": "Shallow vertical grooves run down the limestone, giving the windowless wall a fine texture.",
+        "es": "Unas estrías verticales poco profundas recorren la caliza y dan textura al muro ciego.",
+        "it": "Scanalature verticali poco profonde percorrono il calcare e danno grana alla parete cieca."
+      }
+    },
+    {
+      "x": 0.552,
+      "y": 0.598,
+      "w": 0.159,
+      "label": {
+        "en": "Arch",
+        "es": "Arco",
+        "it": "Arco"
+      },
+      "note": {
+        "en": "A striped arch in terracotta and stone frames the ground floor, borrowing from the city's older commercial buildings.",
+        "es": "Un arco a franjas de terracota y piedra enmarca la planta baja, inspirado en los antiguos edificios comerciales.",
+        "it": "Un arco a fasce in terracotta e pietra incornicia il piano terra, ispirato ai vecchi edifici commerciali."
+      }
+    }
+  ],
+  "casa-de-vidro": [
+    {
+      "x": 0.73,
+      "y": 0.455,
+      "w": 0.17,
+      "label": {
+        "en": "Undercroft",
+        "es": "Bajo forjado",
+        "it": "Sotto soletta"
+      },
+      "note": {
+        "en": "A thin steel column holds up a flat floor slab, leaving a shaded open space underneath.",
+        "es": "Un fino pilar de acero sostiene un forjado plano, y debajo queda un espacio abierto en sombra.",
+        "it": "Un esile pilastro d'acciaio regge una soletta piana, lasciando sotto uno spazio aperto e ombroso."
+      }
+    },
+    {
+      "x": 0.385,
+      "y": 0.595,
+      "w": 0.175,
+      "label": {
+        "en": "Stair",
+        "es": "Escalera",
+        "it": "Scala"
+      },
+      "note": {
+        "en": "An open metal stair with separate treads climbs from the ground into the floor above.",
+        "es": "Una escalera metálica abierta, de peldaños separados, sube desde el terreno hasta la planta superior.",
+        "it": "Una scala metallica aperta, a gradini separati, sale dal terreno fino al piano superiore."
+      }
+    },
+    {
+      "x": 0.66,
+      "y": 0.23,
+      "w": 0.18,
+      "label": {
+        "en": "Glazing",
+        "es": "Acristalado",
+        "it": "Vetrata"
+      },
+      "note": {
+        "en": "A continuous glass wall with slim dark frames, curtains behind and the trees reflected in front.",
+        "es": "Un paño continuo de vidrio con finas carpinterías oscuras, cortinas detrás y árboles reflejados delante.",
+        "it": "Una parete continua di vetro con sottili telai scuri, tende all'interno e alberi riflessi all'esterno."
+      }
+    },
+    {
+      "x": 0.5,
+      "y": 0.33,
+      "w": 0.22,
+      "label": {
+        "en": "Corner",
+        "es": "Esquina",
+        "it": "Spigolo"
+      },
+      "note": {
+        "en": "Thin floor slab, all-glass corner and slender supports: the living floor floats a storey above the slope.",
+        "es": "Forjado delgado, esquina de vidrio y apoyos esbeltos: la planta de estar flota un piso sobre la ladera.",
+        "it": "Soletta sottile, angolo vetrato ed esili sostegni: il piano abitato galleggia un livello sopra il pendio."
+      }
+    }
+  ],
+  "museu-arte-contemporanea-niteroi": [
+    {
+      "x": 0.42,
+      "y": 0.435,
+      "w": 0.15,
+      "label": {
+        "en": "Windows",
+        "es": "Ventanas",
+        "it": "Finestre"
+      },
+      "note": {
+        "en": "A band of dark sloping glass is divided by slender pale mullions into a tight curved grid.",
+        "es": "Una banda de vidrio oscuro e inclinado, dividida por finos montantes claros en una retícula curva.",
+        "it": "Una fascia di vetro scuro e inclinato, divisa da sottili montanti chiari in una griglia curva."
+      }
+    },
+    {
+      "x": 0.45,
+      "y": 0.685,
+      "w": 0.16,
+      "label": {
+        "en": "Stem",
+        "es": "Fuste",
+        "it": "Stelo"
+      },
+      "note": {
+        "en": "A single concrete stem, four metres across, flares upward to carry the whole building.",
+        "es": "Un único fuste de hormigón, de cuatro metros de diámetro, se abre hacia arriba y sostiene todo el edificio.",
+        "it": "Un unico stelo di calcestruzzo, di quattro metri di diametro, si allarga verso l'alto e regge l'edificio."
+      }
+    },
+    {
+      "x": 0.005,
+      "y": 0.454,
+      "w": 0.15,
+      "label": {
+        "en": "Ramp",
+        "es": "Rampa",
+        "it": "Rampa"
+      },
+      "note": {
+        "en": "A curving ramp with a light railing winds up to the entrance, turning arrival into a slow approach.",
+        "es": "Una rampa curva con barandilla ligera sube hasta la entrada y convierte la llegada en un lento recorrido.",
+        "it": "Una rampa curva con parapetto leggero sale all'ingresso e trasforma l'arrivo in un lento avvicinamento."
+      }
+    },
+    {
+      "x": 0.7,
+      "y": 0.27,
+      "w": 0.23,
+      "label": {
+        "en": "Rim",
+        "es": "Borde",
+        "it": "Bordo"
+      },
+      "note": {
+        "en": "The smooth concrete shell flares out to a thin rim, part of a saucer fifty metres across.",
+        "es": "La cáscara lisa de hormigón se abre hasta un borde fino: es parte de un platillo de cincuenta metros.",
+        "it": "Il guscio liscio di calcestruzzo si apre fino a un bordo sottile: fa parte di un disco di cinquanta metri."
+      }
+    }
+  ],
+  "casa-gilardi": [
+    {
+      "x": 0.56,
+      "y": 0.69,
+      "w": 0.27,
+      "label": {
+        "en": "Timber",
+        "es": "Madera",
+        "it": "Legno"
+      },
+      "note": {
+        "en": "Narrow timber boards run diagonally across the wide door, mirrored to meet at the centre.",
+        "es": "Estrechas tablas de madera cruzan en diagonal el ancho portón y se encuentran en simetría en el centro.",
+        "it": "Strette tavole di legno attraversano in diagonale il largo portone e si specchiano al centro."
+      }
+    },
+    {
+      "x": 0.46,
+      "y": 0.31,
+      "w": 0.27,
+      "label": {
+        "en": "Openings",
+        "es": "Huecos",
+        "it": "Aperture"
+      },
+      "note": {
+        "en": "Small square windows and an open metal frame with bells sit on the set-back pink wall.",
+        "es": "Pequeñas ventanas cuadradas y un bastidor metálico con campanas en el muro rosa retranqueado.",
+        "it": "Piccole finestre quadrate e un telaio metallico con campane sul muro rosa arretrato."
+      }
+    },
+    {
+      "x": 0.08,
+      "y": 0.755,
+      "w": 0.3,
+      "label": {
+        "en": "Entrance",
+        "es": "Acceso",
+        "it": "Ingresso"
+      },
+      "note": {
+        "en": "A deliberately plain entrance: dark stone, a timber leaf and low dark steps rising from the pavement.",
+        "es": "Un acceso deliberadamente sobrio: piedra oscura, una hoja de madera y peldaños bajos y oscuros sobre la acera.",
+        "it": "Un ingresso volutamente sobrio: pietra scura, un'anta in legno e bassi gradini scuri che salgono dal marciapiede."
+      }
+    },
+    {
+      "x": 0.06,
+      "y": 0.405,
+      "w": 0.24,
+      "label": {
+        "en": "Yellow square",
+        "es": "Cuadro",
+        "it": "Riquadro"
+      },
+      "note": {
+        "en": "A single yellow square in a projecting frame punctuates a thick, rough wall of intense pink.",
+        "es": "Un único cuadrado amarillo en un marco saliente puntúa un muro rugoso de un rosa intenso.",
+        "it": "Un unico quadrato giallo in una cornice sporgente punteggia un muro ruvido di un rosa intenso."
+      }
+    }
+  ],
+  "selimiye-mosque-edirne": [
+    {
+      "x": 0.375,
+      "y": 0.66,
+      "w": 0.16,
+      "label": {
+        "en": "Grilles",
+        "es": "Celosías",
+        "it": "Grate"
+      },
+      "note": {
+        "en": "Arches of alternating red and pale stone frame lattice screens, letting light through the outer wall.",
+        "es": "Arcos de dovelas rojas y claras enmarcan celosías que dejan pasar la luz a través del muro exterior.",
+        "it": "Archi a conci rossi e chiari alternati incorniciano transenne traforate che portano luce attraverso il muro."
+      }
+    },
+    {
+      "x": 0.251,
+      "y": 0.51,
+      "w": 0.148,
+      "label": {
+        "en": "Inlay",
+        "es": "Incrustación",
+        "it": "Intarsio"
+      },
+      "note": {
+        "en": "A red stone outline is set into the pale masonry of a projecting buttress, above a small pierced panel.",
+        "es": "Un perfil de piedra roja se incrusta en la sillería clara de un contrafuerte, sobre un pequeño panel calado.",
+        "it": "Un profilo in pietra rossa è incassato nella muratura chiara di un contrafforte, sopra un piccolo pannello traforato."
+      }
+    },
+    {
+      "x": 0.39,
+      "y": 0.44,
+      "w": 0.21,
+      "label": {
+        "en": "Great arch",
+        "es": "Gran arco",
+        "it": "Grande arco"
+      },
+      "note": {
+        "en": "A broad arch is filled with tiers of small arched windows: the thrust is taken elsewhere, so walls open up.",
+        "es": "Un gran arco se llena de hileras de ventanas en arco: con los empujes en los contrafuertes, el muro se abre.",
+        "it": "Un grande arco è riempito da file di finestrelle ad arco: le spinte vanno ai contrafforti e il muro si apre."
+      }
+    },
+    {
+      "x": 0.27,
+      "y": 0.0,
+      "w": 0.26,
+      "label": {
+        "en": "Drum",
+        "es": "Tambor",
+        "it": "Tamburo"
+      },
+      "note": {
+        "en": "Windows ring the base of the great dome between dark metal-clad supports. The dome spans 31.3 metres.",
+        "es": "Las ventanas rodean el arranque de la gran cúpula entre apoyos forrados de metal oscuro. Mide 31,3 metros de luz.",
+        "it": "Le finestre cingono la base della grande cupola tra sostegni rivestiti di metallo scuro. La luce è di 31,3 metri."
+      }
+    }
+  ]
+}

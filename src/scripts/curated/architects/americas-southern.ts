@@ -1,9 +1,6 @@
 import type { Architect } from '@/types/architect';
 
 // Wave 5 curator agent (Brazil and the Southern Cone): real, sourced Architect entries for this slice.
-//
-// workRegions / workCentroid are derived by `npm run data:curate` from each
-// architect's buildings and are deliberately left empty here.
 export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
   {
     id: 'aleijadinho',
@@ -15,8 +12,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: 1814,
     floruit: { start: 1766, end: 1805, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -44,8 +39,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: 1747,
     floruit: { start: 1719, end: 1747, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -73,8 +66,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: 1978,
     floruit: { start: 1913, end: 1929, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'tower',
     signatureMaterial: 'concrete',
     portrait: {
@@ -105,8 +96,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
       { id: 'international-style', primary: true },
       { id: 'tropical-modernism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -134,8 +123,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: 1959,
     floruit: { start: 1936, end: 1940, override: false },
     movements: [{ id: 'art-deco', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -166,8 +153,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
       { id: 'critical-regionalism', primary: true },
       { id: 'international-style', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -198,8 +183,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
       { id: 'international-style', primary: true },
       { id: 'tropical-modernism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -226,8 +209,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: 2000,
     floruit: { start: 1955, end: 1998, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'industrial',
     signatureMaterial: 'brick',
     portrait: {
@@ -255,8 +236,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: 2023,
     floruit: { start: 1949, end: 1972, override: false },
     movements: [{ id: 'international-style', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'concrete',
     portrait: {
@@ -284,8 +263,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 2018, end: 2018, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -313,8 +290,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1997, end: 2018, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'mixed',
     portrait: {
@@ -341,8 +316,6 @@ export const AMERICAS_SOUTHERN_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 2018, end: 2018, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'mixed',
     portrait: {

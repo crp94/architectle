@@ -42,7 +42,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Casa museo y centro de estudios, propiedad de la Thomas Jefferson Foundation, que la gestiona.',
       it: 'Casa museo e centro di studi, di proprietà della Thomas Jefferson Foundation, che la gestisce.',
     },
-    detailRect: { x: 0.40, y: 0.50, w: 0.22, h: 0.32 },
     image: {
       commonsFile: 'File:Thomas Jefferson\'s Monticello.JPG',
       photographer: 'Martin Falbisoner',
@@ -111,7 +110,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Oficinas; el estado de Misuri lo usó como Wainwright State Office Building hasta su venta a manos privadas en 2024.',
       it: 'Uffici; lo Stato del Missouri lo utilizzò come Wainwright State Office Building fino alla vendita a privati nel 2024.',
     },
-    detailRect: { x: 0.32, y: 0.28, w: 0.36, h: 0.26 },
     image: {
       commonsFile: 'File:Wainwright building 1995.jpg',
       photographer: 'Kenneth C. Zirkel',
@@ -180,7 +178,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Mirador para visitantes dentro del Parque Nacional del Gran Cañón, en el Desert View Inter-tribal Cultural Heritage Site.',
       it: 'Belvedere per visitatori nel Parco nazionale del Grand Canyon, presso il Desert View Inter-tribal Cultural Heritage Site.',
     },
-    detailRect: { x: 0.44, y: 0.20, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'File:Desert View Watchtower Grand Canyon 09 2017 5545.jpg',
       photographer: 'Mariordo (Mario Roberto Durán Ortiz)',
@@ -243,7 +240,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Club privado, hotel y espacio para eventos, abierto al público para alojamiento y celebraciones.',
       it: 'Circolo privato, albergo e sede per eventi, aperto al pubblico per pernottamenti e ricevimenti.',
     },
-    detailRect: { x: 0.33, y: 0.10, w: 0.32, h: 0.22 },
     image: {
       commonsFile: 'File:Berkeley Women\'s City Club (Berkeley, CA).JPG',
       photographer: 'Sanfranman59',
@@ -296,7 +292,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Museo de arte gestionado por la Fundación Solomon R. Guggenheim.',
       it: 'Museo d\'arte gestito dalla Fondazione Solomon R. Guggenheim.',
     },
-    detailRect: { x: 0.44, y: 0.17, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'File:NYC - Guggenheim Museum.jpg',
       photographer: 'Jean-Christophe BENOIST',
@@ -364,7 +359,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Instituto de investigación en activo en biología, genética y neurociencia.',
       it: 'Istituto di ricerca in attività in biologia, genetica e neuroscienze.',
     },
-    detailRect: { x: 0.14, y: 0.18, w: 0.22, h: 0.38 },
     image: {
       commonsFile: 'File:Louis Kahn\'s Salk Institute - 3040455466.jpg',
       photographer: 'Jason Taellious',
@@ -427,7 +421,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Viviendas privadas en manos de una sociedad limitada formada por los propios residentes; en verano se realizan visitas guiadas.',
       it: 'Appartamenti privati di proprietà di una società in accomandita dei residenti; d\'estate si svolgono visite guidate.',
     },
-    detailRect: { x: 0.30, y: 0.12, w: 0.30, h: 0.34 },
     image: {
       commonsFile: 'File:Habitat 67, 2600, avenue Pierre-Dupuy (Ville-Marie) (35399872943).jpg',
       photographer: 'Denis Tremblay (Parcours riverain — Ville de Montréal)',
@@ -495,7 +488,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Terminal aeroportuaria en servicio, gestionada por la Metropolitan Washington Airports Authority.',
       it: 'Terminal aeroportuale in servizio, gestito dalla Metropolitan Washington Airports Authority.',
     },
-    detailRect: { x: 0.22, y: 0.43, w: 0.30, h: 0.22 },
     image: {
       commonsFile: 'File:Washington Dulles International Airport at Dusk.jpg',
       photographer: 'Joe Ravi',
@@ -572,7 +564,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Hotel, apartamentos de alquiler y viviendas en propiedad, con comercios a pie de calle.',
       it: 'Albergo, appartamenti in affitto e residenze in proprietà, con negozi a piano strada.',
     },
-    detailRect: { x: 0.30, y: 0.25, w: 0.34, h: 0.34 },
     image: {
       commonsFile: 'File:Aqua building, Chicago (3560163510).jpg',
       photographer: 'JohnPickenPhoto',
@@ -625,7 +616,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Sinagoga ortodoxa en activo y lugar histórico nacional, sede de la congregación Jeshuat Israel.',
       it: 'Sinagoga ortodossa attiva e sito storico nazionale, sede della congregazione Jeshuat Israel.',
     },
-    detailRect: { x: 0.38, y: 0.42, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'File:Touro Synagogue Newport Rhode Island 2.jpg',
       photographer: 'Swampyank',
@@ -677,7 +667,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Edificio más antiguo de la Universidad de Princeton y sede de su administración central, incluida la oficina del presidente.',
       it: 'Edificio più antico della Princeton University e sede della sua amministrazione centrale, compreso l\'ufficio del presidente.',
     },
-    detailRect: { x: 0.40, y: 0.35, w: 0.24, h: 0.30 },
     image: {
       commonsFile: 'File:Nassau Hall Princeton.JPG',
       photographer: 'Smallbones',
@@ -729,7 +718,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Edificio de oficinas públicas que alberga el Distrito 7 de Caltrans y el Departamento de Transporte de Los Ángeles.',
       it: 'Edificio di uffici pubblici che ospita il Distretto 7 di Caltrans e il Dipartimento dei Trasporti di Los Angeles.',
     },
-    detailRect: { x: 0.30, y: 0.35, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Caltrans District 7 Headquarters, Los Angeles, California, US.jpg',
       photographer: 'Clyde Charles Brown',
@@ -781,7 +769,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Casa museo gestionada por la Western Pennsylvania Conservancy, abierta a visitas públicas desde 1964.',
       it: 'Casa museo gestita dalla Western Pennsylvania Conservancy, aperta alle visite pubbliche dal 1964.',
     },
-    detailRect: { x: 0.44, y: 0.14, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Fallingwater3.jpg',
       photographer: 'lachrimae72',
@@ -844,7 +831,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Casa museo propiedad de la Universidad de Chicago y gestionada por el Frank Lloyd Wright Trust.',
       it: 'Casa museo di proprietà dell\'Università di Chicago e gestita dal Frank Lloyd Wright Trust.',
     },
-    detailRect: { x: 0.28, y: 0.18, w: 0.34, h: 0.30 },
     image: {
       commonsFile: 'File:Frederick C. Robie House, Woodlawn Avenue and 58th Street, Hyde Park, Chicago, IL.jpg',
       photographer: 'Warren LeMay',
@@ -907,7 +893,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Edificio de uso mixto conocido como Sullivan Center, con oficinas, una escuela de diseño y una tienda Target tras el hierro original.',
       it: 'Edificio a uso misto noto come Sullivan Center, con uffici, una scuola di design e un negozio Target dietro le ferrature originali.',
     },
-    detailRect: { x: 0.28, y: 0.05, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Carson, Pirie, Scott and Company Building 1 South State Street from north.jpg',
       photographer: 'Beyond My Ken',
@@ -970,7 +955,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Sede de un bufete de abogados (Hodgson Russ, desde 2002), restaurado tras un incendio en 1974 y décadas de reparaciones aplazadas.',
       it: 'Sede di uno studio legale (Hodgson Russ, dal 2002), restaurato dopo un incendio nel 1974 e decenni di manutenzione rimandata.',
     },
-    detailRect: { x: 0.20, y: 0.10, w: 0.45, h: 0.22 },
     image: {
       commonsFile: 'File:Guaranty Building, Buffalo, New York, October 2012 - 01.jpg',
       photographer: 'Reading Tom',
@@ -1032,7 +1016,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Vestíbulo y espacio de eventos del TWA Hotel, inaugurado en 2019 en dos torres nuevas construidas en torno al edificio principal restaurado.',
       it: 'Atrio e spazio eventi del TWA Hotel, inaugurato nel 2019 in due nuove torri costruite attorno all\'edificio principale restaurato.',
     },
-    detailRect: { x: 0.40, y: 0.38, w: 0.28, h: 0.26 },
     image: {
       commonsFile: 'File:TWA Flight Center exterior oblique view.jpg',
       photographer: 'Epicgenius',
@@ -1094,7 +1077,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Monumento y museo del National Park Service, administrado como parte del Gateway Arch National Park.',
       it: 'Monumento e museo del National Park Service, amministrato come parte del Gateway Arch National Park.',
     },
-    detailRect: { x: 0.68, y: 0.55, w: 0.24, h: 0.30 },
     image: {
       commonsFile: 'File:Gateway Arch, St. Louis.jpg',
       photographer: 'Lewis Hulbert',
@@ -1173,7 +1155,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
     // wall — verified by downloading the primary image and cropping these
     // exact pixels; only a modest strip of tree canopy remains at the very
     // top, well under half the frame.
-    detailRect: { x: 0.36, y: 0.485, w: 0.21, h: 0.205 },
     image: {
       commonsFile: 'File:Glass House 2006.jpg',
       photographer: 'Carol M. Highsmith',
@@ -1236,7 +1217,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Torre de oficinas, vaciada y reconstruida tras su fachada protegida entre 2017 y 2023 después de que Sony, su segunda sede corporativa, la abandonara.',
       it: 'Torre per uffici, svuotata e ricostruita dietro la facciata protetta tra il 2017 e il 2023 dopo che Sony, sua seconda sede aziendale, l\'aveva lasciata.',
     },
-    detailRect: { x: 0.20, y: 0.10, w: 0.50, h: 0.24 },
     image: {
       commonsFile: 'File:550 Madison Avenue July2015.JPG',
       photographer: 'Citizen59',
@@ -1298,7 +1278,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Sede corporativa y complejo de oficinas comerciales, propiedad de Highwoods Properties desde 2011, con una plaza pública y una pista de hielo estacional.',
       it: 'Sede aziendale e complesso di uffici commerciali, di proprietà di Highwoods Properties dal 2011, con una piazza pubblica e una pista di pattinaggio stagionale.',
     },
-    detailRect: { x: 0.30, y: 0.10, w: 0.34, h: 0.26 },
     image: {
       commonsFile: 'File:Pittsburgh-pennsylvania-ppg-place-2007.jpg',
       photographer: 'Derek Jensen (Tysto)',
@@ -1360,14 +1339,13 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Museo de arte en activo, ahora emparejado con un pabellón independiente de Renzo Piano de 2013 al otro lado del césped; el edificio original de Kahn permanece por lo demás sin alterar.',
       it: 'Museo d\'arte in attività, oggi affiancato da un padiglione indipendente di Renzo Piano del 2013 al di là del prato; l\'edificio originale di Kahn resta per il resto inalterato.',
     },
-    detailRect: { x: 0.55, y: 0.35, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:Kimbell Art Museum Highsmith.jpg',
       photographer: 'Carol M. Highsmith',
       license: 'PD',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kimbell_Art_Museum_Highsmith.jpg',
-      width: 900,
-      height: 1600,
+      width: 1600,
+      height: 1234,
     },
     extraImages: [
       {
@@ -1423,7 +1401,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Ala de museo en funcionamiento que alberga la colección de arte moderno y contemporáneo de la National Gallery.',
       it: 'Ala museale in attività che ospita la collezione di arte moderna e contemporanea della National Gallery.',
     },
-    detailRect: { x: 0.76, y: 0.3, w: 0.2, h: 0.32 },
     image: {
       commonsFile: 'File:East Building of the National Gallery of Art, 2019.jpg',
       photographer: 'Difference engine',
@@ -1486,7 +1463,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Sala de conciertos en activo, sede de la Filarmónica de Los Ángeles.',
       it: 'Sala da concerto in attività, sede della Los Angeles Philharmonic.',
     },
-    detailRect: { x: 0.28, y: 0.08, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:Walt Disney Concert Hall exterior 01.jpg',
       photographer: 'Leviclancy',
@@ -1548,7 +1524,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Sede de la casa de subastas Sotheby\'s desde 2024, tras haber sido el Whitney (1966-2014), la sede "Met Breuer" del Met (2016-2020) y la sede temporal "Frick Madison" de la Frick Collection (2021-2024); edificio contribuyente en el Registro Nacional y monumento histórico municipal de Nueva York, exterior e interiores.',
       it: 'Sede della casa d\'aste Sotheby\'s dal 2024, dopo essere stato il Whitney (1966-2014), la sede "Met Breuer" del Met (2016-2020) e la sede temporanea "Frick Madison" della Frick Collection (2021-2024); edificio contribuente nel Registro Nazionale e monumento storico cittadino di New York, esterno e interni.',
     },
-    detailRect: { x: 0.28, y: 0.30, w: 0.35, h: 0.35 },
     image: {
       commonsFile: 'File:Breuer2.jpg',
       photographer: 'Glenda Altarejos',
@@ -1610,7 +1585,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Iglesia en activo, principal espacio litúrgico de la comunidad monástica y de la Saint John\'s University; forma parte de un distrito histórico incluido en el Registro Nacional.',
       it: 'Chiesa in attività, principale spazio liturgico della comunità monastica e della Saint John\'s University; parte di un distretto storico iscritto al Registro Nazionale.',
     },
-    detailRect: { x: 0.3, y: 0.1, w: 0.4, h: 0.45 },
     image: {
       commonsFile: 'File:2009-0522-MN-SJU-abbeychurch.jpg',
       photographer: "Bobak Ha'Eri",
@@ -1663,7 +1637,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Museo del medio ambiente ("Biosphère") gestionado por Espace pour la vie, la red de museos de ciencias naturales de Montreal, dentro del Parc Jean-Drapeau.',
       it: 'Museo dell\'ambiente ("Biosphère") gestito da Espace pour la vie, la rete di musei di scienze naturali di Montreal, all\'interno del Parc Jean-Drapeau.',
     },
-    detailRect: { x: 0.3, y: 0.15, w: 0.4, h: 0.35 },
     image: {
       commonsFile: 'File:Biosphere, Montreal.jpg',
       photographer: 'Thomas Ledl',
@@ -1725,7 +1698,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Instalación escultórica permanente al aire libre en los terrenos del museo, abierta al público como arquitectura transitable.',
       it: 'Installazione scultorea permanente all\'aperto nei terreni del museo, aperta al pubblico come architettura percorribile.',
     },
-    detailRect: { x: 0.35, y: 0.15, w: 0.35, h: 0.35 },
     image: {
       commonsFile: "File:Fly's Eye Dome by Buckminster Fuller, Crystal Bridges Museum.JPG",
       photographer: 'Wmpearl',
@@ -1788,7 +1760,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
     // distinctive angled/X-braced steel columns supporting it come into
     // view — verified by downloading the primary image and cropping these
     // exact pixels.
-    detailRect: { x: 0.26, y: 0.68, w: 0.32, h: 0.22 },
     image: {
       commonsFile: 'File:Whitney Museum from west.jpg',
       photographer: 'Beyond My Ken',
@@ -1853,14 +1824,13 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'En uso activo como sede de las tres salas del Guthrie Theater.',
       it: 'In uso attivo come sede delle tre sale del Guthrie Theater.',
     },
-    detailRect: { x: 0.28, y: 0.15, w: 0.35, h: 0.30 },
     image: {
       commonsFile: 'File:Minneapolis April 2025 46 (Guthrie Theater from Gold Medal Park).jpg',
       photographer: 'Michael Barera',
       license: 'CC BY-SA 4.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Minneapolis_April_2025_46_(Guthrie_Theater_from_Gold_Medal_Park).jpg',
       width: 1600,
-      height: 1600,
+      height: 1067,
     },
     extraImages: [
       {
@@ -1920,7 +1890,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Biblioteca pública en funcionamiento, sede central de la Seattle Public Library.',
       it: 'Biblioteca pubblica in funzione, sede centrale della Seattle Public Library.',
     },
-    detailRect: { x: 0.36, y: 0.06, w: 0.34, h: 0.34 },
     image: {
       commonsFile: 'File:The Seattle Central Library.jpg',
       photographer: 'Steven Pavlov',
@@ -1989,7 +1958,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Intercambiador de transporte en funcionamiento (terminal de PATH, conexiones de metro, enlace de ferry) y sede del centro comercial Westfield World Trade Center.',
       it: 'Interscambio di trasporto in funzione (capolinea PATH, collegamenti con la metropolitana, collegamento coi traghetti) e sede del centro commerciale Westfield World Trade Center.',
     },
-    detailRect: { x: 0.30, y: 0.15, w: 0.32, h: 0.32 },
     image: {
       commonsFile: 'File:Oculus World Trade Center.jpg',
       photographer: 'Donaldroszz',
@@ -2054,7 +2022,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Museo nacional de arte en funcionamiento, la principal institución de Canadá para la colección de arte histórico y contemporáneo.',
       it: "Museo nazionale d'arte in funzione, la principale istituzione del Canada per la raccolta di arte storica e contemporanea.",
     },
-    detailRect: { x: 0.28, y: 0.15, w: 0.42, h: 0.30 },
     image: {
       commonsFile: 'File:The National Gallery of Canada Ottawa (39348014150).jpg',
       photographer: 'Michel Rathwell',
@@ -2119,7 +2086,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Vivienda privada, vendida fuera de la familia Venturi en 2016.',
       it: "Abitazione privata, venduta fuori dalla famiglia Venturi nel 2016.",
     },
-    detailRect: { x: 0.53, y: 0.22, w: 0.28, h: 0.45 },
     image: {
       commonsFile: 'File:Vanna Venturi House in Chestnut Hill, Philadelphia, Pennsylvania LCCN2011631388.jpg',
       photographer: 'Carol M. Highsmith',
@@ -2187,7 +2153,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Apartamentos subvencionados para mayores, en uso.',
       it: 'Appartamenti sovvenzionati per anziani, in uso.',
     },
-    detailRect: { x: 0.30, y: 0.10, w: 0.35, h: 0.45 },
     image: {
       commonsFile: 'File:Venturi Guild House.jpg',
       photographer: 'Smallbones',
@@ -2261,7 +2226,6 @@ export const AMERICAS_BUILDINGS: Building[] = [
       es: 'Museo de arte en funcionamiento, edificio principal del Seattle Art Museum en el centro, ampliado en 2007.',
       it: 'Museo d\'arte in funzione, edificio principale del Seattle Art Museum nel centro città, ampliato nel 2007.',
     },
-    detailRect: { x: 0.27, y: 0.53, w: 0.24, h: 0.32 },
     image: {
       commonsFile: 'File:Seattle Art Museum (2891587322).jpg',
       photographer: 'Cliff',

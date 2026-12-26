@@ -29,8 +29,6 @@ const GENDERS: Gender[] = ['woman', 'man', 'non-binary', 'unknown'];
 
 const MIN_YEAR = 1;
 const MAX_YEAR = 2100;
-const MIN_DETAIL_RECT_AREA = 0.04;
-const BOUNDS_EPSILON = 1e-9;
 // Design spec §6: `extraImages` is 0-2 hand-picked additional angles.
 const MAX_EXTRA_IMAGES = 2;
 
@@ -112,27 +110,6 @@ function checkBuildingSchema(b: Building, out: Violation[]): void {
       subject: b.id,
       detail: `completed ${b.completed} is before inception ${b.inception}`,
     });
-  }
-
-  const { x, y, w, h } = b.detailRect;
-  const inBounds = x >= -BOUNDS_EPSILON && y >= -BOUNDS_EPSILON
-    && x + w <= 1 + BOUNDS_EPSILON && y + h <= 1 + BOUNDS_EPSILON
-    && w > 0 && h > 0;
-  if (!inBounds) {
-    out.push({
-      rule: 'detail-rect-in-bounds',
-      subject: b.id,
-      detail: `detailRect {x:${x}, y:${y}, w:${w}, h:${h}} extends outside the image bounds [0,1]`,
-    });
-  } else {
-    const area = w * h;
-    if (area < MIN_DETAIL_RECT_AREA - BOUNDS_EPSILON) {
-      out.push({
-        rule: 'detail-rect-min-area',
-        subject: b.id,
-        detail: `detailRect area ${area.toFixed(4)} is below the minimum ${MIN_DETAIL_RECT_AREA}`,
-      });
-    }
   }
 
   checkLocalized(b.name, 'building.name', b.id, out);

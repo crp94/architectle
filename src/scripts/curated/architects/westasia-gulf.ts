@@ -6,10 +6,6 @@ import type { Architect } from '@/types/architect';
 // found on 2026-08-26. Those entries are hand-authored from the published
 // sources listed in each record rather than from Wikidata, and the empty
 // string is a recorded gap, never a placeholder QID.
-//
-// `workRegions` and `workCentroid` are deliberately left at [] / 0,0 —
-// `data:curate` derives both from this slice's buildings and overwrites
-// whatever is typed here.
 export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
   {
     id: 'abu-shakir-ibn-abi-al-faraj',
@@ -21,8 +17,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1085, end: 1085, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -58,8 +52,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1914, end: 1914, override: false },
     movements: [{ id: 'earthen-vernacular', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'earth',
     portrait: {
@@ -95,8 +87,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
     died: 1937,
     floruit: { start: 1890, end: 1929, override: false },
     movements: [{ id: 'gothic-revival', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -138,8 +128,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
     died: 1983,
     floruit: { start: 1936, end: 1957, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -178,8 +166,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
       { id: 'critical-regionalism', primary: true },
       { id: 'brutalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'brick',
     portrait: {
@@ -241,8 +227,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
     died: 2015,
     floruit: { start: 1946, end: 2001, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -304,8 +288,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
     died: 2016,
     floruit: { start: 1971, end: 1976, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'tower',
     signatureMaterial: 'concrete',
     portrait: {
@@ -341,8 +323,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1979, end: 2010, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -384,8 +364,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 2005, end: 2020, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -430,8 +408,6 @@ export const WESTASIA_GULF_ARCHITECTS: Architect[] = [
       { id: 'critical-regionalism', primary: true },
       { id: 'minimalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {

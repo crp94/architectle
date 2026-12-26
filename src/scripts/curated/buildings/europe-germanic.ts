@@ -47,7 +47,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Iglesia rectoral católica, atendida por los Caballeros de la Cruz de la Estrella Roja, y sala de conciertos.',
       it: 'Chiesa rettoriale cattolica, officiata dai Cavalieri della Croce con la Stella Rossa, e sede di concerti.',
     },
-    detailRect: { x: 0.33, y: 0.33, w: 0.28, h: 0.30 },
     image: {
       commonsFile: 'File:Wien - Karlskirche (1).JPG',
       photographer: 'C.Stadler/Bwag',
@@ -115,7 +114,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
     // diagonal rib where two vault ovals interpenetrate, the fresco medallion
     // in its scalloped border, and a window for scale — the actual
     // interpenetrating-oval geometry the dossier describes.
-    detailRect: { x: 0.08, y: 0.02, w: 0.32, h: 0.28 },
     image: {
       commonsFile: 'File:Vierzehnheiligen Gnadenaltar P3RM0723-HDR.jpg',
       photographer: 'Ermell',
@@ -167,7 +165,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Sede de la Stiftung Bauhaus Dessau, propietaria del edificio; parte de él lo utiliza la Universidad de Ciencias Aplicadas de Anhalt, y está abierto al público.',
       it: 'Sede della Stiftung Bauhaus Dessau, che ne è proprietaria; parte dell\'edificio è usata dalla Hochschule Anhalt ed è aperto ai visitatori.',
     },
-    detailRect: { x: 0.19, y: 0.30, w: 0.28, h: 0.38 },
     image: {
       commonsFile: 'File:Fassade des Bauhausgebädes, Dessau 2019.jpg',
       photographer: 'Leojng',
@@ -241,7 +238,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Sigue siendo una fábrica de hormas en funcionamiento, con parte de sus instalaciones dedicadas a un centro de visitantes desde la inscripción de la UNESCO en 2011.',
       it: 'È tuttora una fabbrica di forme in funzione, con parte degli spazi destinata a un centro visitatori dopo l\'iscrizione UNESCO del 2011.',
     },
-    detailRect: { x: 0.60, y: 0.25, w: 0.32, h: 0.55 },
     image: {
       commonsFile: 'Fagus Gropius Hauptgebaeude 200705 wiki front.jpg',
       photographer: 'Carsten Janssen',
@@ -303,7 +299,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Casa museo propiedad de Historic New England y gestionada por ella, amueblada con el mobiliario de época Bauhaus de la propia familia y abierta a visitas guiadas.',
       it: 'Casa museo di proprietà e gestione di Historic New England, arredata con i mobili di epoca Bauhaus della stessa famiglia e aperta a visite guidate.',
     },
-    detailRect: { x: 0.42, y: 0.36, w: 0.24, h: 0.42 },
     image: {
       commonsFile: 'Gropius House, Lincoln, Massachusetts - Front View.JPG',
       photographer: 'Daderot',
@@ -366,7 +361,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Forma parte del recinto memorial de los congresos del partido nazi; las gradas de piedra sirven además de tribuna al circuito automovilístico del Norisring. Las obras de conservación comenzaron a finales de 2024.',
       it: 'Fa parte del sito memoriale dell\'area dei raduni del partito nazista; le gradinate in pietra servono anche da tribuna per il circuito automobilistico del Norisring. I lavori di conservazione sono iniziati alla fine del 2024.',
     },
-    detailRect: { x: 0.25, y: 0.17, w: 0.34, h: 0.25 },
     image: {
       commonsFile: 'File:Stage Zeppelinfeld in Nürnberg.JPG',
       photographer: 'Mark Ahsmann',
@@ -431,7 +425,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Viviendas ocupadas. La colonia pertenece en su mayor parte al Ayuntamiento de Viena, está protegida como monumento y declarada zona de protección urbanística.',
       it: 'Abitazioni ancora occupate. La colonia appartiene in gran parte al Comune di Vienna, è monumento tutelato ed è dichiarata zona di protezione edilizia.',
     },
-    detailRect: { x: 0.14, y: 0.10, w: 0.36, h: 0.28 },
     image: {
       commonsFile: 'File:Woinovichgasse 2-4 G.Schütte-Lihotzky.jpg',
       photographer: 'Thomas Ledl',
@@ -484,7 +477,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Museo de arte del siglo XX, reabierto en 2021 tras una rehabilitación de seis años coordinada por David Chipperfield Architects.',
       it: 'Museo d\'arte del Novecento, riaperto nel 2021 dopo un restauro di sei anni coordinato da David Chipperfield Architects.',
     },
-    detailRect: { x: 0.22, y: 0.35, w: 0.24, h: 0.26 },
     image: {
       commonsFile: 'File:2021-09-01-Neue-Nationalgalerie-2021-b.jpg',
       photographer: 'Gunnar Klack',
@@ -550,7 +542,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Balneario termal en funcionamiento, explotado hoy con el nombre de 7132 Therme; protegido como monumento cantonal desde 1998.',
       it: 'Terme ancora in funzione, gestite oggi con il nome 7132 Therme; sotto tutela monumentale cantonale dal 1998.',
     },
-    detailRect: { x: 0.45, y: 0.52, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:2005-08-06-Therme-Vals-Peter-Zumthor 04.jpg',
       photographer: 'Gunnar Klack',
@@ -624,7 +615,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Iglesia de peregrinación mariana en activo, la segunda mayor de la archidiócesis de Colonia después de la catedral.',
       it: 'Chiesa di pellegrinaggio mariano ancora attiva, la seconda per dimensioni nell\'arcidiocesi di Colonia dopo il duomo.',
     },
-    detailRect: { x: 0.40, y: 0.18, w: 0.30, h: 0.32 },
     image: {
       commonsFile: 'File:Gottfried böhm, pilgrimage church, neviges 1963-1972 - 02.jpg',
       photographer: 'seier+seier',
@@ -682,7 +672,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Recinto de conciertos al aire libre y estadio de atletismo; los clubes de fútbol se marcharon al Allianz Arena en 2005. Protegido como monumento, junto con los demás edificios bajo la cubierta de lona, desde 1997.',
       it: 'Sede di concerti all\'aperto e stadio di atletica; le squadre di calcio si trasferirono all\'Allianz Arena nel 2005. Monumento tutelato, insieme agli altri edifici sotto la copertura a tenda, dal 1997.',
     },
-    detailRect: { x: 0.15, y: 0.19, w: 0.30, h: 0.28 },
     image: {
       commonsFile: 'File:Blick vom Olympiaberg auf das Olympiastadion.jpg',
       photographer: 'Amrei-Marie',
@@ -745,7 +734,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Equipamiento cultural que alberga la biblioteca regional, una sala de actos, la oficina de turismo, cafeterías y oficinas; rehabilitado hasta 2014 por unos 44 millones de euros.',
       it: 'Struttura culturale che ospita la biblioteca regionale, una sala per eventi, l\'ufficio turistico, caffè e uffici; ristrutturata entro il 2014 per circa 44 milioni di euro.',
     },
-    detailRect: { x: 0.20, y: 0.08, w: 0.18, h: 0.35 },
     image: {
       commonsFile: 'File:Neubrandenburg-kulturfinger.jpg',
       photographer: 'Mboesch',
@@ -798,7 +786,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Capilla para la meditación personal más que para el culto parroquial, abierta a diario salvo los lunes y gestionada por una fundación creada para conservarla.',
       it: 'Cappella per la meditazione personale più che per il culto parrocchiale, aperta ogni giorno tranne il lunedì e gestita da una fondazione creata per mantenerla.',
     },
-    detailRect: { x: 0.25, y: 0.45, w: 0.30, h: 0.35 },
     image: {
       commonsFile: 'File:2017-08-20-mechernich-bruder-klaus-kapelle-06.jpg',
       photographer: 'Axel Kirch',
@@ -865,7 +852,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Sede en activo de la Agencia Federal de Medio Ambiente, que trasladó su sede oficial a Dessau el 2 de mayo de 2005; en 2023 se añadió un segundo edificio de oficinas.',
       it: 'Sede operativa dell\'Agenzia federale tedesca per l\'ambiente, che trasferì la sede ufficiale a Dessau il 2 maggio 2005; nel 2023 è stato aggiunto un secondo edificio per uffici.',
     },
-    detailRect: { x: 0.62, y: 0.34, w: 0.28, h: 0.26 },
     image: {
       commonsFile: 'File:Umweltbundesamt Dessau 2011.jpg',
       photographer: 'M_H.DE',
@@ -924,7 +910,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Sede de la Antikensammlung, la colección estatal berlinesa de antigüedades griegas y romanas, con la planta superior dedicada a exposiciones temporales; forma parte del conjunto de la Isla de los Museos.',
       it: 'Sede dell\'Antikensammlung, la collezione statale berlinese di antichità greche e romane, con il piano superiore destinato a mostre temporanee; fa parte del complesso dell\'Isola dei Musei.',
     },
-    detailRect: { x: 0.32, y: 0.30, w: 0.36, h: 0.28 },
     image: {
       commonsFile: 'File:Altes Museum in Berlin, Germany.jpg',
       photographer: 'Osama Shukir Muhammed Amin FRCP(Glasg)',
@@ -978,7 +963,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Torre de oficinas de uso mixto con restaurantes en planta baja, propiedad de RFR Holding desde 2000.',
       it: 'Torre per uffici a uso misto con ristoranti al piano terra, di proprietà di RFR Holding dal 2000.',
     },
-    detailRect: { x: 0.44, y: 0.42, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Seagram Building (4114889237).jpg',
       photographer: 'Tom Ravenscrodt',
@@ -1040,7 +1024,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Casa museo gestionada por el National Trust for Historic Preservation, que la adquirió en 2003.',
       it: 'Casa museo gestita dal National Trust for Historic Preservation, che l\'ha acquisita nel 2003.',
     },
-    detailRect: { x: 0.24, y: 0.36, w: 0.30, h: 0.30 },
     image: {
       commonsFile: 'File:Farnsworth House Exterior 1.jpg',
       photographer: 'Lessismore2020',
@@ -1103,14 +1086,13 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Museo de diseño en activo en el Vitra Campus, con exposiciones temporales de mobiliario, arquitectura y diseño.',
       it: 'Museo del design in attività nel Vitra Campus, con mostre temporanee di arredamento, architettura e design.',
     },
-    detailRect: { x: 0.22, y: 0.1, w: 0.35, h: 0.4 },
     image: {
       commonsFile: 'File:Vitra Design Museum.JPG',
       photographer: 'Wladyslaw',
       license: 'CC BY-SA 3.0',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Vitra_Design_Museum.JPG',
       width: 1600,
-      height: 1067,
+      height: 1111,
     },
     dossier: {
       en: 'A 1981 fire destroyed several of Vitra\'s production buildings on its Weil am Rhein campus just across the Swiss and French borders, and the company\'s owner, Rolf Fehlbaum, used the rebuilding as an occasion to commission a museum for the furniture collection he had been assembling privately for years — his first call was to Gehry, whose Santa Monica house he had seen in photographs. The museum was Gehry\'s first building outside North America and, unusually for his later work, a masonry building rather than a metal-clad one: white-plastered walls in interlocking cubic and curved volumes, organized (at the recommendation of Gehry\'s then-collaborator, architect Michael Blattner) around a system of golden-rectangle proportions rather than a single grid, so no two rooms share quite the same geometry. A corkscrewing external stair wrapped in zinc-titanium panels connects the galleries on the outside of the building rather than within it. Fehlbaum went on to commission a small architectural campus around it — Zaha Hadid\'s first built work, the Vitra Fire Station, arrived four years later on the same grounds.',
@@ -1162,14 +1144,13 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Plataforma pública gratuita y la atracción arquitectónica más visitada de Berlín, con reserva previa en línea, sobre la cámara del Bundestag en funcionamiento.',
       it: "Piattaforma pubblica gratuita e attrazione architettonica più visitata di Berlino, con prenotazione online, sopra l'aula del Bundestag in funzione.",
     },
-    detailRect: { x: 0.30, y: 0.28, w: 0.35, h: 0.30 },
     image: {
       commonsFile: 'Glaskuppel des Reichstagsgebäude Deutscher Bundestag Berlin.JPG',
       photographer: 'Schlaier',
       license: 'PD',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Glaskuppel_des_Reichstagsgeb%C3%A4ude_Deutscher_Bundestag_Berlin.JPG',
       width: 1600,
-      height: 1111,
+      height: 1200,
     },
     extraImages: [
       {
@@ -1240,7 +1221,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'Vacía de su cuerpo de bomberos original desde finales de los noventa, hoy se usa para exposiciones y actos en el Vitra Campus.',
       it: "Priva del suo corpo di vigili del fuoco originario dalla fine degli anni Novanta, oggi è usata per mostre ed eventi nel Vitra Campus.",
     },
-    detailRect: { x: 0.55, y: 0.05, w: 0.35, h: 0.45 },
     image: {
       commonsFile: 'Baden-Württemberg Weil am Rhein Vitra Fire station 01.jpg',
       photographer: 'Calips',
@@ -1308,7 +1288,6 @@ export const EUROPE_GERMANIC_BUILDINGS: Building[] = [
       es: 'En uso activo como sala de conciertos, sede de congresos y Kunstmuseum Luzern de la ciudad.',
       it: 'In uso attivo come sala da concerti, sede congressuale e Kunstmuseum Luzern della città.',
     },
-    detailRect: { x: 0.30, y: 0.30, w: 0.35, h: 0.22 },
     image: {
       commonsFile: 'File:Aerial view of KKL Luzern with Pilatus.jpg',
       photographer: 'Beat Ruest',

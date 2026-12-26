@@ -15,10 +15,6 @@ import type { Architect } from '@/types/architect';
 // entry in buildings/africa.ts, which carries wikidataId: null plus 2+
 // non-Wikidata/Wikipedia sources as the new `wikidata-null-needs-sources`
 // rule requires.
-//
-// workRegions / workCentroid are deliberately left empty here: buildCuratedPool
-// derives both from each architect's buildings and discards whatever this file
-// supplies. See src/scripts/buildCuratedPool.ts.
 export const AFRICA_ARCHITECTS: Architect[] = [
   {
     id: 'mohamed-ben-ali',
@@ -34,8 +30,6 @@ export const AFRICA_ARCHITECTS: Architect[] = [
     died: 1314,
     floruit: { start: 1260, end: 1280, override: false },
     movements: [{ id: 'moorish', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'infrastructure',
     signatureMaterial: 'stone',
     portrait: {
@@ -115,8 +109,6 @@ export const AFRICA_ARCHITECTS: Architect[] = [
     died: 1945,
     floruit: { start: 1910, end: 1936, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'stone',
     portrait: {
@@ -181,8 +173,6 @@ export const AFRICA_ARCHITECTS: Architect[] = [
     died: 1946,
     floruit: { start: 1883, end: 1930, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'stone',
     portrait: {
@@ -244,8 +234,6 @@ export const AFRICA_ARCHITECTS: Architect[] = [
     died: 1986,
     floruit: { start: 1945, end: 1984, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'stone',
     portrait: {
@@ -346,8 +334,6 @@ export const AFRICA_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1962, end: 1990, override: false },
     movements: [{ id: 'international-style', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -422,8 +408,6 @@ export const AFRICA_ARCHITECTS: Architect[] = [
     died: 2004,
     floruit: { start: 1956, end: 1994, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {
@@ -547,8 +531,6 @@ export const AFRICA_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1998, end: 2024, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'concrete',
     portrait: {

@@ -9,9 +9,6 @@ import type { Architect } from '@/types/architect';
 // `architect-orphan`, so she is left out rather than attached to an
 // unverifiable id.
 //
-// `workRegions` and `workCentroid` are derived by data:curate from the
-// buildings below and are intentionally left empty/zeroed here.
-//
 // Fix round (task-9-americas-mexico review, Important #2 and the country-
 // spread finding): added Mauricio Rocha (San Pablo's equal co-architect,
 // via coArchitects on that building) and Rubén Martínez Bulnes (architect
@@ -33,8 +30,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: 1738,
     floruit: { start: 1695, end: 1737, override: false },
     movements: [{ id: 'baroque', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -60,8 +55,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: 1741,
     floruit: { start: 1703, end: 1741, override: false },
     movements: [{ id: 'baroque', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -94,8 +87,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
       { id: 'art-nouveau', primary: true },
       { id: 'beaux-arts', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -124,8 +115,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
       { id: 'functionalism', primary: true },
       { id: 'organic-architecture', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -155,8 +144,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     // his generation. 'unaffiliated' is the honest reading.
     movements: 'unaffiliated',
     floruit: { start: 1928, end: 1980, override: false },
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'mixed',
     portrait: {
@@ -192,8 +179,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     // override carries that one building; it is not a claim Candela was
     // still working after his own recorded death.
     floruit: { start: 1950, end: 1997, override: true },
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'concrete',
     portrait: {
@@ -227,8 +212,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
       { id: 'critical-regionalism', primary: true },
       { id: 'minimalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -258,8 +241,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 2008, end: 2024, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {
@@ -291,8 +272,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1990, end: 2024, override: false },
     movements: [{ id: 'critical-regionalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -325,8 +304,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: 2023,
     floruit: { start: 1962, end: 2018, override: false },
     movements: [{ id: 'brutalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'concrete',
     portrait: {
@@ -356,8 +333,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: 2013,
     floruit: { start: 1958, end: 1998, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -383,8 +358,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: 2015,
     floruit: { start: 1958, end: 1998, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -410,8 +383,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: 2016,
     floruit: { start: 1968, end: 2010, override: false },
     movements: [{ id: 'brutalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -441,8 +412,6 @@ export const AMERICAS_MEXICO_ARCHITECTS: Architect[] = [
     died: 2003,
     floruit: { start: 1968, end: 2001, override: false },
     movements: [{ id: 'brutalism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {

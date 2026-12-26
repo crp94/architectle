@@ -2,10 +2,6 @@ import type { Architect } from '@/types/architect';
 
 // Wave 5 curator agent (United Kingdom, Ireland): real, sourced Architect entries for this slice.
 //
-// `workRegions` and `workCentroid` are intentionally left empty/zeroed: the
-// curation script (src/scripts/buildCuratedPool.ts) derives both from each
-// architect's buildings and overwrites whatever is typed here.
-//
 // Several of the practices below are genuine partnerships, recorded per
 // Ruling 25 (progress.md): `architectId` on the building carries the
 // conventional/canonical credit and `coArchitects` carries the rest, so the
@@ -38,8 +34,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 1723,
     floruit: { start: 1665, end: 1712, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -65,8 +59,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 1823,
     floruit: { start: 1781, end: 1808, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -92,8 +84,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 1881,
     floruit: { start: 1865, end: 1881, override: false },
     movements: [{ id: 'gothic-revival', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -119,8 +109,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 1928,
     floruit: { start: 1896, end: 1917, override: false },
     movements: [{ id: 'art-nouveau', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'stone',
     portrait: {
@@ -146,8 +134,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 1972,
     floruit: { start: 1932, end: 1938, override: false },
     movements: [{ id: 'art-deco', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {
@@ -173,8 +159,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 1976,
     floruit: { start: 1938, end: 1976, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'stone',
     portrait: {
@@ -200,8 +184,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 1992,
     floruit: { start: 1958, end: 1992, override: false },
     movements: [{ id: 'postmodern-classicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'brick',
     portrait: {
@@ -227,8 +209,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 1993,
     floruit: { start: 1954, end: 1993, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'brick',
     portrait: {
@@ -254,8 +234,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1967, end: 2026, override: false },
     movements: [{ id: 'high-tech', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -281,8 +259,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 2022,
     floruit: { start: 1964, end: 2008, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -308,8 +284,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 2021,
     floruit: { start: 1967, end: 2020, override: false },
     movements: [{ id: 'high-tech', primary: true }, { id: 'sustainable-architecture', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'steel-and-glass',
     portrait: {
@@ -335,8 +309,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 2009,
     floruit: { start: 1979, end: 2003, override: false },
     movements: [{ id: 'neo-futurism', primary: true }, { id: 'high-tech', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'commercial',
     signatureMaterial: 'mixed',
     portrait: {
@@ -362,8 +334,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 2003,
     floruit: { start: 1954, end: 1993, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'brick',
     portrait: {
@@ -389,8 +359,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 2018,
     floruit: { start: 1964, end: 2008, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -416,8 +384,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1985, end: 2026, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -443,8 +409,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: null,
     floruit: { start: 1985, end: 2026, override: false },
     movements: 'unaffiliated',
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'concrete',
     portrait: {
@@ -475,8 +439,6 @@ export const EUROPE_BRITISH_ARCHITECTS: Architect[] = [
     died: 2016,
     floruit: { start: 1993, end: 2016, override: false },
     movements: [{ id: 'deconstructivism', primary: true }, { id: 'parametricism', primary: false }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {

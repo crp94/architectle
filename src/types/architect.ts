@@ -18,8 +18,6 @@ export type Architect = {
   died: number | null;
   floruit: { start: number; end: number; override: boolean };
   movements: { id: MovementId; primary: boolean }[] | 'unaffiliated';
-  workRegions: string[];
-  workCentroid: { lat: number; lon: number };
   primaryTypology: Typology;
   signatureMaterial: Material;
   portrait: LocalizedString;

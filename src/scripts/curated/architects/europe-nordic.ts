@@ -3,9 +3,7 @@ import type { Architect } from '@/types/architect';
 // Wave 5 curator agent (Nordics and Baltics): real, sourced Architect entries for this slice.
 //
 // Scope: practices based in Sweden, Norway, Denmark, Finland, Iceland, Estonia,
-// Latvia and Lithuania. `workRegions` and `workCentroid` are deliberately left
-// empty/zeroed — `npm run data:curate` derives both from each architect's
-// buildings and overwrites whatever is written here.
+// Latvia and Lithuania.
 export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
   {
     id: 'nicodemus-tessin-the-elder',
@@ -19,8 +17,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
     // so the building's completion year sits outside his own working span.
     floruit: { start: 1652, end: 1681, override: true },
     movements: [{ id: 'baroque', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'stone',
     portrait: {
@@ -49,8 +45,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
     // (1801) were both completed after his death.
     floruit: { start: 1782, end: 1798, override: true },
     movements: [{ id: 'neoclassicism', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'stone',
     portrait: {
@@ -77,8 +71,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
     died: 1920,
     floruit: { start: 1897, end: 1911, override: false },
     movements: [{ id: 'art-nouveau', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'housing',
     signatureMaterial: 'stone',
     portrait: {
@@ -104,8 +96,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
     died: 1966,
     floruit: { start: 1900, end: 1933, override: false },
     movements: [{ id: 'art-nouveau', primary: true }],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'educational',
     signatureMaterial: 'stone',
     portrait: {
@@ -135,8 +125,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
       { id: 'functionalism', primary: true },
       { id: 'organic-architecture', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'domestic',
     signatureMaterial: 'timber',
     portrait: {
@@ -177,8 +165,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
       { id: 'functionalism', primary: true },
       { id: 'organic-architecture', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'civic',
     signatureMaterial: 'brick',
     portrait: {
@@ -208,8 +194,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
       { id: 'organic-architecture', primary: true },
       { id: 'functionalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'brick',
     portrait: {
@@ -239,8 +223,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
       { id: 'functionalism', primary: true },
       { id: 'neoclassicism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'sacral',
     signatureMaterial: 'brick',
     portrait: {
@@ -270,8 +252,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
       { id: 'organic-architecture', primary: true },
       { id: 'expressionism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -301,8 +281,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
       { id: 'organic-architecture', primary: true },
       { id: 'brutalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'concrete',
     portrait: {
@@ -343,8 +321,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
       { id: 'sustainable-architecture', primary: true },
       { id: 'minimalism', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'stone',
     portrait: {
@@ -374,8 +350,6 @@ export const EUROPE_NORDIC_ARCHITECTS: Architect[] = [
       { id: 'high-tech', primary: true },
       { id: 'sustainable-architecture', primary: false },
     ],
-    workRegions: [],
-    workCentroid: { lat: 0, lon: 0 },
     primaryTypology: 'cultural',
     signatureMaterial: 'steel-and-glass',
     portrait: {
