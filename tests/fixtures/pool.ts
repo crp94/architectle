@@ -46,7 +46,6 @@ function makeBuilding(n: {
     ),
     heritage: n.heritage,
     currentUse: null,
-    detailRect: { x: 0.2, y: 0.2, w: 0.3, h: 0.3 },
     image: {
       commonsFile: `File:Building_${n.id}.jpg`,
       photographer: `Photographer ${n.id}`,
@@ -71,7 +70,7 @@ function makeBuilding(n: {
 function makeArchitect(n: {
   id: string; name: string; gender: Architect['gender']; born: number; died: number | null;
   floruitStart: number; floruitEnd: number; movementId: string; typology: Architect['primaryTypology'];
-  material: Architect['signatureMaterial']; lat: number; lon: number;
+  material: Architect['signatureMaterial'];
 }): Architect {
   return {
     id: n.id,
@@ -83,8 +82,6 @@ function makeArchitect(n: {
     died: n.died,
     floruit: { start: n.floruitStart, end: n.floruitEnd, override: false },
     movements: [{ id: n.movementId, primary: true }],
-    workRegions: ['unspecified'],
-    workCentroid: { lat: n.lat, lon: n.lon },
     primaryTypology: n.typology,
     signatureMaterial: n.material,
     portrait: ls(
@@ -104,42 +101,42 @@ export function validPool(): Pool {
     makeArchitect({
       id: 'a1', name: 'Architect One', gender: 'woman', born: 1925, died: null,
       floruitStart: 1950, floruitEnd: 2000, movementId: 'brutalism', typology: 'cultural',
-      material: 'concrete', lat: 35.6762, lon: 139.6503,
+      material: 'concrete',
     }),
     makeArchitect({
       id: 'a2', name: 'Architect Two', gender: 'woman', born: 1940, died: null,
       floruitStart: 1970, floruitEnd: 2020, movementId: 'tropical-modernism', typology: 'housing',
-      material: 'brick', lat: -23.5505, lon: -46.6333,
+      material: 'brick',
     }),
     makeArchitect({
       id: 'a3', name: 'Architect Three', gender: 'non-binary', born: 1955, died: null,
       floruitStart: 1980, floruitEnd: 2035, movementId: 'critical-regionalism', typology: 'tower',
-      material: 'steel-and-glass', lat: 43.6532, lon: -79.3832,
+      material: 'steel-and-glass',
     }),
     makeArchitect({
       id: 'a4', name: 'Architect Four', gender: 'man', born: 1620, died: 1705,
       floruitStart: 1650, floruitEnd: 1700, movementId: 'renaissance', typology: 'sacral',
-      material: 'stone', lat: 43.7696, lon: 11.2558,
+      material: 'stone',
     }),
     makeArchitect({
       id: 'a5', name: 'Architect Five', gender: 'man', born: 1805, died: 1885,
       floruitStart: 1830, floruitEnd: 1880, movementId: 'beaux-arts', typology: 'civic',
-      material: 'stone', lat: 48.8566, lon: 2.3522,
+      material: 'stone',
     }),
     makeArchitect({
       id: 'a6', name: 'Architect Six', gender: 'man', born: 1855, died: 1935,
       floruitStart: 1880, floruitEnd: 1930, movementId: 'art-nouveau', typology: 'commercial',
-      material: 'brick', lat: 40.4168, lon: -3.7038,
+      material: 'brick',
     }),
     makeArchitect({
       id: 'a7', name: 'Architect Seven', gender: 'man', born: 1885, died: 1950,
       floruitStart: 1910, floruitEnd: 1945, movementId: 'international-style', typology: 'educational',
-      material: 'concrete', lat: 30.0444, lon: 31.2357,
+      material: 'concrete',
     }),
     makeArchitect({
       id: 'a8', name: 'Architect Eight', gender: 'man', born: 1905, died: 1975,
       floruitStart: 1930, floruitEnd: 1970, movementId: 'brutalism', typology: 'infrastructure',
-      material: 'concrete', lat: 41.0082, lon: 28.9784,
+      material: 'concrete',
     }),
   ];
 

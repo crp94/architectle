@@ -100,9 +100,26 @@ Watch specifically for the attribution-pressure failure mode: a gender quota
 combined with this game's single-`architectId`-per-building answer key can
 create real pressure to credit the woman in a symmetric partnership as sole
 architect. Don't game it. `architectId` follows the record's conventional
-credit; `coArchitects` (optional, display-only, never read by any
-comparison/selection/answer-key code) carries the rest — even when
-populating it honestly lowers the measured gender percentage.
+credit; `coArchitects` (optional) carries the rest — even when populating it
+honestly lowers the measured gender percentage. Naming a credited co-architect
+wins the round, exactly like naming the lead (`isCorrect` in
+`src/lib/game.ts`); comparisons are still made against `architectId`.
+
+## Puzzles already dealt never change
+
+`src/data/schedule.json` lists the building of every daily puzzle by number.
+Players' results and shared scores point at those numbers, so never edit,
+reorder or remove an entry up to today's puzzle, and never remove a building
+the schedule still uses. Append with `src/scripts/makeSchedule.ts`.
+
+## Details
+
+Every building in the game has three or four hand-picked details in
+`src/scripts/curated/details/*.json`. A label may name the part but never
+hint at the architect, building or place, because players see it before the
+round ends. A note states what is visible, or repeats a fact already in the
+sourced dossier: it is prose like any other, so nothing unsourced.
+After changing a rectangle run `npm run data:details`.
 
 ## Living-person rule
 

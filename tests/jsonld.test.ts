@@ -25,7 +25,6 @@ function building(patch: Partial<Building> = {}): Building {
     program: ls('A program.', 'Un programa.', 'Un programma.'),
     heritage: 'unesco',
     currentUse: null,
-    detailRect: { x: 0.2, y: 0.2, w: 0.3, h: 0.3 },
     image: {
       commonsFile: 'File:Il_Duomo_di_Firenze.jpg',
       photographer: 'Jane Photographer',
@@ -58,7 +57,7 @@ describe('buildingJsonLd', () => {
   it('emits a LandmarksOrHistoricalBuildings node with the required fields', () => {
     const a = architect({ id: 'filippo-brunelleschi', name: 'Filippo Brunelleschi', wikidataId: 'Q154934' });
     const b = building();
-    const node = buildingJsonLd(b, a);
+    const node = buildingJsonLd(b, a, 'en');
 
     expect(node['@type']).toBe('LandmarksOrHistoricalBuildings');
     expect(node.name).toBe('Dome of Santa Maria del Fiore');
@@ -82,13 +81,13 @@ describe('buildingJsonLd', () => {
 
   it('emits the building\'s own sameAs from wikidataId', () => {
     const b = building({ wikidataId: 'Q3699556' });
-    const node = buildingJsonLd(b, architect());
+    const node = buildingJsonLd(b, architect(), 'en');
     expect(node.sameAs).toBe('https://www.wikidata.org/wiki/Q3699556');
   });
 
   it('omits sameAs gracefully when the building has no Wikidata item', () => {
     const b = building({ wikidataId: null });
-    const node = buildingJsonLd(b, architect());
+    const node = buildingJsonLd(b, architect(), 'en');
     expect(node.sameAs).toBeUndefined();
     expect('sameAs' in node).toBe(false);
   });
@@ -96,13 +95,13 @@ describe('buildingJsonLd', () => {
   it('falls back to inception when completed is null', () => {
     const a = architect({ wikidataId: null });
     const b = building({ completed: null, inception: 1420 });
-    expect(buildingJsonLd(b, a).dateCreated).toBe('1420');
+    expect(buildingJsonLd(b, a, 'en').dateCreated).toBe('1420');
   });
 
   it('omits sameAs gracefully when the architect has no Wikidata item', () => {
     const a = architect({ wikidataId: null });
     const b = building();
-    const node = buildingJsonLd(b, a);
+    const node = buildingJsonLd(b, a, 'en');
 
     expect(node.creator.sameAs).toBeUndefined();
     expect('sameAs' in node.creator).toBe(false);
@@ -112,7 +111,7 @@ describe('buildingJsonLd', () => {
 describe('architectJsonLd', () => {
   it('emits a Person node carrying the Wikidata sameAs', () => {
     const a = architect({ name: 'Lina Bo Bardi', wikidataId: 'Q733498' });
-    const node = architectJsonLd(a);
+    const node = architectJsonLd(a, 'en');
 
     expect(node['@type']).toBe('Person');
     expect(node.name).toBe('Lina Bo Bardi');
@@ -122,7 +121,7 @@ describe('architectJsonLd', () => {
 
   it('omits sameAs gracefully when wikidataId is null', () => {
     const a = architect({ wikidataId: null });
-    const node = architectJsonLd(a);
+    const node = architectJsonLd(a, 'en');
 
     expect(node.sameAs).toBeUndefined();
     expect('sameAs' in node).toBe(false);
@@ -132,7 +131,7 @@ describe('architectJsonLd', () => {
 describe('movementJsonLd', () => {
   it('emits a defined-term node describing the movement', () => {
     const m = movement();
-    const node = movementJsonLd(m);
+    const node = movementJsonLd(m, 'en');
 
     expect(node.name).toBe('Renaissance Architecture');
     expect(node.description).toBe(m.blurb.en);
@@ -141,8 +140,8 @@ describe('movementJsonLd', () => {
 
   it('omits sameAs when no source in the movement is wikidata-kind', () => {
     const m = movement();
-    expect(movementJsonLd(m).sameAs).toBeUndefined();
-    expect('sameAs' in movementJsonLd(m)).toBe(false);
+    expect(movementJsonLd(m, 'en').sameAs).toBeUndefined();
+    expect('sameAs' in movementJsonLd(m, 'en')).toBe(false);
   });
 
   it('surfaces sameAs from a recorded wikidata-kind source', () => {
@@ -152,16 +151,16 @@ describe('movementJsonLd', () => {
         { kind: 'wikidata', url: 'https://www.wikidata.org/wiki/Q45604', title: 'Q45604', license: null },
       ],
     });
-    expect(movementJsonLd(m).sameAs).toBe('https://www.wikidata.org/wiki/Q45604');
+    expect(movementJsonLd(m, 'en').sameAs).toBe('https://www.wikidata.org/wiki/Q45604');
   });
 });
 
 describe('websiteJsonLd', () => {
   it('emits a WebSite node with no fake SearchAction', () => {
-    const node = websiteJsonLd();
+    const node = websiteJsonLd('en');
     expect(node['@type']).toBe('WebSite');
     expect(node.name).toBe('Architectle');
-    expect(node.url).toBe(SITE_URL);
+    expect(node.url).toBe(`${SITE_URL}/`);
     expect('potentialAction' in node).toBe(false);
   });
 });
@@ -184,12 +183,12 @@ describe('breadcrumbJsonLd', () => {
 describe('JSON-LD round-tripping', () => {
   it('every emitted object round-trips through JSON.parse(JSON.stringify(x)) unchanged', () => {
     const cases = [
-      buildingJsonLd(building(), architect({ wikidataId: 'Q1' })),
-      buildingJsonLd(building({ wikidataId: null }), architect({ wikidataId: null })),
-      architectJsonLd(architect({ wikidataId: 'Q1' })),
-      architectJsonLd(architect({ wikidataId: null, born: null, died: null })),
-      movementJsonLd(movement()),
-      websiteJsonLd(),
+      buildingJsonLd(building(), architect({ wikidataId: 'Q1' }), 'en'),
+      buildingJsonLd(building({ wikidataId: null }), architect({ wikidataId: null }), 'en'),
+      architectJsonLd(architect({ wikidataId: 'Q1' }), 'en'),
+      architectJsonLd(architect({ wikidataId: null, born: null, died: null }), 'en'),
+      movementJsonLd(movement(), 'en'),
+      websiteJsonLd('en'),
       breadcrumbJsonLd([{ name: 'Architectle', url: SITE_URL }]),
     ];
 

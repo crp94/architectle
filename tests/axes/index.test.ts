@@ -6,8 +6,6 @@ describe('compareArchitects', () => {
   it('yields exact matches on every axis when comparing an architect with themselves', () => {
     const a = architect({
       movements: [{ id: 'brutalism', primary: true }],
-      workRegions: ['Eastern Asia'],
-      workCentroid: { lat: 35, lon: 139 },
       primaryTypology: 'civic',
       signatureMaterial: 'concrete',
     });
@@ -16,7 +14,7 @@ describe('compareArchitects', () => {
 
     expect(result.era.bucket).toBe('CONTEMPORARY');
     expect(result.movement).toBe('EXACT');
-    expect(result.region.match).toBe('EXACT');
+    expect(result.base).toBe('COUNTRY');
     expect(result.typology.match).toBe('EXACT');
   });
 });

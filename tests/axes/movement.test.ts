@@ -32,22 +32,22 @@ describe('compareMovement', () => {
     expect(compareMovement(guess, target)).toBe('NONE');
   });
 
-  it('reports NONE when the guess is unaffiliated and the target has a movement', () => {
+  it('reports UNKNOWN when the guess is unaffiliated and the target has a movement', () => {
     const guess = architect({ movements: 'unaffiliated' });
     const target = architect({ movements: [{ id: 'brutalism', primary: true }] });
-    expect(compareMovement(guess, target)).toBe('NONE');
+    expect(compareMovement(guess, target)).toBe('UNKNOWN');
   });
 
-  it('reports NONE when the target is unaffiliated and the guess has a movement (reverse direction)', () => {
+  it('reports UNKNOWN when the target is unaffiliated and the guess has a movement (reverse direction)', () => {
     const guess = architect({ movements: [{ id: 'brutalism', primary: true }] });
     const target = architect({ movements: 'unaffiliated' });
-    expect(compareMovement(guess, target)).toBe('NONE');
+    expect(compareMovement(guess, target)).toBe('UNKNOWN');
   });
 
-  it('reports NONE when both are unaffiliated — absence of a label is not evidence', () => {
+  it('reports UNKNOWN when both are unaffiliated — absence of a label is not evidence', () => {
     const guess = architect({ movements: 'unaffiliated' });
     const target = architect({ movements: 'unaffiliated' });
-    expect(compareMovement(guess, target)).toBe('NONE');
+    expect(compareMovement(guess, target)).toBe('UNKNOWN');
   });
 
   it('throws on an unknown movement id so curation catches the typo', () => {

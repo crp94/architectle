@@ -12,8 +12,8 @@ const BASE_URL = `http://localhost:${PORT}`;
  * Runs on a dedicated port, out of the way of a dev server a developer
  * already has running on 3000, and reuses that server locally so repeated
  * runs don't pay the build+start cost twice; CI always starts fresh.
- * `E2E_TEST_MODE=1` unlocks the `?e2eBuilding=` override `src/app/page.tsx`
- * reads (see its comment) so the win/loss flows in e2e/game.spec.ts can
+ * `NEXT_PUBLIC_E2E_TEST_MODE=1` unlocks the `?e2eBuilding=` override in
+ * src/components/game/useRound.ts so the win/loss flows in e2e/game.spec.ts can
  * pin a known building instead of guessing the real daily answer.
  */
 export default defineConfig({
@@ -21,6 +21,8 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
+  // The machine is shared; more only slows everything down.
+  workers: 2,
   reporter: 'list',
   use: {
     baseURL: BASE_URL,
@@ -33,7 +35,7 @@ export default defineConfig({
     command: `npm run build && npm run start -- -p ${PORT}`,
     url: BASE_URL,
     reuseExistingServer: !process.env.CI,
-    timeout: 180_000,
-    env: { E2E_TEST_MODE: '1' },
+    timeout: 300_000,
+    env: { NEXT_PUBLIC_E2E_TEST_MODE: '1' },
   },
 });

@@ -49,16 +49,6 @@ describe('validateSchema', () => {
     expect(v.map((x) => x.rule)).toContain('inception-before-completion');
   });
 
-  it('rejects a detailRect outside the image', () => {
-    const v = validateSchema(withBuilding(validPool(), { detailRect: { x: 0.8, y: 0.1, w: 0.4, h: 0.2 } }));
-    expect(v.map((x) => x.rule)).toContain('detail-rect-in-bounds');
-  });
-
-  it('rejects a detailRect smaller than 4% of the image', () => {
-    const v = validateSchema(withBuilding(validPool(), { detailRect: { x: 0.1, y: 0.1, w: 0.1, h: 0.1 } }));
-    expect(v.map((x) => x.rule)).toContain('detail-rect-min-area');
-  });
-
   it('rejects an incomplete LocalizedString', () => {
     const v = validateSchema(withBuilding(validPool(), {
       dossier: { en: 'Present', es: '', it: 'Presente' },
