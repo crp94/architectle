@@ -1,31 +1,28 @@
 import { LOCALES, type Locale } from '@/lib/i18n';
+import { SITE_URL } from '@/lib/site';
 
-export type LocaleSearchParams = Record<string, string | string[] | undefined>;
-
-export function resolveLocale(raw: string | string[] | null | undefined): Locale {
-  const value = Array.isArray(raw) ? raw[0] : raw;
-  return (LOCALES as readonly string[]).includes(value ?? '') ? value as Locale : 'en';
+export function isLocale(value: string): value is Locale {
+  return (LOCALES as readonly string[]).includes(value);
 }
 
-/** Keep the selected language explicit while a reader moves through the site. */
+/**
+ * The public address of `pathname` in `locale`. English keeps the bare
+ * paths the site launched with (next.config.ts rewrites them to `/en/...`);
+ * Spanish and Italian live under `/es` and `/it`.
+ */
 export function localeHref(pathname: string, locale: Locale): string {
-  const separator = pathname.includes('?') ? '&' : '?';
-  return `${pathname}${separator}lang=${locale}`;
+  if (locale === 'en') return pathname;
+  return pathname === '/' ? `/${locale}` : `/${locale}${pathname}`;
 }
 
-export function localeSearchHref(
-  pathname: string,
-  searchParams: LocaleSearchParams,
-  locale: Locale,
-): string {
-  const query = new URLSearchParams();
-  for (const [key, value] of Object.entries(searchParams)) {
-    if (value === undefined || key === 'lang') continue;
-    if (Array.isArray(value)) value.forEach((entry) => query.append(key, entry));
-    else query.set(key, value);
-  }
-  query.set('lang', locale);
-  return `${pathname}?${query.toString()}`;
+export function localeUrl(pathname: string, locale: Locale): string {
+  return `${SITE_URL}${localeHref(pathname, locale)}`;
 }
 
-export const OG_LOCALE: Record<Locale, string> = { en: 'en_US', es: 'es_ES', it: 'it_IT' };
+/** hreflang alternates for one page; every page exists in all locales. */
+export function languageAlternates(pathname: string): Record<string, string> {
+  return {
+    ...Object.fromEntries(LOCALES.map((l) => [l, localeUrl(pathname, l)])),
+    'x-default': localeUrl(pathname, 'en'),
+  };
+}

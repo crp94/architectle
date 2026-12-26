@@ -19,6 +19,8 @@
 import type { Architect } from '@/types/architect';
 import type { Building } from '@/types/building';
 import type { Movement } from '@/types/movement';
+import type { Locale } from '@/lib/i18n';
+import { localeUrl } from '@/lib/locale';
 import { SITE_URL } from '@/lib/site';
 
 type JsonLdPerson = {
@@ -56,20 +58,20 @@ function personNode(architect: Architect): JsonLdPerson {
   };
 }
 
-export function architectJsonLd(architect: Architect) {
+export function architectJsonLd(architect: Architect, locale: Locale) {
   return {
     '@context': 'https://schema.org' as const,
     ...personNode(architect),
-    url: `${SITE_URL}/architect/${architect.id}`,
+    url: localeUrl(`/architect/${architect.id}`, locale),
   };
 }
 
-export function buildingJsonLd(building: Building, architect: Architect) {
+export function buildingJsonLd(building: Building, architect: Architect, locale: Locale) {
   const sameAs = wikidataSameAs(building.wikidataId);
   return {
     '@context': 'https://schema.org' as const,
     '@type': 'LandmarksOrHistoricalBuildings' as const,
-    name: building.name.en,
+    name: building.name[locale],
     image: `${SITE_URL}/buildings/${building.id}.avif`,
     dateCreated: String(building.completed ?? building.inception),
     ...(sameAs ? { sameAs } : {}),
@@ -84,7 +86,7 @@ export function buildingJsonLd(building: Building, architect: Architect) {
       longitude: building.location.lon,
     },
     creator: personNode(architect),
-    url: `${SITE_URL}/building/${building.id}`,
+    url: localeUrl(`/building/${building.id}`, locale),
   };
 }
 
@@ -98,16 +100,16 @@ function movementSameAs(movement: Movement): string | undefined {
   return movement.sources.find((s) => s.kind === 'wikidata')?.url;
 }
 
-export function movementJsonLd(movement: Movement) {
+export function movementJsonLd(movement: Movement, locale: Locale) {
   const sameAs = movementSameAs(movement);
   return {
     '@context': 'https://schema.org' as const,
     '@type': 'DefinedTerm' as const,
     name: movement.name,
-    description: movement.blurb.en,
+    description: movement.blurb[locale],
     ...(sameAs ? { sameAs } : {}),
-    inDefinedTermSet: `${SITE_URL}/movements`,
-    url: `${SITE_URL}/movement/${movement.id}`,
+    inDefinedTermSet: localeUrl('/movements', locale),
+    url: localeUrl(`/movement/${movement.id}`, locale),
   };
 }
 
@@ -120,12 +122,13 @@ export function movementJsonLd(movement: Movement) {
  * structured data. If a real search surface is ever added, this is where
  * its `SearchAction` belongs.
  */
-export function websiteJsonLd() {
+export function websiteJsonLd(locale: Locale) {
   return {
     '@context': 'https://schema.org' as const,
     '@type': 'WebSite' as const,
     name: 'Architectle',
-    url: SITE_URL,
+    url: localeUrl('/', locale),
+    inLanguage: locale,
   };
 }
 

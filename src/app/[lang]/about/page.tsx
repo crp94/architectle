@@ -2,32 +2,17 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { theme } from '@/lib/theme';
 import { t, type Locale } from '@/lib/i18n';
-import { localeHref, resolveLocale, type LocaleSearchParams } from '@/lib/locale';
+import { localeHref } from '@/lib/locale';
+import { localeParam, pageMetadata } from '@/lib/page';
 import { LocaleSwitcher } from '@/components/game/LocaleSwitcher';
 import { SectionRule } from '@/components/ui/SectionRule';
-import { SITE_URL } from '@/lib/site';
 import { ABOUT_SECTIONS, type AboutSection } from './content';
 
-const ABOUT_URL = `${SITE_URL}/about`;
-
-export async function generateMetadata({ searchParams }: { searchParams: Promise<LocaleSearchParams> }): Promise<Metadata> {
-  const locale = resolveLocale((await searchParams).lang);
-  const title = t(locale, 'navAbout');
-  const description = t(locale, 'metaAboutDescription');
-  return {
-    title,
-    description,
-    alternates: { canonical: ABOUT_URL },
-    openGraph: {
-    title,
-    description,
-    url: ABOUT_URL,
-    type: 'website',
-    siteName: 'Architectle',
-    locale: 'en_US',
-    },
-    twitter: { card: 'summary_large_image', title, description },
-  };
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const locale = await localeParam(params);
+  return pageMetadata({
+    pathname: '/about', locale, title: t(locale, 'navAbout'), description: t(locale, 'metaAboutDescription'),
+  });
 }
 
 function Section({ section, locale }: { section: AboutSection; locale: Locale }) {
@@ -59,9 +44,8 @@ function Section({ section, locale }: { section: AboutSection; locale: Locale })
   );
 }
 
-export default async function AboutPage({ searchParams }: { searchParams: Promise<LocaleSearchParams> }) {
-  const params = await searchParams;
-  const LOCALE = resolveLocale(params.lang);
+export default async function AboutPage({ params }: { params: Promise<{ lang: string }> }) {
+  const locale = await localeParam(params);
   return (
     <main className="flex flex-1 flex-col bg-paper">
       <div
@@ -73,27 +57,27 @@ export default async function AboutPage({ searchParams }: { searchParams: Promis
         }}
       >
         <Link
-          href={localeHref('/', LOCALE)}
+          href={localeHref('/', locale)}
           className="text-xs uppercase tracking-[0.2em] text-accent no-underline"
           style={{ fontFamily: theme.type.ui }}
         >
-          {t(LOCALE, 'appTitle')}
+          {t(locale, 'appTitle')}
         </Link>
         <h1 className="text-3xl leading-tight text-ink md:text-4xl" style={{ fontFamily: theme.type.display }}>
-          {t(LOCALE, 'navAbout')}
+          {t(locale, 'navAbout')}
         </h1>
         <p
           className="text-sm text-ink"
           style={{ fontFamily: theme.type.body }}
         >
-          {t(LOCALE, 'appTagline')}
+          {t(locale, 'appTagline')}
         </p>
-        <LocaleSwitcher locale={LOCALE} pathname="/about" searchParams={params} />
+        <LocaleSwitcher locale={locale} pathname="/about" />
       </div>
 
       <div className="flex flex-col gap-10 px-6 py-8 md:px-10 md:py-10">
         {ABOUT_SECTIONS.map((section) => (
-          <Section key={section.id} section={section} locale={LOCALE} />
+          <Section key={section.id} section={section} locale={locale} />
         ))}
       </div>
     </main>

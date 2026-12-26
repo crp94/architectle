@@ -2,17 +2,18 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { architectsByMovement, buildingsByMovement, movementById, referencedMovementIds } from '@/lib/archive';
 import { breadcrumbJsonLd, movementJsonLd } from '@/lib/jsonld';
-import { SITE_URL } from '@/lib/site';
 import { t } from '@/lib/i18n';
-import { resolveLocale, type LocaleSearchParams } from '@/lib/locale';
+import { localeUrl } from '@/lib/locale';
+import { localeParam, metaDescription, pageMetadata } from '@/lib/page';
 import { theme } from '@/lib/theme';
 import { familyLabel } from '@/lib/facts';
 import { ArchiveNav } from '@/components/archive/ArchiveNav';
 import { BuildingCard } from '@/components/archive/BuildingCard';
+import { Sources } from '@/components/archive/Sources';
 import { LinkList } from '@/components/archive/LinkList';
 import { SectionRule } from '@/components/ui/SectionRule';
 
-type Params = { slug: string };
+type Params = { lang: string; slug: string };
 
 // Only movements actually referenced by an architect in the pool get a
 // page (src/lib/archive.ts's `referencedMovementIds`) — src/data/movements.ts
@@ -22,57 +23,52 @@ export function generateStaticParams() {
   return referencedMovementIds().map((id) => ({ slug: id }));
 }
 
-export async function generateMetadata({ params, searchParams }: { params: Promise<Params>; searchParams: Promise<LocaleSearchParams> }): Promise<Metadata> {
-  const locale = resolveLocale((await searchParams).lang);
+export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
+  const locale = await localeParam(params);
   const { slug } = await params;
   const movement = movementById(slug);
   if (!movement) return {};
-
-  const title = t(locale, 'metaArchiveTitle', { name: movement.name });
-  const description = (movement.blurb[locale] ?? movement.blurb.en).slice(0, 155);
-  const url = `${SITE_URL}/movement/${movement.id}`;
-
-  return {
-    title,
-    description,
-    alternates: { canonical: url },
-    openGraph: { title, description, url, type: 'website', siteName: 'Architectle', locale: 'en_US' },
-    twitter: { card: 'summary_large_image', title, description },
-  };
+  const work = buildingsByMovement(slug)[0];
+  return pageMetadata({
+    pathname: `/movement/${slug}`,
+    locale,
+    title: t(locale, 'metaMovementTitle', { name: movement.name }),
+    description: metaDescription(movement.blurb[locale]),
+    image: work && { url: `/og/${work.id}.jpg`, alt: work.name[locale] },
+  });
 }
 
-export default async function MovementPage({ params, searchParams }: { params: Promise<Params>; searchParams: Promise<LocaleSearchParams> }) {
-  const localeParams = await searchParams;
-  const LOCALE = resolveLocale(localeParams.lang);
+export default async function MovementPage({ params }: { params: Promise<Params> }) {
+  const locale = await localeParam(params);
   const { slug } = await params;
   const movement = movementById(slug);
   if (!movement) notFound();
 
   const architects = architectsByMovement(movement.id);
   const buildings = buildingsByMovement(movement.id);
-  const span = `${movement.approxSpan.start}–${movement.approxSpan.end ?? t(LOCALE, 'archiveOngoing')}`;
+  const span = `${movement.approxSpan.start}–${movement.approxSpan.end ?? t(locale, 'archiveOngoing')}`;
 
   return (
     <main className="flex flex-1 flex-col bg-paper">
-      <ArchiveNav locale={LOCALE} pathname={`/movement/${slug}`} searchParams={localeParams} />
+      <ArchiveNav locale={locale} pathname={`/movement/${slug}`} />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(movementJsonLd(movement)) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(movementJsonLd(movement, locale)) }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(breadcrumbJsonLd([
-            { name: t(LOCALE, 'appTitle'), url: SITE_URL },
-            { name: t(LOCALE, 'navMovementsLink'), url: `${SITE_URL}/movements` },
-            { name: movement.name, url: `${SITE_URL}/movement/${movement.id}` },
+            { name: t(locale, 'appTitle'), url: localeUrl('/', locale) },
+            { name: t(locale, 'navMovementsLink'), url: localeUrl(`/movements`, locale) },
+            { name: movement.name, url: localeUrl(`/movement/${movement.id}`, locale) },
           ])),
         }}
       />
       <article className="flex flex-col gap-8 p-4 md:p-8">
         <div className="flex flex-col gap-1">
           <p className="text-xs uppercase tracking-[0.2em] text-accent" style={{ fontFamily: theme.type.ui }}>
-            {t(LOCALE, 'navMovementsLink')}
+            {t(locale, 'navMovementsLink')}
           </p>
           <h1
             data-testid="archive-headline"
@@ -82,39 +78,40 @@ export default async function MovementPage({ params, searchParams }: { params: P
             {movement.name}
           </h1>
           <p className="text-xs uppercase tracking-wide opacity-70" style={{ fontFamily: theme.type.ui }}>
-            {t(LOCALE, 'archiveFamily')}: {familyLabel(movement.family, LOCALE)} · {t(LOCALE, 'archiveApproxSpan')}: {span}
+            {t(locale, 'archiveFamily')}: {familyLabel(movement.family, locale)} · {t(locale, 'archiveApproxSpan')}: {span}
           </p>
         </div>
 
         <p className="max-w-[70ch] text-sm leading-relaxed" style={{ fontFamily: theme.type.body }}>
-          {movement.blurb[LOCALE] ?? movement.blurb.en}
+          {movement.blurb[locale] ?? movement.blurb.en}
         </p>
 
         <section className="flex flex-col gap-3">
-          <SectionRule label={t(LOCALE, 'navArchitectsLink')} />
+          <SectionRule label={t(locale, 'navArchitectsLink')} />
           {architects.length > 0 ? (
             <LinkList
               testId="archive-movement-architects"
-              locale={LOCALE}
+              locale={locale}
               items={architects.map((a) => ({ href: `/architect/${a.id}`, label: a.name }))}
             />
           ) : (
-            <p className="text-sm">{t(LOCALE, 'archiveNoContemporaries')}</p>
+            <p className="text-sm">{t(locale, 'archiveNoContemporaries')}</p>
           )}
         </section>
 
         <section className="flex flex-col gap-3">
-          <SectionRule label={t(LOCALE, 'navBuildingsLink')} />
+          <SectionRule label={t(locale, 'navBuildingsLink')} />
           {buildings.length > 0 ? (
             <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
               {buildings.map((b) => (
-                <BuildingCard key={b.id} building={b} locale={LOCALE} />
+                <BuildingCard key={b.id} building={b} locale={locale} />
               ))}
             </ul>
           ) : (
-            <p className="text-sm">{t(LOCALE, 'archiveNoBuildings')}</p>
+            <p className="text-sm">{t(locale, 'archiveNoBuildings')}</p>
           )}
         </section>
+        <Sources sources={movement.sources} locale={locale} />
       </article>
     </main>
   );
