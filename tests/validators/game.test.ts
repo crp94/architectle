@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { validateGame, type GameContent } from '@/scripts/validators/game';
+import { detailKey } from '@/scripts/gameFiles';
 import { validPool } from '../fixtures/pool';
 
 const ls = (s: string) => ({ en: s, es: s, it: s });
@@ -17,6 +18,11 @@ describe('validateGame', () => {
     expect(rules({})).toEqual([]);
     const all = validateGame(validPool(), { buildingIds: ['b1'], architectIds: [], details: { b1: good }, practice: {} }, '/nowhere');
     expect(all.map((v) => v.rule)).toEqual(Array(3).fill('detail-cut-exists'));
+  });
+  it('asks for new cuts when the photo is replaced', () => {
+    const image = { commonsFile: 'Old.jpg' };
+    const before = detailKey({ id: 'b1', image }, good[0]);
+    expect(detailKey({ id: 'b1', image: { commonsFile: 'New.jpg' } }, good[0])).not.toBe(before);
   });
   it('requires three or four details with labels that differ', () => {
     expect(rules({ details: {} })).toContain('details-count');

@@ -14,6 +14,8 @@ export type GuessFieldProps = {
   roster: GameArchitect[];
   onGuess: (architect: GameArchitect) => void;
   guessedIds?: ReadonlySet<string>;
+  /** The names are already on screen, so a wrong one needs no link to them. */
+  listed?: boolean;
 };
 
 const MAX_SUGGESTIONS = 6;
@@ -21,7 +23,7 @@ const MAX_SUGGESTIONS = 6;
 type Notice = { key: 'rosterRejection' | 'alreadyGuessed' | 'severalMatch'; name: string; n?: number };
 
 /** The guess box: a combobox over every architect the game accepts. */
-export function GuessField({ locale, roster, onGuess, guessedIds = new Set() }: GuessFieldProps) {
+export function GuessField({ locale, roster, onGuess, guessedIds = new Set(), listed = false }: GuessFieldProps) {
   const [value, setValue] = useState('');
   const [active, setActive] = useState(-1);
   const [notice, setNotice] = useState<Notice | null>(null);
@@ -53,7 +55,9 @@ export function GuessField({ locale, roster, onGuess, guessedIds = new Set() }: 
       choose(suggestions[active]);
       return;
     }
-    const result = resolveGuess(roster, typed);
+    // Judge what was typed against the names still in play, as the list does.
+    const open = resolveGuess(roster.filter((a) => !guessedIds.has(a.id)), typed);
+    const result = open.kind === 'none' ? resolveGuess(roster, typed) : open;
     if (result.kind === 'match') choose(result.architect);
     else if (result.kind === 'ambiguous') setNotice({ key: 'severalMatch', name: typed, n: result.count });
     else setNotice({ key: 'rosterRejection', name: typed });
@@ -131,7 +135,7 @@ export function GuessField({ locale, roster, onGuess, guessedIds = new Set() }: 
       </div>
       <p role="status" data-testid="guess-notice" className="text-sm empty:hidden" style={{ fontFamily: theme.type.ui }}>
         {notice && t(locale, notice.key, { name: notice.name, n: notice.n ?? 0 })}
-        {notice?.key === 'rosterRejection' && (
+        {notice?.key === 'rosterRejection' && !listed && (
           <>
             {' '}
             <Link href={localeHref('/architects', locale)} target="_blank" className="underline">

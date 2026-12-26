@@ -36,6 +36,14 @@ async function text(value: string, size: number, maxWidth: number, colour: strin
   return { input: fitted.data, width: fitted.info.width, height: fitted.info.height };
 }
 
+/** The font has Latin letters only; another script would print as boxes. */
+const latin = (s: string) => !/[^\u0000-\u024f\u1e00-\u1eff\u2010-\u2027]/.test(s);
+
+/** Who took the photo, or where Commons says so when we cannot write it. */
+function credited(image: (typeof BUILDINGS)[number]['image']): string {
+  return latin(image.photographer) ? image.photographer : decodeURI(image.sourceUrl).replace(/^https:\/\//, '').replace(/_/g, ' ');
+}
+
 const names = new Map(ARCHITECTS.map((a) => [a.id, a.name]));
 
 async function buildingImages(b: (typeof BUILDINGS)[number]): Promise<void> {
@@ -48,7 +56,7 @@ async function buildingImages(b: (typeof BUILDINGS)[number]): Promise<void> {
   const [title, architect, credit, brand] = await Promise.all([
     text(b.name.en, 46, W - 80, paper),
     text(names.get(b.architectId) ?? '', 28, W - 420, paper),
-    text(`${b.image.photographer}, ${b.image.license}, ${t('en', 'provenanceModified').toLowerCase()}`, 16, 420, paper),
+    text(`${credited(b.image)}, ${b.image.license}, ${t('en', 'provenanceModified').toLowerCase()}`, 16, 420, paper),
     text('Architectle', 28, 300, paper),
   ]);
   await sharp({ create: { width: W, height: H, channels: 3, background: ink } })

@@ -19,9 +19,9 @@ export function photoKey(buildingId: string): string {
   return createHash('sha256').update(`architectle:${buildingId}`).digest('hex').slice(0, 12);
 }
 
-/** File name of one cut detail, tied to exactly where it was cut. */
-export function detailKey(buildingId: string, d: { x: number; y: number; w: number }): string {
-  return photoKey(`${buildingId}:${d.x}:${d.y}:${d.w}`);
+/** File name of one cut detail, tied to its photo and exactly where it was cut. */
+export function detailKey(b: { id: string; image: Pick<ImageRecord, 'commonsFile'> }, d: { x: number; y: number; w: number }): string {
+  return photoKey(`${b.id}:${b.image.commonsFile}:${d.x}:${d.y}:${d.w}`);
 }
 
 function gameImage({
@@ -72,7 +72,7 @@ function gameData(pool: Pool, source: Building[]): GameData {
     image: gameImage(b.image),
     extraImages: (b.extraImages ?? []).map(gameImage),
     details: (CURATED_DETAILS[b.id] ?? []).map((d) => ({
-      ...detailRect(d, b.image.width / b.image.height), file: detailKey(b.id, d), label: d.label,
+      ...detailRect(d, b.image.width / b.image.height), file: detailKey(b, d), label: d.label,
     })),
   }));
 

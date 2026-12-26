@@ -34,7 +34,7 @@ export function validateGame(
       if (r.x < 0 || r.y < 0 || r.w <= 0 || r.x + r.w > 1 + EPSILON || r.y + r.h > 1 + EPSILON) {
         fail('detail-in-bounds', id, `detail ${i + 1} leaves the photo`);
       }
-      if (!existsSync(path.join(detailDir, `${detailKey(id, d)}.avif`))) {
+      if (!existsSync(path.join(detailDir, `${detailKey(b, d)}.avif`))) {
         fail('detail-cut-exists', id, `detail ${i + 1} has no picture; run npm run data:details`);
       }
       for (const l of LOCALES) {

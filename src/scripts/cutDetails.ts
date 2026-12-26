@@ -34,7 +34,7 @@ async function main(): Promise<void> {
   for (const [n, [id, details]] of entries.entries()) {
     const building = buildings.get(id);
     if (!building) throw new Error(`details given for unknown building "${id}"`);
-    const cuts = details.map((d) => ({ d, file: `${detailKey(id, d)}.avif` }));
+    const cuts = details.map((d) => ({ d, file: `${detailKey(building, d)}.avif` }));
     cuts.forEach(({ file }) => wanted.add(file));
     const missing = cuts.filter(({ file }) => !existsSync(path.join(DETAIL_DIR, file)));
     if (missing.length === 0) continue;

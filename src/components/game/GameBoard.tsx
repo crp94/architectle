@@ -79,6 +79,7 @@ export function GameBoard({
           roster={roster}
           onGuess={guess}
           guessedIds={guessedIds}
+          listed={themed !== undefined}
         />
         {themed && <NameList roster={roster} guessed={guessedIds} onGuess={guess} locale={locale} />}
         <p role="status" data-testid="round-status" className="text-sm" style={{ fontFamily: theme.type.ui }}>

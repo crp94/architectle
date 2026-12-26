@@ -47,6 +47,21 @@ describe('GuessField', () => {
     expect(onGuess).toHaveBeenCalledTimes(1);
   });
 
+  it('reads a shared first name as the one still in play', () => {
+    const onGuess = setup(new Set(['frank-gehry']));
+    type('frank');
+    submit();
+    expect(onGuess).toHaveBeenCalledWith(gameArchitect('frank-lloyd-wright'));
+  });
+
+  it('does not send a themed round to another list', () => {
+    render(<GuessField locale="en" roster={GAME_ROSTER} onGuess={vi.fn()} listed />);
+    type('Nobody Real');
+    submit();
+    expect(screen.getByTestId('guess-notice').textContent).toContain('Nobody Real');
+    expect(screen.queryByRole('link')).toBeNull();
+  });
+
   it('says so, and spends nothing, for a repeat or an unknown name', () => {
     const onGuess = setup(new Set(['peter-zumthor']));
     type('Peter Zumthor');
