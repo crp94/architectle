@@ -93,7 +93,7 @@ export function Viewer({ building, looks, canLook, onLook, locale }: ViewerProps
               >
                 {open ? picture(look, '') : <span aria-hidden="true" className="text-lg">{offered ? '+' : ''}</span>}
               </span>
-              <span className="[overflow-wrap:anywhere]">{name}</span>
+              <span className="hyphens-auto [overflow-wrap:anywhere]">{name}</span>
             </button>
           );
         })}

@@ -52,7 +52,7 @@ export function ShareActions({ text, building, locale }: { text: string; buildin
     <div className="flex flex-col gap-3" style={{ fontFamily: theme.type.ui }}>
       <pre
         data-testid="reveal-share-preview"
-        className="border-l-2 border-accent pl-3 text-sm leading-relaxed whitespace-pre-wrap"
+        className="border-l-2 border-accent pl-3 text-sm leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]"
         style={{ fontFamily: theme.type.ui }}
       >
         {text}

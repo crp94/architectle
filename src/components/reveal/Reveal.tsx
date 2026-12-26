@@ -98,7 +98,7 @@ export function Reveal({
         </p>
       </div>
 
-      <div className="grid gap-6 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:items-start md:gap-10">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:items-start md:gap-10">
         <AnnotatedPhoto building={building} notes={story?.notes ?? []} locale={locale} />
 
         <div className="flex flex-col gap-5">

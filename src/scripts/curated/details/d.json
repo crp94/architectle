@@ -309,68 +309,6 @@
    }
   }
  ],
- "kotva-department-store-prague": [
-  {
-   "x": 0.455,
-   "y": 0.168,
-   "w": 0.11,
-   "label": {
-    "en": "Rooflight",
-    "es": "Lucernario",
-    "it": "Lucernario"
-   },
-   "note": {
-    "en": "A low arched band of glazing with close-set bars sits on top of the flat facade.",
-    "es": "Una baja franja acristalada en arco, con barras muy juntas, se apoya sobre la fachada plana.",
-    "it": "Una bassa fascia vetrata ad arco, con montanti fitti, poggia sopra la facciata piana."
-   }
-  },
-  {
-   "x": 0.36,
-   "y": 0.47,
-   "w": 0.14,
-   "label": {
-    "en": "Windows",
-    "es": "Ventanas",
-    "it": "Finestre"
-   },
-   "note": {
-    "en": "Lit windows of equal size sit in a regular dark grid, with racks of clothes visible behind the glass.",
-    "es": "Ventanas iluminadas iguales se alinean en una retícula oscura y regular, con percheros de ropa tras el vidrio.",
-    "it": "Finestre illuminate uguali si allineano in una griglia scura e regolare, con file di abiti dietro i vetri."
-   }
-  },
-  {
-   "x": 0.475,
-   "y": 0.57,
-   "w": 0.13,
-   "label": {
-    "en": "Bays",
-    "es": "Vanos",
-    "it": "Campate"
-   },
-   "note": {
-    "en": "Lower down the openings are wider and taller, divided by thin crossing bars.",
-    "es": "Más abajo los vanos son más anchos y altos, divididos por finas barras que se cruzan.",
-    "it": "Più in basso le aperture sono più larghe e alte, divise da sottili barre incrociate."
-   }
-  },
-  {
-   "x": 0.545,
-   "y": 0.07,
-   "w": 0.12,
-   "label": {
-    "en": "Clock",
-    "es": "Reloj",
-    "it": "Orologio"
-   },
-   "note": {
-    "en": "A large illuminated clock in an arched frame crowns the roofline.",
-    "es": "Un gran reloj iluminado en un marco rematado en arco corona el edificio.",
-    "it": "Un grande orologio illuminato in una cornice ad arco corona l'edificio."
-   }
-  }
- ],
  "zlin-congress-centre": [
   {
    "x": 0.825,
@@ -929,53 +867,6 @@
    }
   }
  ],
- "lum-lima": [
-  {
-   "x": 0.17,
-   "y": 0.69,
-   "w": 0.19,
-   "label": {
-    "en": "Ramp",
-    "es": "Rampa",
-    "it": "Rampa"
-   },
-   "note": {
-    "en": "A plain concrete approach slopes to the entrance, scored with a few thin grooves and left undecorated.",
-    "es": "Un sencillo acceso de hormigón en pendiente lleva a la entrada, marcado con unas pocas ranuras finas y sin decoración.",
-    "it": "Un semplice accesso in calcestruzzo inclinato porta all'ingresso, segnato da poche scanalature sottili e senza decori."
-   }
-  },
-  {
-   "x": 0.0,
-   "y": 0.555,
-   "w": 0.14,
-   "label": {
-    "en": "Boundary",
-    "es": "Lindero",
-    "it": "Confine"
-   },
-   "note": {
-    "en": "A plain wall of pale blocks, trailed by ivy, runs alongside the entrance forecourt.",
-    "es": "Un sencillo muro de bloques claros, con hiedra colgante, bordea la explanada de entrada.",
-    "it": "Un semplice muro di blocchi chiari, con edera ricadente, costeggia il piazzale d'ingresso."
-   }
-  },
-  {
-   "x": 0.303,
-   "y": 0.465,
-   "w": 0.115,
-   "label": {
-    "en": "Walls",
-    "es": "Muros",
-    "it": "Muri"
-   },
-   "note": {
-    "en": "Blunt sand-toned concrete volumes step down at the cliff edge, with hardly any openings or ornament.",
-    "es": "Volúmenes rotundos de hormigón color arena descienden al borde del acantilado, casi sin huecos ni adornos.",
-    "it": "Volumi netti di calcestruzzo color sabbia scendono sul ciglio della scogliera, quasi senza aperture né ornamenti."
-   }
-  }
- ],
  "sady-zoliborskie-estate-warsaw": [
   {
    "x": 0.225,
@@ -1221,53 +1112,6 @@
     "en": "A windowless wall becomes one giant picture, a mosaic of naturally coloured stones gathered across the country.",
     "es": "Un muro sin ventanas se convierte en un cuadro gigante: un mosaico de piedras de color natural reunidas por todo el país.",
     "it": "Una parete senza finestre diventa un unico quadro: un mosaico di pietre dai colori naturali raccolte in tutto il paese."
-   }
-  }
- ],
- "museo-nacional-antropologia-mexico": [
-  {
-   "x": 0.55,
-   "y": 0.83,
-   "w": 0.3,
-   "label": {
-    "en": "Paving",
-    "es": "Pavimento",
-    "it": "Pavimento"
-   },
-   "note": {
-    "en": "Irregular stone paving slabs cover the pavement in the foreground.",
-    "es": "Losas de piedra irregulares pavimentan la acera en primer plano.",
-    "it": "Lastre di pietra irregolari pavimentano il marciapiede in primo piano."
-   }
-  },
-  {
-   "x": 0.66,
-   "y": 0.56,
-   "w": 0.3,
-   "label": {
-    "en": "Planting",
-    "es": "Jardinera",
-    "it": "Aiuola"
-   },
-   "note": {
-    "en": "Clipped green planting and a narrow path run between the pavement and the road.",
-    "es": "Setos recortados y un estrecho camino separan la acera de la calzada.",
-    "it": "Siepi potate e uno stretto vialetto separano il marciapiede dalla strada."
-   }
-  },
-  {
-   "x": 0.36,
-   "y": 0.585,
-   "w": 0.34,
-   "label": {
-    "en": "Spokes",
-    "es": "Radios",
-    "it": "Raggi"
-   },
-   "note": {
-    "en": "Thin metal spokes and a hub belong to a sculpture in the street, not to the museum building.",
-    "es": "Los finos radios metálicos y el buje pertenecen a una escultura de la calle, no al edificio del museo.",
-    "it": "I sottili raggi metallici e il mozzo appartengono a una scultura in strada, non all'edificio del museo."
    }
   }
  ],
@@ -2015,68 +1859,6 @@
    }
   }
  ],
- "mazar-e-quaid": [
-  {
-   "x": 0.4,
-   "y": 0.72,
-   "w": 0.25,
-   "label": {
-    "en": "Bond",
-    "es": "Aparejo",
-    "it": "Apparecchio"
-   },
-   "note": {
-    "en": "White marble laid in a herringbone pattern is almost the only decoration on the wall.",
-    "es": "El mármol blanco colocado en espiga es casi la única decoración del muro.",
-    "it": "Il marmo bianco posato a spina di pesce è quasi l'unica decorazione della parete."
-   }
-  },
-  {
-   "x": 0.47,
-   "y": 0.435,
-   "w": 0.25,
-   "label": {
-    "en": "Parapet",
-    "es": "Pretil",
-    "it": "Parapetto"
-   },
-   "note": {
-    "en": "The cube ends in a flat top and a crisp corner, with no cornice or moulding.",
-    "es": "El cubo acaba en una coronación plana y una arista limpia, sin cornisa ni molduras.",
-    "it": "Il cubo termina con un bordo piatto e uno spigolo netto, senza cornice né modanature."
-   }
-  },
-  {
-   "x": 0.2,
-   "y": 0.195,
-   "w": 0.23,
-   "label": {
-    "en": "Grilles",
-    "es": "Celosías",
-    "it": "Grate"
-   },
-   "note": {
-    "en": "Round-headed openings filled with pierced grilles ring the base of the shallow dome.",
-    "es": "Huecos de medio punto con celosías caladas rodean el arranque de la cúpula rebajada.",
-    "it": "Aperture a tutto sesto chiuse da grate traforate circondano la base della cupola ribassata."
-   }
-  },
-  {
-   "x": 0.16,
-   "y": 0.505,
-   "w": 0.27,
-   "label": {
-    "en": "Arch",
-    "es": "Arco",
-    "it": "Arco"
-   },
-   "note": {
-    "en": "A tall parabolic arch opens the face, its dark lattice screen set against the pale marble.",
-    "es": "Un alto arco parabólico abre la fachada, con una celosía oscura que contrasta con el mármol claro.",
-    "it": "Un alto arco parabolico apre la facciata, con una grata scura che contrasta con il marmo chiaro."
-   }
-  }
- ],
  "kicc-nairobi": [
   {
    "x": 0.43,
@@ -2136,68 +1918,6 @@
     "en": "A broad ribbed cone roofs the amphitheatre, one of the elementary solids of the composition.",
     "es": "Un amplio cono nervado cubre el anfiteatro, uno de los volúmenes elementales de la composición.",
     "it": "Un ampio cono nervato copre l'anfiteatro, uno dei solidi elementari della composizione."
-   }
-  }
- ],
- "eastgate-centre-harare": [
-  {
-   "x": 0.78,
-   "y": 0.22,
-   "w": 0.21,
-   "label": {
-    "en": "Masonry",
-    "es": "Obra",
-    "it": "Muratura"
-   },
-   "note": {
-    "en": "Projecting brick and concrete elements give the walls a deep, rugged relief that keeps openings shaded.",
-    "es": "Cuerpos salientes de ladrillo y hormigón dan a los muros un relieve profundo y rugoso que sombrea los huecos.",
-    "it": "Elementi sporgenti in mattoni e cemento danno ai muri un rilievo profondo e ruvido che ombreggia le aperture."
-   }
-  },
-  {
-   "x": 0.33,
-   "y": 0.02,
-   "w": 0.26,
-   "label": {
-    "en": "Beams",
-    "es": "Vigas",
-    "it": "Travi"
-   },
-   "note": {
-    "en": "Green painted steel beams and braces span overhead between the two ranges.",
-    "es": "Vigas y tirantes de acero pintados de verde cruzan en lo alto entre los dos bloques.",
-    "it": "Travi e controventi in acciaio dipinti di verde passano in alto tra i due corpi di fabbrica."
-   }
-  },
-  {
-   "x": 0.22,
-   "y": 0.185,
-   "w": 0.28,
-   "label": {
-    "en": "Walkway",
-    "es": "Pasarela",
-    "it": "Passerella"
-   },
-   "note": {
-    "en": "A steel bridge with an open grated deck crosses the space and lets daylight fall through.",
-    "es": "Un puente de acero con piso de rejilla cruza el espacio y deja que la luz caiga a través de él.",
-    "it": "Un ponte d'acciaio con piano grigliato attraversa lo spazio e lascia filtrare la luce."
-   }
-  },
-  {
-   "x": 0.5,
-   "y": 0.335,
-   "w": 0.18,
-   "label": {
-    "en": "Lifts",
-    "es": "Ascensores",
-    "it": "Ascensori"
-   },
-   "note": {
-    "en": "A pale green lift tower and exposed stairs stand free in the tall atrium between the two blocks.",
-    "es": "Una torre de ascensores verde claro y escaleras vistas se alzan exentas en el alto atrio entre los dos bloques.",
-    "it": "Una torre ascensori verde chiaro e scale a vista si alzano libere nell'alto atrio tra i due blocchi."
    }
   }
  ],
@@ -2570,68 +2290,6 @@
     "en": "Low earthen domes rise above the parapet, showing the vaulted rooms beneath, built on palm-timber ribs.",
     "es": "Cúpulas bajas de tierra asoman sobre el pretil y delatan salas abovedadas sobre nervios de palma.",
     "it": "Basse cupole di terra spuntano sopra il parapetto e rivelano sale voltate su costole di palma."
-   }
-  }
- ],
- "fort-jesus-mombasa": [
-  {
-   "x": 0.265,
-   "y": 0.505,
-   "w": 0.13,
-   "label": {
-    "en": "Loopholes",
-    "es": "Aspilleras",
-    "it": "Feritoie"
-   },
-   "note": {
-    "en": "A row of small openings runs high along a long, weathered wall.",
-    "es": "Una hilera de pequeñas aberturas recorre en lo alto un largo muro desgastado.",
-    "it": "Una fila di piccole aperture corre in alto lungo un muro lungo e consunto."
-   }
-  },
-  {
-   "x": 0.495,
-   "y": 0.575,
-   "w": 0.11,
-   "label": {
-    "en": "Render",
-    "es": "Revoco",
-    "it": "Intonaco"
-   },
-   "note": {
-    "en": "Patchy lime render covers coral-rag masonry, worn and stained over centuries.",
-    "es": "Un revoco de cal a manchas cubre la mampostería de coral, gastada y teñida por los siglos.",
-    "it": "Un intonaco di calce a chiazze copre la muratura di corallo, consunta e macchiata dai secoli."
-   }
-  },
-  {
-   "x": 0.555,
-   "y": 0.5,
-   "w": 0.165,
-   "label": {
-    "en": "Bastion",
-    "es": "Baluarte",
-    "it": "Bastione"
-   },
-   "note": {
-    "en": "The rampart turns at an angle here, part of a bastioned plan that let one stretch cover another with fire.",
-    "es": "La muralla quiebra aquí en ángulo, parte de una traza abaluartada en la que un tramo cubría a otro con su fuego.",
-    "it": "Qui la muraglia piega ad angolo, parte di un impianto bastionato in cui un tratto copriva l'altro col fuoco."
-   }
-  },
-  {
-   "x": 0.39,
-   "y": 0.43,
-   "w": 0.13,
-   "label": {
-    "en": "Parapet",
-    "es": "Pretil",
-    "it": "Parapetto"
-   },
-   "note": {
-    "en": "A toothed parapet crowns a raised section of the massive rampart.",
-    "es": "Un pretil dentado corona un tramo elevado de la maciza muralla.",
-    "it": "Un parapetto dentellato corona un tratto rialzato del massiccio bastione."
    }
   }
  ],

@@ -92,12 +92,15 @@ test('plays a past puzzle without touching the streak', async ({ page }) => {
 });
 
 test('plays a themed round from the list of names, and saves its picture', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 });
   await page.goto('/themes');
   await page.getByRole('link', { name: /Africa/ }).click();
   await page.getByTestId('name-list').locator('summary').click();
   const names = page.getByTestId('name-list').getByRole('button');
   for (let i = 0; i < 6 && await page.getByTestId('game-board').isVisible(); i += 1) await names.nth(i).click();
   await expect(page.getByTestId('reveal')).toBeVisible();
+  // The long link in the share text must not push the page sideways.
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(360);
   const download = page.waitForEvent('download');
   await page.getByTestId('reveal-save-image').click();
   expect((await download).suggestedFilename()).toBe('architectle.png');

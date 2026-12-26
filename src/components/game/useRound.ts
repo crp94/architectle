@@ -89,6 +89,8 @@ function persist(round: Round, mode: Mode): void {
  */
 export function useRound({ mode, puzzle, buildings = GAME_BUILDINGS }: RoundOptions) {
   const seen = useRef(new Set<string>());
+  /** The day a daily round was finished in this tab, as its puzzle number. */
+  const finishedOn = useRef<number | null>(null);
   const [round, setRound] = useState<Round | null>(null);
   const [stats, setStats] = useState<Stats | null>(null);
 
@@ -109,7 +111,11 @@ export function useRound({ mode, puzzle, buildings = GAME_BUILDINGS }: RoundOpti
     const sync = () => {
       const today = puzzleNumber(new Date());
       setRound((current) => {
-        const number = current?.puzzle && current.guesses.length > 0 ? current.puzzle : today;
+        // A round under way is never taken away, and a result stays up for
+        // the day it was reached; after that the tab moves on to today.
+        const keep = current?.puzzle && current.guesses.length > 0
+          && (!outcomeOf(current).finished || finishedOn.current === today);
+        const number = keep && current.puzzle ? current.puzzle : today;
         const fresh = dailyRound(number);
         return current?.puzzle === number && current.guesses.length + current.looks.length >= fresh.guesses.length + fresh.looks.length ? current : fresh;
       });
@@ -131,7 +137,10 @@ export function useRound({ mode, puzzle, buildings = GAME_BUILDINGS }: RoundOpti
     setRound(next);
     persist(next, mode);
     const outcome = outcomeOf(next);
-    if (mode === 'daily' && next.puzzle !== null && outcome.finished) setStats(recordResult(next.puzzle, outcome.solved, next.guesses.length));
+    if (mode === 'daily' && next.puzzle !== null && outcome.finished) {
+      finishedOn.current = puzzleNumber(new Date());
+      setStats(recordResult(next.puzzle, outcome.solved, next.guesses.length));
+    }
   }, [round, mode]);
 
   const look = useCallback((choice: Look) => {

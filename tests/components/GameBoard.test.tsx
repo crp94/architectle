@@ -158,6 +158,15 @@ describe('GameBoard', () => {
     guess(gameArchitect(building.architectId)!.name);
     expect(screen.getByTestId('reveal-share-preview').textContent).toContain(`#${tonight} `);
     expect(saved().puzzleNumber).toBe(tonight);
+
+    // Coming back the same day, the result is still there to share.
+    act(() => { document.dispatchEvent(new Event('visibilitychange')); });
+    expect(screen.getByTestId('reveal')).toBeTruthy();
+    // The day after, a tab left open deals that day's puzzle.
+    vi.setSystemTime(new Date(2026, 8, 12, 9, 0));
+    act(() => { document.dispatchEvent(new Event('visibilitychange')); });
+    expect(screen.queryByTestId('reveal')).toBeNull();
+    expect(screen.getByTestId('game-board')).toBeTruthy();
     cleanup();
 
     render(<GameBoard mode="daily" locale="en" />);
