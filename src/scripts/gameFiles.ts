@@ -43,10 +43,12 @@ function casts(pool: Pool): { main: PhotographedBuilding[]; guests: Photographed
 
 /** Which curated records the game uses, and the extra material they need. */
 export function gameContent(pool: Pool): GameContent {
-  const { main, guests } = casts(pool);
+  const { guests } = casts(pool);
+  const featured = new Set(FEATURED_ARCHITECT_IDS);
   return {
-    // Listed ids too, so a guest that left the pool is reported.
-    buildingIds: [...new Set([...main.map((b) => b.id), ...GUEST_BUILDING_IDS])],
+    // Every building the game counts on, so one that lost its photo or left the
+    // pool is reported instead of dropping out of the puzzles.
+    buildingIds: [...new Set([...pool.buildings.filter((b) => featured.has(b.architectId)).map((b) => b.id), ...GUEST_BUILDING_IDS])],
     architectIds: [...new Set([...FEATURED_ARCHITECT_IDS, ...guests.map((b) => b.architectId)])],
     details: CURATED_DETAILS,
     practice: PRACTICE,
