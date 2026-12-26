@@ -1,16 +1,19 @@
-import { familyOf } from '@/data/movements';
+import { familyOf } from '@/lib/movementIndex';
 import type { Architect } from '@/types/architect';
 
-export type MovementResult = 'EXACT' | 'SHARED' | 'FAMILY' | 'NONE';
+export type MovementResult = 'EXACT' | 'SHARED' | 'FAMILY' | 'NONE' | 'UNKNOWN';
 
-export function compareMovement(guess: Architect, target: Architect): MovementResult {
+type Movements = Pick<Architect, 'movements'>;
+
+export function compareMovement(guess: Movements, target: Movements): MovementResult {
   const guessMovements = guess.movements;
   const targetMovements = target.movements;
 
   // The absence of a movement label is not evidence of anything, even when
-  // both architects lack one — never treat two 'unaffiliated' as a match.
+  // both architects lack one: never treat two 'unaffiliated' as a match, and
+  // never report a label's absence as the two being unrelated.
   if (guessMovements === 'unaffiliated' || targetMovements === 'unaffiliated') {
-    return 'NONE';
+    return 'UNKNOWN';
   }
 
   // Validate every movement id up front so an unknown id always throws,
