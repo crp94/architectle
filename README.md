@@ -30,7 +30,8 @@ validated complete across all three at build time.
 
 ## Licence
 
-MIT — see [`LICENSE`](./LICENSE).
+MIT — see [`LICENSE`](./LICENSE). The fonts in
+[`src/fonts`](./src/fonts/README.md) are under the SIL Open Font License.
 
 ## Tech stack
 
