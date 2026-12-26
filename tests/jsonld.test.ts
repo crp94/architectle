@@ -65,7 +65,7 @@ describe('buildingJsonLd', () => {
     expect(node.geo).toEqual({ '@type': 'GeoCoordinates', latitude: 43.7727, longitude: 11.25582 });
 
     // image must be an ABSOLUTE url, not a bare path.
-    expect(node.image.startsWith(SITE_URL)).toBe(true);
+    expect(node.image!.startsWith(SITE_URL)).toBe(true);
     expect(node.image).toContain('cupola-di-santa-maria-del-fiore');
 
     // creator is a nested Person carrying the architect's Wikidata sameAs.

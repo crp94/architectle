@@ -6,6 +6,7 @@ import { createRequire } from 'node:module';
 import { existsSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { hasPhoto, type PhotographedBuilding } from '@/types/building';
 import { ARCHITECTS, BUILDINGS } from '@/lib/pool';
 import { LOCALES, t } from '@/lib/i18n';
 import { theme } from '@/lib/theme';
@@ -40,13 +41,13 @@ async function text(value: string, size: number, maxWidth: number, colour: strin
 const latin = (s: string) => !/[^\u0000-\u024f\u1e00-\u1eff\u2010-\u2027]/.test(s);
 
 /** Who took the photo, or where Commons says so when we cannot write it. */
-function credited(image: (typeof BUILDINGS)[number]['image']): string {
+function credited(image: PhotographedBuilding['image']): string {
   return latin(image.photographer) ? image.photographer : decodeURI(image.sourceUrl).replace(/^https:\/\//, '').replace(/_/g, ' ');
 }
 
 const names = new Map(ARCHITECTS.map((a) => [a.id, a.name]));
 
-async function buildingImages(b: (typeof BUILDINGS)[number], brand: Awaited<ReturnType<typeof text>>): Promise<void> {
+async function buildingImages(b: PhotographedBuilding, brand: Awaited<ReturnType<typeof text>>): Promise<void> {
   const thumb = `public/t/${b.id}.avif`;
   const card = `public/og/${b.id}.jpg`;
   if (existsSync(thumb) && existsSync(card)) return;
@@ -95,7 +96,7 @@ async function main(): Promise<void> {
   const [narrow, wide] = await Promise.all(['iiii', 'WWWW'].map((v) => text(v, 40, W, theme.color.ink)));
   if (wide.width <= narrow.width * 1.5) throw new Error('share cards: the font did not load');
   const brand = await text('Architectle', 28, 300, theme.color.paper);
-  const jobs = [...LOCALES.map((l) => () => siteCard(l)), ...BUILDINGS.map((b) => () => buildingImages(b, brand))];
+  const jobs = [...LOCALES.map((l) => () => siteCard(l)), ...BUILDINGS.filter(hasPhoto).map((b) => () => buildingImages(b, brand))];
   const worker = async () => {
     for (let job = jobs.shift(); job; job = jobs.shift()) await job();
   };

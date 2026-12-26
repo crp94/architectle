@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { validateGame, type GameContent } from '@/scripts/validators/game';
-import { detailKey } from '@/scripts/gameFiles';
+import { detailKey, gameContent } from '@/scripts/gameFiles';
+import { FEATURED_ARCHITECT_IDS } from '@/scripts/curated/featured';
 import { validPool } from '../fixtures/pool';
 
 const ls = (s: string) => ({ en: s, es: s, it: s });
@@ -23,6 +24,17 @@ describe('validateGame', () => {
     const image = { commonsFile: 'Old.jpg' };
     const before = detailKey({ id: 'b1', image }, good[0]);
     expect(detailKey({ id: 'b1', image: { commonsFile: 'New.jpg' } }, good[0])).not.toBe(before);
+  });
+  it('refuses a building without a photo', () => {
+    const pool = validPool();
+    pool.buildings[0].image = null;
+    const content = { buildingIds: [pool.buildings[0].id], architectIds: [], details: {}, practice: {} };
+    expect(validateGame(pool, content, '/nowhere').map((v) => v.rule)).toEqual(['game-building-photo']);
+  });
+  it('still checks a daily building that lost its photo', () => {
+    const pool = validPool();
+    pool.buildings[0] = { ...pool.buildings[0], architectId: FEATURED_ARCHITECT_IDS[0], image: null };
+    expect(gameContent(pool).buildingIds).toContain(pool.buildings[0].id);
   });
   it('requires three or four details with labels that differ', () => {
     expect(rules({ details: {} })).toContain('details-count');

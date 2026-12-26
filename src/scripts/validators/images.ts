@@ -71,9 +71,9 @@ export function validateImages(pool: Pool): Violation[] {
   const buildingsByCommonsFile = new Map<string, string[]>();
 
   for (const b of pool.buildings) {
-    checkImage(b.image, b.id, 'image', out);
+    if (b.image) checkImage(b.image, b.id, 'image', out);
 
-    const allFiles = [b.image.commonsFile];
+    const allFiles = b.image ? [b.image.commonsFile] : [];
     for (const [i, extra] of (b.extraImages ?? []).entries()) {
       checkImage(extra, b.id, `extraImages[${i}]`, out);
       allFiles.push(extra.commonsFile);

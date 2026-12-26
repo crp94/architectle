@@ -44,3 +44,14 @@ test('keeps old addresses working', async ({ request }) => {
   expect((await target('/building/nowhere'))[0]).toBe(404);
   expect((await target('/fr'))[0]).toBe(404);
 });
+
+test('describes a building whose photo may not be published, without one', async ({ page }) => {
+  await page.goto('/es/building/harpa-reykjavik');
+  await expect(page.getByTestId('no-photo')).toBeVisible();
+  await expect(page.getByTestId('archive-photo')).toHaveCount(0);
+  await expect(page.getByTestId('sources')).toBeVisible();
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /\/og\/site-es\.jpg$/);
+  for (const path of ['/buildings/harpa-reykjavik.avif', '/t/harpa-reykjavik.avif', '/og/harpa-reykjavik.jpg']) {
+    expect((await page.request.get(path)).status(), path).toBe(404);
+  }
+});

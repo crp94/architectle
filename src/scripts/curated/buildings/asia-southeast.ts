@@ -13,7 +13,9 @@ import type { Building } from '@/types/building';
 // 1 January 2023. Where FoP is absent, only buildings whose architect's
 // copyright has expired are used (Philippines: buildings completed before
 // 14 November 1972 were never protected; Myanmar and Cambodia: life + 50;
-// Indonesia: life + 70).
+// Indonesia: life + 70). Photographs that rested on those exceptions were
+// taken down in December 2026 (`image: null`); only the age of a building or
+// the death date of its architect is relied on now.
 //
 // `image.width` / `image.height` are left at 0: a later task records them.
 export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
@@ -214,14 +216,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Sede del Comité de Desarrollo de la Ciudad de Yangón, órgano administrativo de la urbe.',
       it: 'Sede dello Yangon City Development Committee, organo amministrativo della città.',
     },
-    image: {
-      commonsFile: '2016 Rangun, Ratusz (04).jpg',
-      photographer: 'Marcin Konsek',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:2016_Rangun,_Ratusz_(04).jpg',
-      width: 1600,
-      height: 1066,
-    },
+    image: null,
     dossier: {
       en: 'British Rangoon built its civic architecture the way it built its administration: imported. Yangon City Hall is the conspicuous exception. Designed by the Burmese architect and engineer U Tin, begun in 1926 and finished in 1936 on the cleared site of Ripon Hall, it puts tiered pyatthat roofs, peacock reliefs and naga balustrades on a reinforced-concrete frame of entirely modern construction — a hybrid that made a Burmese claim on the seat of municipal power inside a colonial city. The building has been a magnet for public assembly ever since. In 1964 a People’s Peace Committee rally supported by Thakin Kodaw Hmaing drew a reported 200,000 people to the square in front of it before Ne Win’s government broke it up; bombings followed in 2000, 2008 and 2009. It remains the seat of the Yangon City Development Committee and is on the Yangon City Heritage List.',
       es: 'La Rangún británica construyó su arquitectura civil igual que su administración: importándola. El Ayuntamiento de Yangón es la excepción llamativa. Proyectado por el arquitecto e ingeniero birmano U Tin, iniciado en 1926 y terminado en 1936 sobre el solar despejado del Ripon Hall, coloca cubiertas escalonadas pyatthat, relieves de pavos reales y balaustradas de naga sobre una estructura de hormigón armado enteramente moderna: un híbrido que reivindicaba en clave birmana la sede del poder municipal dentro de una ciudad colonial. Desde entonces el edificio ha sido imán de la reunión pública. En 1964, un mitin del Comité Popular por la Paz respaldado por Thakin Kodaw Hmaing congregó ante él a unas 200.000 personas antes de que el gobierno de Ne Win lo disolviera; hubo atentados con bomba en 2000, 2008 y 2009. Sigue siendo sede del Comité de Desarrollo de la Ciudad y figura en la lista patrimonial de Yangón.',
@@ -275,14 +270,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'De nuevo teatro en funcionamiento desde su reapertura en diciembre de 2021, gestionado por la Comisión Nacional de Cultura y las Artes.',
       it: 'Di nuovo teatro in funzione dalla riapertura del dicembre 2021, gestito dalla Commissione nazionale per la cultura e le arti.',
     },
-    image: {
-      commonsFile: 'Manila Metropolitan Theater Manila (Metro Manila; 2023-08-14) E911a 04.jpg',
-      photographer: 'E911a',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Manila_Metropolitan_Theater_Manila_(Metro_Manila;_2023-08-14)_E911a_04.jpg',
-      width: 1200,
-      height: 1600,
-    },
+    image: null,
     dossier: {
       en: 'Juan M. Arellano had spent a decade producing Beaux-Arts set pieces for the American colonial government when it sent him back to the United States in 1927 to study theatre design under Thomas W. Lamb. He returned a different architect. The Metropolitan Theater, inaugurated on 10 December 1931, is where Art Deco arrives in the Philippines, and it arrives localised: banana and bird-of-paradise foliage cast into the concrete, a stepped frontispiece, coloured glass and relief sculpture by Francesco Riccardo Monti and Isabelo Tampinco. The Battle of Manila in 1945 wrecked it, and the seventy years that followed brought a run of restorations of varying seriousness and long stretches of abandonment. The building was declared a National Historical Landmark in 1976 and a National Cultural Treasure in 2010, and reopened on 10 December 2021, ninety years to the day after its first night.',
       es: 'Juan M. Arellano llevaba una década firmando piezas Beaux-Arts para el gobierno colonial norteamericano cuando este lo envió de nuevo a Estados Unidos en 1927 para formarse en diseño de teatros con Thomas W. Lamb. Volvió convertido en otro arquitecto. El Teatro Metropolitano, inaugurado el 10 de diciembre de 1931, es el punto en que el art déco llega a Filipinas, y llega localizado: hojas de banano y aves del paraíso fundidas en el hormigón, un frontispicio escalonado, vidrio de color y escultura en relieve de Francesco Riccardo Monti e Isabelo Tampinco. La batalla de Manila de 1945 lo destrozó, y los setenta años siguientes trajeron restauraciones de seriedad desigual y largos periodos de abandono. Fue declarado Monumento Histórico Nacional en 1976 y Tesoro Cultural Nacional en 2010, y reabrió el 10 de diciembre de 2021, noventa años exactos después de su primera función.',
@@ -326,14 +314,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Devastada por un incendio en mayo de 2023 y sometida a un programa de restauración anunciado por la Corporación Postal de Filipinas, previsto hasta 2026.',
       it: 'Devastato da un incendio nel maggio 2023 e oggetto di un programma di restauro annunciato dalla Philippine Postal Corporation, previsto fino al 2026.',
     },
-    image: {
-      commonsFile: 'Oficina central de correos, Manila, Filipinas, 2023-08-27, DD 41.jpg',
-      photographer: 'Diego Delso',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Oficina_central_de_correos,_Manila,_Filipinas,_2023-08-27,_DD_41.jpg',
-      width: 1600,
-      height: 673,
-    },
+    image: null,
     dossier: {
       en: 'The Manila Central Post Office was designed by Juan M. Arellano with Tomás Mapúa and Ralph Doane, and built on the bank of the Pasig because Daniel Burnham’s plan for Manila treated the river as the city’s mail route. Its foundations were laid between August 1920 and January 1922, then halted for want of funds; construction proper began in 1926 under the firm of Pedro Siochi and Company. The frame was so heavily reinforced that in February 1945 the Japanese garrison held it against American artillery, tank and anti-tank fire, and the Americans had to enter through a window; the interior burned. It was rebuilt in 1946 to substantially the original design, lost its top floor to a fire in 1996, and was declared an Important Cultural Property by the National Museum in 2018. On 21 May 2023 a fire that began in the basement gutted the whole building.',
       es: 'La Oficina Central de Correos de Manila fue proyectada por Juan M. Arellano con Tomás Mapúa y Ralph Doane, y construida a orillas del Pásig porque el plan de Daniel Burnham para Manila trataba el río como la vía postal de la ciudad. Sus cimientos se echaron entre agosto de 1920 y enero de 1922 y luego se paralizaron por falta de fondos; la construcción propiamente dicha arrancó en 1926 a cargo de la firma Pedro Siochi y Compañía. La estructura estaba tan armada que en febrero de 1945 la guarnición japonesa la defendió frente a la artillería y el fuego anticarro estadounidenses, y los atacantes hubieron de entrar por una ventana; el interior ardió. Se reconstruyó en 1946 casi según el proyecto original, perdió su última planta en un incendio en 1996 y fue declarada Bien Cultural Importante por el Museo Nacional en 2018. El 21 de mayo de 2023 un fuego iniciado en el sótano arrasó todo el edificio.',
@@ -450,14 +431,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo de la diócesis de Cubao, en uso diario por la universidad.',
       it: 'Chiesa parrocchiale attiva della diocesi di Cubao, in uso quotidiano da parte dell’università.',
     },
-    image: {
-      commonsFile: 'Church of the Holy Sacrifice UP Diliman.JPG',
-      photographer: 'Nickrds09',
-      license: 'CC BY-SA 3.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sacrifice_UP_Diliman.JPG',
-      width: 1600,
-      height: 1200,
-    },
+    image: null,
     dossier: {
       en: 'Leandro Locsin was twenty-seven and had built nothing when the chaplain of the University of the Philippines asked him for a campus chapel. What he produced in 1955 was a circular room under a thin concrete shell dome with the altar in the middle of the congregation rather than at one end — a plan the Second Vatican Council would endorse only a decade later. The engineering was by Alfredo Juinio, and the shell is a few centimetres thick across most of its span. The building was made with a group of collaborators who would each later be named National Artists of the Philippines: Vicente Manansala and Carlos Francisco painted the Stations of the Cross, Napoleón Abueva carved the crucifix and the marble altar, Arturo Luz laid the floor. It is a National Historical Landmark and a National Cultural Treasure, and it is where Locsin’s whole career starts.',
       es: 'Leandro Locsin tenía veintisiete años y no había construido nada cuando el capellán de la Universidad de Filipinas le encargó una capilla para el campus. Lo que proyectó en 1955 fue una sala circular bajo una fina cúpula laminar de hormigón, con el altar en medio de la asamblea y no en un extremo: una disposición que el Concilio Vaticano II solo respaldaría una década después. El cálculo fue de Alfredo Juinio y la lámina tiene pocos centímetros de espesor en casi toda su luz. La obra se hizo con un grupo de colaboradores que después serían nombrados Artistas Nacionales de Filipinas: Vicente Manansala y Carlos Francisco pintaron el vía crucis, Napoleón Abueva talló el crucifijo y el altar de mármol, Arturo Luz trazó el pavimento. Es Monumento Histórico Nacional y Tesoro Cultural Nacional, y es donde arranca toda la carrera de Locsin.',
@@ -501,14 +475,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Iglesia parroquial en activo de la archidiócesis de Manila, al servicio de los barrios de Bel-Air, Salcedo, Rizal, Santiago y San Miguel.',
       it: 'Chiesa parrocchiale attiva dell’arcidiocesi di Manila, al servizio dei quartieri di Bel-Air, Salcedo, Rizal, Santiago e San Miguel.',
     },
-    image: {
-      commonsFile: '06575jfSaint Andrew the Apostle Church Bel-Air Kalayaan Nicanor Garcia Street Makati Cityfvf 05.jpg',
-      photographer: 'Judgefloro',
-      license: 'CC0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:06575jfSaint_Andrew_the_Apostle_Church_Bel-Air_Kalayaan_Nicanor_Garcia_Street_Makati_Cityfvf_05.jpg',
-      width: 1200,
-      height: 1600,
-    },
+    image: null,
     dossier: {
       en: 'Makati in the 1960s was being built from nothing: Ayala land, gridded subdivisions, a new business district, and new parishes to serve them. Saint Andrew the Apostle is the church Leandro Locsin gave Bel-Air Village. The cornerstone was laid on 8 February 1967 and the building opened on 30 November 1968, the feast of its patron, who is also the patron saint of Metro Manila. Locsin took the problem of a large congregation and no columns and answered it with a single folded concrete roof of triangular section, rising from a low ring of wall to one apex, so that the whole interior is one undivided room under a tent. It belongs to the same argument as the Church of the Holy Sacrifice thirteen years earlier — mass over a room rather than mass at the end of one — and it is among the best known of the modern buildings Locsin left in Makati.',
       es: 'Makati se construía de la nada en los años sesenta: suelo de los Ayala, urbanizaciones en cuadrícula, un nuevo distrito de negocios y parroquias nuevas para atenderlas. San Andrés Apóstol es la iglesia que Leandro Locsin dio a Bel-Air Village. La primera piedra se colocó el 8 de febrero de 1967 y el templo se abrió el 30 de noviembre de 1968, fiesta de su patrón, que lo es también del área metropolitana de Manila. Locsin tomó el problema de una asamblea numerosa sin columnas y lo resolvió con una única cubierta plegada de hormigón de sección triangular, que asciende desde un anillo bajo de muro hasta un solo vértice, de modo que todo el interior es una sala indivisa bajo una tienda. Pertenece al mismo argumento que la Iglesia del Santo Sacrificio trece años antes, y es una de las obras modernas más conocidas que Locsin dejó en Makati.',
@@ -552,14 +519,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Sede principal y espacio insignia del Centro Cultural de Filipinas, bajo la Comisión Nacional de Cultura y las Artes.',
       it: 'Sede principale e spazio di punta del Centro culturale delle Filippine, sotto la Commissione nazionale per la cultura e le arti.',
     },
-    image: {
-      commonsFile: 'CULTURAL CENTER OF THE PHILIPPINES MAIN BUILDING 3 - Flickr.jpg',
-      photographer: 'Michael Francis McCarthy',
-      license: 'CC BY 2.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:CULTURAL_CENTER_OF_THE_PHILIPPINES_MAIN_BUILDING_3_-_Flickr.jpg',
-      width: 1600,
-      height: 1193,
-    },
+    image: null,
     dossier: {
       en: 'The Cultural Center of the Philippines was created by Executive Order No. 30 of 1966, signed by President Ferdinand Marcos, and its national theatre is the building that made Leandro Locsin’s reputation. Construction began in 1966 with Alfredo Juinio as structural engineer and DM Consunji as builder; it was inaugurated in 1969 as the Theater of Performing Arts. The design grew out of Locsin’s unbuilt Philippine-American Friendship Center, and it is the fullest statement of what he called the floating volume: a travertine-clad box cantilevered clear of its supports on every side, so that a very heavy building reads as though it were lifted off the ground — a move he connected to the raised bahay kubo. Under Republic Act No. 10066, works by National Artists carry a presumption of status as Important Cultural Property. It remains the flagship venue of the CCP.',
       es: 'El Centro Cultural de Filipinas se creó por la Orden Ejecutiva n.º 30 de 1966, firmada por el presidente Ferdinand Marcos, y su teatro nacional es el edificio que consagró a Leandro Locsin. Las obras comenzaron en 1966, con Alfredo Juinio como ingeniero de estructuras y DM Consunji como constructor, y se inauguró en 1969 como Teatro de las Artes Escénicas. El proyecto surgió del no construido Centro de Amistad Filipino-Estadounidense y es la formulación más plena de lo que él llamaba el volumen flotante: una caja revestida de travertino en voladizo por todos sus lados, de manera que un edificio pesadísimo se lee como si estuviera despegado del suelo, gesto que él vinculaba a la bahay kubo elevada. Según la Ley de la República n.º 10066, las obras de los Artistas Nacionales gozan de presunción de Bien Cultural Importante. Sigue siendo la sede insignia del CCP.',
@@ -728,14 +688,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Sigue funcionando como hospedería y atracción turística de pago, y sigue ampliándose.',
       it: 'Funziona tuttora come pensione e attrazione turistica a pagamento, ed è ancora in ampliamento.',
     },
-    image: {
-      commonsFile: 'Dalat Crazy House.jpg',
-      photographer: 'Caitlin Childs',
-      license: 'CC BY-SA 2.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Dalat_Crazy_House.jpg',
-      width: 1067,
-      height: 1600,
-    },
+    image: null,
     dossier: {
       en: 'Đặng Việt Nga took a doctorate in architecture in Moscow and is the daughter of Trường Chinh, general secretary of the Communist Party of Vietnam. Since 1990 she has been building one house in Đà Lạt, and she builds it without drawings: she paints the design instead, and hands the paintings to local craftsmen with no formal training in construction who translate them into sprayed and hand-modelled concrete. The result has almost no right angles. Popularly called the Crazy House, it reads as a giant hollow tree, with caves, spider webs, mushrooms and rooms named after animals grown out of the trunks. Critics have described the architecture as expressionist; Nga acknowledges Antoni Gaudí, and visitors have reached for Dalí and Disney. The building has never been finished — it is still being extended — and it remains her home, her office and a hotel open to the public.',
       es: 'Đặng Việt Nga se doctoró en arquitectura en Moscú y es hija de Trường Chinh, secretario general del Partido Comunista de Vietnam. Desde 1990 construye una sola casa en Đà Lạt, y la construye sin planos: pinta el proyecto y entrega las pinturas a artesanos locales sin formación reglada en construcción, que las traducen en hormigón proyectado y modelado a mano. El resultado carece casi por completo de ángulos rectos. Conocida popularmente como la Casa Loca, se lee como un árbol hueco gigantesco, con cuevas, telarañas, setas y habitaciones con nombre de animal brotando de los troncos. La crítica ha calificado su arquitectura de expresionista; Nga reconoce la deuda con Antoni Gaudí, y los visitantes han recurrido a Dalí y a Disney. El edificio nunca se ha terminado —sigue ampliándose— y continúa siendo su casa, su estudio y un hotel abierto al público.',
@@ -936,19 +889,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Residencia de Estado y museo público de historia en Ho Chi Minh City, con sus interiores de 1966 conservados en gran parte tal como estaban el 30 de abril de 1975.',
       it: 'Foresteria di Stato e museo pubblico di storia a Ho Chi Minh City, con gli interni del 1966 conservati in gran parte come si trovavano il 30 aprile 1975.',
     },
-    image: {
-      // Exterior daytime front view, CC0-dedicated. Ngô Viết Thụ d.2000
-      // (26 years, well inside the 70-year window), so exterior-only
-      // applies; this is an exterior facade shot. Rect sits on the
-      // precast concrete sunscreen fin grid of the main facade, away
-      // from sky and forecourt.
-      commonsFile: 'File:20190923 Independence Palace-1.jpg',
-      photographer: 'Balon Greyjoy',
-      license: 'CC0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:20190923_Independence_Palace-1.jpg',
-      width: 1600,
-      height: 1067,
-    },
+    image: null,
     dossier: {
       en: 'The palace Ngô Viết Thụ was asked to design in 1962 replaced one that no longer existed: two dissident air force pilots had bombed the previous Norodom Palace that February, trying and failing to kill President Ngô Đình Diệm. Thụ, the first Vietnamese architect to win the Grand Prix de Rome, in 1955, and later the first Asian architect named an honorary fellow of the American Institute of Architects, set a reinforced concrete frame behind a screen of precast concrete fins stylised after traditional bamboo lattice-blinds and the ornament of old Vietnamese pagodas, wrapping every south-facing room in shade without closing off the view. Diệm was assassinated in November 1963 and never occupied the finished building; it was inaugurated on 31 October 1966 by General Nguyễn Văn Thiệu, then chairman of the ruling military junta, three years before he became president in his own right. Less than nine years later, on 30 April 1975, a North Vietnamese tank broke through its main gate, the moment now generally treated as the end of the Vietnam War. The palace has stood since as a state guesthouse and public museum, its 1966 interiors largely unaltered.',
       es: 'El palacio que en 1962 se encargó a Ngô Viết Thụ sustituía a otro que ya no existía: dos pilotos disidentes de las fuerzas aéreas habían bombardeado el antiguo Palacio Norodom aquel febrero, en un intento fallido de matar al presidente Ngô Đình Diệm. Thụ, primer arquitecto vietnamita en ganar el Gran Premio de Roma en 1955 y luego primer asiático nombrado miembro honorario del Instituto Americano de Arquitectos, dispuso una estructura de hormigón armado tras una celosía de aletas de hormigón prefabricado estilizadas a partir de las persianas tradicionales de bambú y la ornamentación de las antiguas pagodas vietnamitas, que envuelve en sombra cada estancia orientada al sur sin cerrar la vista. Diệm fue asesinado en noviembre de 1963 y nunca llegó a ocupar el edificio terminado; lo inauguró el 31 de octubre de 1966 el general Nguyễn Văn Thiệu, entonces jefe de la junta militar, tres años antes de ser presidente. Menos de nueve años después, el 30 de abril de 1975, un tanque norvietnamita derribó su puerta principal, momento que se considera generalmente el fin de la guerra de Vietnam. Desde entonces el palacio sirve de residencia de Estado y museo público, con sus interiores de 1966 en gran parte intactos.',
@@ -1003,18 +944,7 @@ export const ASIA_SOUTHEAST_BUILDINGS: Building[] = [
       es: 'Monumento nacional a la independencia de Camboya y escenario de las ceremonias oficiales en las fiestas nacionales, cuando se enciende una llama en su base.',
       it: 'Monumento nazionale all\'indipendenza della Cambogia e sede delle cerimonie ufficiali nelle festività nazionali, quando alla sua base viene accesa una fiamma.',
     },
-    image: {
-      // Exterior daytime view of the tiered concrete tower. Vann Molyvann
-      // d.2017 (9 years, well inside the 70-year window), so exterior-only
-      // applies; this is an exterior. Rect sits on the tiered lotus-bud
-      // tower itself, away from open sky.
-      commonsFile: 'File:02-Independence Monument Phnom Penh-nX-3.jpg',
-      photographer: 'PsamatheM',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:02-Independence_Monument_Phnom_Penh-nX-3.jpg',
-      width: 1600,
-      height: 1067,
-    },
+    image: null,
     dossier: {
       en: 'Cambodia\'s independence from France in November 1953 had no monument until Norodom Sihanouk personally commissioned one from Vann Molyvann, newly returned from six years of architectural training in Paris under, among others, Le Corbusier. Molyvann set a reinforced-concrete tower of five receding tiers at the centre of a traffic circle on Phnom Penh\'s Boulevard Norodom, its outline drawn from the lotus-bud finials and radiating naga hoods of Angkorian temple towers, most directly the tenth-century sanctuary at Banteay Srei, translated whole into modern construction rather than quoted in decoration. It stands 37 metres over a stepped base used for public assembly and was completed in 1962, after four years of work. On national holidays a flame is lit at its base by a member of the royal family or a senior official, and floral tributes are laid on its steps. It is the founding built statement of what architectural historians call New Khmer Architecture, Molyvann\'s synthesis of modernist construction with historic Khmer form, made before the civil war and Khmer Rouge years drove him into a second, twenty-one-year exile.',
       es: 'La independencia de Camboya respecto de Francia, en noviembre de 1953, no tuvo monumento hasta que Norodom Sihanouk encargó personalmente uno a Vann Molyvann, recién vuelto de una formación de seis años en París, entre otros con Le Corbusier. Molyvann dispuso una torre de hormigón armado de cinco niveles decrecientes en el centro de una rotonda del bulevar Norodom de Phnom Penh, cuyo perfil deriva de los remates en capullo de loto y las capuchas de naga radiantes de las torres de los templos angkorianos, sobre todo del santuario del siglo X de Banteay Srei, trasladado entero y no solo citado como decoración. Se alza 37 metros sobre una base escalonada usada para actos públicos y se terminó en 1962, tras cuatro años de obra. En las fiestas nacionales, un miembro de la familia real o un alto cargo enciende una llama en su base, y se depositan ofrendas florales en sus escalones. Es la primera afirmación construida de lo que los historiadores de la arquitectura llaman Nueva Arquitectura Jemer, la síntesis de Molyvann entre construcción moderna y forma jemer histórica, hecha antes de que la guerra civil y los años de los jemeres rojos lo empujaran a un segundo exilio de veintiún años.',

@@ -272,14 +272,7 @@ export const WESTASIA_BUILDINGS: Building[] = [
       es: 'Sede central del Bank of Georgia.',
       it: 'Sede centrale della Bank of Georgia.',
     },
-    image: {
-      commonsFile: 'Bank-of-georgia-hq.jpg',
-      photographer: 'TheadoreTwombly',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bank-of-georgia-hq.jpg',
-      width: 1600,
-      height: 1361,
-    },
+    image: null,
     dossier: {
       en: 'George Chakhava was deputy minister of highway construction for the Georgian SSR when his ministry needed a headquarters, so he wrote the brief and then designed the answer to it, working with Zurab Jalaghania. Built between 1972 and 1975 on a wooded slope in Tbilisi, the building is five horizontal two-storey slabs, each cantilevering far past the one below, crossed over three reinforced-concrete cores that carry every stair and lift; the tallest core is eighteen storeys. Chakhava called the principle the Space City method and held a Georgian patent for it. Its point is that the ground is barely touched: the trees and the hillside run on underneath the offices, which is why the building reads from the road as a stack of boxes floating in a wood. It cost six million roubles and brought him the USSR State Prize in 1983. The Bank of Georgia bought it in 2007, the year it was listed as a monument.',
       es: 'George Chakhava era viceministro de construcción de carreteras de la RSS de Georgia cuando su ministerio necesitó una sede, de modo que redactó el encargo y después proyectó la respuesta, junto a Zurab Jalaghania. Construido entre 1972 y 1975 en una ladera arbolada de Tiflis, el edificio son cinco bandas horizontales de dos plantas, cada una en voladizo mucho más allá de la anterior, cruzadas sobre tres núcleos de hormigón armado que concentran todas las escaleras y ascensores; el más alto tiene dieciocho plantas. Chakhava llamó al principio método de la «ciudad espacial» y lo tenía patentado en Georgia. La idea es no tocar el suelo: los árboles y la ladera siguen corriendo bajo las oficinas, y por eso desde la carretera el edificio se lee como una pila de cajas flotando en un bosque. Costó seis millones de rublos y le valió el Premio Estatal de la URSS en 1983. El Bank of Georgia lo compró en 2007, el año en que fue declarado monumento.',

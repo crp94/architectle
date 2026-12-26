@@ -7,7 +7,7 @@ import type { ImageRecord } from '@/types/common';
 import type { GameBuilding, GameData, GameDossier, GameImage } from '@/types/game';
 import type { Pool } from './validators/schema';
 import type { GameContent } from './validators/game';
-import type { Building } from '@/types/building';
+import { hasPhoto, type PhotographedBuilding } from '@/types/building';
 import { GUEST_BUILDING_IDS } from './curated/guests';
 import { FEATURED_ARCHITECT_IDS } from './curated/featured';
 import { CURATED_DETAILS } from './curated/details';
@@ -30,22 +30,25 @@ function gameImage({
   return { photographer, license, sourceUrl, width, height };
 }
 
-/** The daily game's buildings, and those only themed rounds use. */
-function casts(pool: Pool): { main: Building[]; guests: Building[] } {
+/** The daily game's buildings, and those only themed rounds use. All need a photo. */
+function casts(pool: Pool): { main: PhotographedBuilding[]; guests: PhotographedBuilding[] } {
   const featured = new Set(FEATURED_ARCHITECT_IDS);
   const guests = new Set(GUEST_BUILDING_IDS);
+  const photographed = pool.buildings.filter(hasPhoto);
   return {
-    main: pool.buildings.filter((b) => featured.has(b.architectId)),
-    guests: pool.buildings.filter((b) => guests.has(b.id) && !featured.has(b.architectId)),
+    main: photographed.filter((b) => featured.has(b.architectId)),
+    guests: photographed.filter((b) => guests.has(b.id) && !featured.has(b.architectId)),
   };
 }
 
 /** Which curated records the game uses, and the extra material they need. */
 export function gameContent(pool: Pool): GameContent {
-  const { main, guests } = casts(pool);
+  const { guests } = casts(pool);
+  const featured = new Set(FEATURED_ARCHITECT_IDS);
   return {
-    // Listed ids too, so a guest that left the pool is reported.
-    buildingIds: [...new Set([...main.map((b) => b.id), ...GUEST_BUILDING_IDS])],
+    // Every building the game counts on, so one that lost its photo or left the
+    // pool is reported instead of dropping out of the puzzles.
+    buildingIds: [...new Set([...pool.buildings.filter((b) => featured.has(b.architectId)).map((b) => b.id), ...GUEST_BUILDING_IDS])],
     architectIds: [...new Set([...FEATURED_ARCHITECT_IDS, ...guests.map((b) => b.architectId)])],
     details: CURATED_DETAILS,
     practice: PRACTICE,
@@ -54,7 +57,7 @@ export function gameContent(pool: Pool): GameContent {
 
 type Dossiers = Record<Locale, Record<string, GameDossier>>;
 
-function gameData(pool: Pool, source: Building[]): GameData {
+function gameData(pool: Pool, source: PhotographedBuilding[]): GameData {
   const names = new Map(pool.architects.map((a) => [a.id, a.name]));
   const wanted = new Set(source.map((b) => b.architectId));
 
@@ -92,7 +95,7 @@ function gameData(pool: Pool, source: Building[]): GameData {
   return { buildings, architects };
 }
 
-function dossiersOf(source: Building[]): Dossiers {
+function dossiersOf(source: PhotographedBuilding[]): Dossiers {
   return Object.fromEntries(LOCALES.map((locale) => [locale, Object.fromEntries(source.map((b) => [b.id, {
     dossier: b.dossier[locale],
     context: b.context && { body: b.context.body[locale], sources: b.context.sources },
@@ -105,7 +108,7 @@ export type Cast = { data: GameData; dossiers: Dossiers };
 
 export function buildGameFiles(pool: Pool): { game: Cast; guests: Cast } {
   const { main, guests } = casts(pool);
-  const cast = (source: Building[]) => ({ data: gameData(pool, source), dossiers: dossiersOf(source) });
+  const cast = (source: PhotographedBuilding[]) => ({ data: gameData(pool, source), dossiers: dossiersOf(source) });
   return { game: cast(main), guests: cast(guests) };
 }
 

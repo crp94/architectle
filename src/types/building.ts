@@ -38,7 +38,9 @@ export type Building = {
   program: LocalizedString;
   heritage: HeritageStatus | null;
   currentUse: LocalizedString | null;
-  image: ImageRecord;
+  // Null when no photograph of it can be published freely. The archive then
+  // says so, and the building stays out of every round.
+  image: ImageRecord | null;
   // 0-2 additional hand-picked angles of the same building (design spec §6),
   // populated only for featured buildings. Optional and capped at 2 —
   // `extra-images-max` in src/scripts/validators/schema.ts enforces the cap.
@@ -51,3 +53,10 @@ export type Building = {
   sources: Source[];
   tier: Tier;
 };
+
+/** A building with a photograph, which every round needs. */
+export type PhotographedBuilding = Building & { image: ImageRecord };
+
+export function hasPhoto(b: Building): b is PhotographedBuilding {
+  return b.image !== null;
+}

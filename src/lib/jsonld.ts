@@ -72,7 +72,7 @@ export function buildingJsonLd(building: Building, architect: Architect, locale:
     '@context': 'https://schema.org' as const,
     '@type': 'LandmarksOrHistoricalBuildings' as const,
     name: building.name[locale],
-    image: `${SITE_URL}/buildings/${building.id}.avif`,
+    ...(building.image ? { image: `${SITE_URL}/buildings/${building.id}.avif` } : {}),
     dateCreated: String(building.completed ?? building.inception),
     ...(sameAs ? { sameAs } : {}),
     address: {

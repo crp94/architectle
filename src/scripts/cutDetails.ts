@@ -9,6 +9,7 @@ import sharp from 'sharp';
 import { CURATED_BUILDINGS } from './curated';
 import { CURATED_DETAILS } from './curated/details';
 import { DETAIL_DIR, detailRect } from './curated/details/shape';
+import { hasPhoto } from '@/types/building';
 import { USER_AGENT, commonsOriginalUrl, fetchOriginal } from './fetchImages';
 import { detailKey } from './gameFiles';
 
@@ -33,7 +34,7 @@ async function main(): Promise<void> {
 
   for (const [n, [id, details]] of entries.entries()) {
     const building = buildings.get(id);
-    if (!building) throw new Error(`details given for unknown building "${id}"`);
+    if (!building || !hasPhoto(building)) throw new Error(`details given for "${id}", which is unknown or has no photo`);
     const cuts = details.map((d) => ({ d, file: `${detailKey(building, d)}.avif` }));
     cuts.forEach(({ file }) => wanted.add(file));
     const missing = cuts.filter(({ file }) => !existsSync(path.join(DETAIL_DIR, file)));

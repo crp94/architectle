@@ -142,7 +142,7 @@ const en = {
   // distinct from `metaArchiveTitle` because a building is the one archive
   // entity with a natural second name to surface up front.
   metaBuildingTitle: '{building} by {architect}',
-  metaBuildingsIndexDescription: '{count} buildings, each with photographs, its story and sources.',
+  metaBuildingsIndexDescription: '{count} buildings with their stories and sources, most of them with photographs.',
   metaArchitectsIndexDescription: '{count} architects, with their buildings, movements and sources.',
   metaMovementsIndexDescription: '{count} movements in architecture, with their architects and buildings.',
   // Home page <meta description> — a daily freshness signal (puzzle
@@ -248,6 +248,8 @@ const en = {
   shareThemeHeader: 'Architectle, {theme} {score}',
   shareImageButton: 'Save image',
   shareImageFailed: 'The image could not be made.',
+  noPhoto: 'No photo',
+  noPhotoNote: 'We have no photo of this building that we can publish freely.',
 };
 
 type Strings = typeof en;
@@ -359,7 +361,7 @@ const es: Strings = {
   archiveMovementsCount: '{count} movimientos',
 
   metaBuildingTitle: '{building}, de {architect}',
-  metaBuildingsIndexDescription: '{count} edificios, cada uno con fotografías, su historia y sus fuentes.',
+  metaBuildingsIndexDescription: '{count} edificios con su historia y sus fuentes, la mayoría con fotografías.',
   metaArchitectsIndexDescription: '{count} arquitectos, con sus edificios, movimientos y fuentes.',
   metaMovementsIndexDescription: '{count} movimientos de la arquitectura, con sus arquitectos y edificios.',
   metaHomeDescription: 'Adivina el arquitecto a partir de un solo detalle de un edificio. Un reto nuevo cada día, gratis, con seis intentos y la historia de cada respuesta.',
@@ -442,6 +444,8 @@ const es: Strings = {
   shareThemeHeader: 'Architectle, {theme} {score}',
   shareImageButton: 'Guardar imagen',
   shareImageFailed: 'No se pudo crear la imagen.',
+  noPhoto: 'Sin foto',
+  noPhotoNote: 'No tenemos ninguna foto de este edificio que podamos publicar libremente.',
 };
 
 const it: Strings = {
@@ -551,7 +555,7 @@ const it: Strings = {
   archiveMovementsCount: '{count} movimenti',
 
   metaBuildingTitle: '{building}, di {architect}',
-  metaBuildingsIndexDescription: '{count} edifici, ognuno con fotografie, la sua storia e le fonti.',
+  metaBuildingsIndexDescription: '{count} edifici con la loro storia e le fonti, quasi tutti con fotografie.',
   metaArchitectsIndexDescription: '{count} architetti, con edifici, movimenti e fonti.',
   metaMovementsIndexDescription: '{count} movimenti dell’architettura, con i loro architetti ed edifici.',
   metaHomeDescription: 'Riconosci l’architetto da un solo dettaglio di un edificio. Una nuova sfida ogni giorno, gratis, con sei tentativi e la storia di ogni risposta.',
@@ -634,6 +638,8 @@ const it: Strings = {
   shareThemeHeader: 'Architectle, {theme} {score}',
   shareImageButton: 'Salva immagine',
   shareImageFailed: 'Non è stato possibile creare l’immagine.',
+  noPhoto: 'Nessuna foto',
+  noPhotoNote: 'Non abbiamo una foto di questo edificio che possiamo pubblicare liberamente.',
 };
 
 export const STRINGS: Record<Locale, Strings> = { en, es, it };

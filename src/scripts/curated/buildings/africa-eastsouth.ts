@@ -42,9 +42,8 @@ import type { Building } from '@/types/building';
 // represented by an EXTERIOR photograph of its exterior fabric,
 // because Freedom of Panorama covers exteriors only and an interior photograph
 // of an in-copyright building is a derivative work of the architecture. South
-// Africa has full Freedom of Panorama, so this applies to Union Buildings
-// (Baker, d. 1946, long since PD by expiry) and the Voortrekker Monument
-// (Moerdijk, d. 1958, still in copyright but FoP-cleared) alike.
+// Africa has no usable Freedom of Panorama for photographs (Commons:Freedom of
+// panorama/table), so its modern buildings here carry no photo.
 export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
   // ---------------------------------------------------------------- pre-1800
   {
@@ -459,14 +458,7 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Museo y sitio patrimonial dentro de una reserva natural al sur de Pretoria, todavía escenario de una ceremonia anual cada 16 de diciembre.',
       it: 'Museo e sito patrimoniale all\'interno di una riserva naturale a sud di Pretoria, tuttora sede di una cerimonia annuale ogni 16 dicembre.',
     },
-    image: {
-      commonsFile: 'File:Voortrekker Monument in Pretoria, South Africa.jpg',
-      photographer: 'SonyPro',
-      license: 'CC BY-SA 3.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Voortrekker_Monument_in_Pretoria,_South_Africa.jpg',
-      width: 800,
-      height: 542,
-    },
+    image: null,
     dossier: {
       en: "Gerard Moerdijk gave the Voortrekker Monument the plan of an Egyptian temple and the mass of a mausoleum: a windowless granite cube on a hilltop south of Pretoria, ringed by a laager of sixty-four stone ox-wagons, its walls carrying what is described as the world's largest marble frieze, twenty-seven panels telling the story of the Great Trek of 1835-1852. Building began in 1937 and the cornerstone was laid on 16 December 1938, the centenary of the Voortrekkers' victory at Blood River; the monument opened, on the same date, eleven years later in 1949. At its centre a cenotaph sits beneath a dome cut to let a shaft of sunlight cross the words 'Ons vir jou, Suid-Afrika' — 'We for thee, South Africa' — at noon each 16 December, the anniversary the monument was built to fix in the national calendar.",
       es: 'Gerard Moerdijk dio al Monumento a los Voortrekkers la planta de un templo egipcio y la masa de un mausoleo: un cubo de granito sin ventanas sobre una colina al sur de Pretoria, rodeado por un laager de sesenta y cuatro carromatos de piedra, con muros que sostienen lo que se describe como el friso de mármol más grande del mundo, veintisiete paneles que narran el Gran Trek de 1835-1852. Las obras comenzaron en 1937 y la primera piedra se colocó el 16 de diciembre de 1938, centenario de la victoria de los voortrekkers en Blood River; el monumento se inauguró, en la misma fecha, once años después, en 1949. En su centro un cenotafio se alza bajo una cúpula abierta para dejar pasar un rayo de sol que cruza las palabras «Ons vir jou, Suid-Afrika» —«Nosotros por ti, Sudáfrica»— al mediodía de cada 16 de diciembre, la fecha que el monumento se construyó para fijar en el calendario nacional.',
@@ -522,12 +514,12 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       it: 'Centro commerciale e uffici, ancora ventilato senza aria condizionata meccanica.',
     },
     image: {
-      commonsFile: 'File:Zimbabwe Harare Eastgate Shopping Mall.jpg',
-      photographer: 'Gary Bembridge',
-      license: 'CC BY 2.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Zimbabwe_Harare_Eastgate_Shopping_Mall.jpg',
-      width: 1200,
-      height: 1600,
+      commonsFile: 'File:Eastgate Centre, Harare, Zimbabwe.jpg',
+      photographer: 'David Brazier',
+      license: 'CC BY-SA 3.0',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Eastgate_Centre,_Harare,_Zimbabwe.jpg',
+      width: 1280,
+      height: 853,
     },
     dossier: {
       en: 'Mick Pearce and the engineers of Arup set out to build a large office and retail block in Harare with no air conditioning at all, and did. Eastgate is two nine-storey ranges facing each other across a glazed atrium, linked by skyways hung on cables. Between them run forty-eight brick flues. At night, when Harare’s altitude drags the temperature down, fans draw cool air through the hollow floors and charge the concrete with it; through the day that mass takes the heat out of the offices and the flues exhaust it at roof level. The model was the termite mound, used as engineering rather than as metaphor. Arup’s simulations set the rest of the rules: no direct sun on the external walls, glazing under a quarter of the north face, windows sealed and treated as light filters. The building uses about a tenth of the ventilation energy of a comparable conditioned block, and its masonry patterning refers to the stone walling at Great Zimbabwe.',
@@ -627,14 +619,7 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Tribunal en activo, abierto al público, con una colección de arte y un museo en los edificios carcelarios que se conservan al lado.',
       it: 'Tribunale in attività, aperto al pubblico, con una collezione d’arte e un museo negli edifici carcerari superstiti accanto.',
     },
-    image: {
-      commonsFile: 'File:Constitutional Court (outside) of South Africa.JPG',
-      photographer: 'Mihi tr',
-      license: 'CC BY 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Constitutional_Court_(outside)_of_South_Africa.JPG',
-      width: 1600,
-      height: 1200,
-    },
+    image: null,
     dossier: {
       en: 'An open international competition was held in 1997 for a court that had been created two years earlier and had nowhere to sit. More than five hundred entries were judged by a panel chaired by Charles Correa, and in 1998 the commission went to Janina Masojada, Andrew Makin and Erik Orts-Hansen of OMM Design Workshop in Durban with Paul Wygers of Urban Solutions in Johannesburg. Their proposition was that justice in an African setting is done under a tree, so the chamber is roofed on slender canted columns rather than ringed by a colonnade, and daylight comes in low at street level so that people outside can see feet and be seen. The site was the Old Fort prison. The Awaiting Trial Block was taken down to clear it and its bricks were built back into the walls and the stair. The court was inaugurated on Human Rights Day, 21 March 2004.',
       es: 'En 1997 se convocó un concurso internacional abierto para un tribunal creado dos años antes que no tenía dónde sentarse. Más de quinientas propuestas fueron juzgadas por un jurado presidido por Charles Correa, y en 1998 el encargo recayó en Janina Masojada, Andrew Makin y Erik Orts-Hansen, de OMM Design Workshop de Durban, con Paul Wygers, de Urban Solutions de Johannesburgo. Su premisa era que en un marco africano la justicia se imparte bajo un árbol: por eso la sala se cubre sobre pilares esbeltos e inclinados en vez de rodearse de columnata, y la luz entra baja, a ras de calle, de modo que quien está fuera vea los pies de quien está dentro y sea visto. El solar era la prisión del Old Fort. El pabellón de presos preventivos se demolió para despejarlo y sus ladrillos se volvieron a levantar en los muros y en la escalera. El tribunal se inauguró el Día de los Derechos Humanos, el 21 de marzo de 2004.',
@@ -692,14 +677,7 @@ export const AFRICA_EASTSOUTH_BUILDINGS: Building[] = [
       es: 'Cerrado al público desde octubre de 2013 y sin reabrir; el edificio sigue en pie.',
       it: 'Chiuso al pubblico dall’ottobre 2013 e mai riaperto; l’edificio è ancora in piedi.',
     },
-    image: {
-      commonsFile: 'File:Red Location Museum Exterior.jpg',
-      photographer: 'Joziboy',
-      license: 'CC BY-SA 3.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Red_Location_Museum_Exterior.jpg',
-      width: 1072,
-      height: 804,
-    },
+    image: null,
     dossier: {
       en: 'Jo Noero and Heinrich Wolff put twelve free-standing boxes of rusted steel inside a saw-tooth shed and called them memory boxes, after the trunks in which migrant workers kept everything they owned while they were away from their families. Each box is about six metres square and twelve high. Nothing about the arrangement prescribes an order: the visitor picks a way between them, which was the point, since the building was meant to refuse the single authorised narrative that a conventional museum imposes. The shed matches the corrugated iron of the settlement around it. It opened on 10 November 2006, won a string of awards including the RIBA Lubetkin Prize in 2010, and in October 2013 was closed by the people of Red Location, who shut the museum, the library and the gallery in protest at the state of their houses. It has not reopened.',
       es: 'Jo Noero y Heinrich Wolff colocaron doce cajas exentas de acero oxidado dentro de una nave en diente de sierra y las llamaron cajas de memoria, por los baúles en los que los trabajadores migrantes guardaban cuanto tenían mientras estaban lejos de sus familias. Cada caja mide unos seis metros de lado y doce de alto. Nada en la disposición impone un orden: el visitante elige por dónde pasar, y ese era el propósito, pues el edificio se pensó para negarse al relato único y autorizado que impone un museo convencional. La nave repite la chapa ondulada del asentamiento que la rodea. Se inauguró el 10 de noviembre de 2006, obtuvo una serie de premios entre ellos el Lubetkin del RIBA en 2010, y en octubre de 2013 lo cerraron los vecinos de Red Location, que clausuraron el museo, la biblioteca y la sala de exposiciones en protesta por el estado de sus viviendas. No ha vuelto a abrir.',

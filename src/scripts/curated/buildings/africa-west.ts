@@ -15,7 +15,8 @@ import type { Building } from '@/types/building';
 // there only through photographs uploaded to Commons before 17 March 2023,
 // when the repealed Copyright Act 2004 still permitted "the reproduction and
 // distribution of copies of any artistic work permanently situated in a place
-// where it can be viewed by the public". The fourteenth, Mauritania, in fact
+// where it can be viewed by the public". Those photographs were taken down in
+// December 2026, because that reading was not clear enough to rely on. The fourteenth, Mauritania, in fact
 // has full commercial-compatible FoP under Law No. 2012-038 (17 July 2012),
 // Article 47 — confirmed on Commons' own Commons:CRT/Mauritania page — but no
 // Mauritanian building with both a named architect/builder and a licence-clean,
@@ -296,14 +297,7 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Mezquita en uso y centro de enseñanza religiosa; declarada monumento nacional por la Comisión Nacional de Museos y Monumentos en 2013.',
       it: 'Moschea in uso e centro di insegnamento religioso; dichiarata monumento nazionale dalla Commissione nazionale per i musei e i monumenti nel 2013.',
     },
-    image: {
-      commonsFile: 'File:Shitta Bey Mosque, Lagos Island, Lagos.jpg',
-      photographer: 'Beendy234',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Shitta_Bey_Mosque,_Lagos_Island,_Lagos.jpg',
-      width: 1200,
-      height: 1600,
-    },
+    image: null,
     dossier: {
       en: "Construction began in 1891 on Martins Street, Lagos Island, financed by the merchant Mohammed Shitta and directed by João Baptista da Costa, a Brazilian returnee builder, with a local builder named Sanusi Aka. The result is the clearest surviving statement of the Afro-Brazilian manner in Lagos: a symmetrical stuccoed front with moulded pilasters, balustrades and imported glazed tiles, a Salvador church facade reasoned into a mosque. The opening on 4 July 1894 was a set-piece of late-nineteenth-century Lagos: the colonial governor Sir Gilbert Carter presided, Oba Oyekan I attended alongside the pan-Africanist Edward Wilmot Blyden and the English convert Abdullah Quilliam, who represented Sultan Abdul Hamid II. The Sultan made Shitta a Bey of the Ottoman Order of the Medjidie, and the compound name Shitta-Bey has attached to the building ever since.",
       es: 'Las obras comenzaron en 1891 en la calle Martins, isla de Lagos, financiadas por el comerciante Mohammed Shitta y dirigidas por João Baptista da Costa, constructor retornado de Brasil, con la ayuda de un constructor local llamado Sanusi Aka. El resultado es la muestra más nítida que se conserva de la manera afrobrasileña en Lagos: un frente simétrico estucado con pilastras moldeadas, balaustradas y azulejos vidriados importados, una fachada de iglesia de Salvador razonada como mezquita. La inauguración, el 4 de julio de 1894, fue un acontecimiento de la Lagos finisecular: presidió el gobernador colonial sir Gilbert Carter, y asistieron el oba Oyekan I junto al panafricanista Edward Wilmot Blyden y el converso inglés Abdullah Quilliam, que representaba al sultán Abdul Hamid II. El sultán nombró a Shitta bey de la Orden otomana del Medjidie, y desde entonces el nombre compuesto Shitta-Bey quedó unido al edificio.',
@@ -377,14 +371,7 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Mezquita en uso y centro del crépissage anual, cuando la ciudad revoca a mano el edificio; inscrita junto con las ciudades antiguas de Djenné como Patrimonio Mundial en 1988.',
       it: 'Moschea in uso e fulcro del crépissage annuale, quando la città rintonaca a mano l’edificio; iscritta con le città antiche di Djenné nel Patrimonio Mondiale nel 1988.',
     },
-    image: {
-      commonsFile: 'File:Djenne great mud mosque.jpg',
-      photographer: 'Ruud Zwart',
-      license: 'CC BY-SA 3.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg',
-      width: 1600,
-      height: 1064,
-    },
+    image: null,
     dossier: {
       en: "A mosque has stood on this site since perhaps the thirteenth century, but the building everyone photographs is barely older than the aeroplane. By the time René Caillié reached Djenné in 1828 the medieval mosque was a swallow-filled ruin; Seku Amadu built a plainer replacement nearby and let the old one fall. In 1906 the town resolved to rebuild, and the work was completed in 1907 under Ismaila Traoré, head of the barey ton, Djenné's hereditary masons' guild. What is almost certainly new in his design is the symmetrical rank of three towers across the qibla wall, the silhouette that has since stood for West African architecture worldwide. The mosque is the largest mud-brick building on earth, and it survives only because the whole town replasters it every year.",
       es: 'En este emplazamiento hay una mezquita desde quizá el siglo XIII, pero el edificio que todo el mundo fotografía apenas es más antiguo que el avión. Cuando René Caillié llegó a Djenné en 1828, la mezquita medieval era una ruina llena de golondrinas; Seku Amadu levantó cerca un sustituto más austero y dejó caer la vieja. En 1906 la ciudad decidió reconstruirla, y la obra se terminó en 1907 bajo la dirección de Ismaila Traoré, jefe del barey ton, el gremio hereditario de albañiles de Djenné. Lo que casi con certeza es nuevo en su proyecto es la hilera simétrica de tres torres en el muro de la quibla, la silueta que desde entonces representa en el mundo entero la arquitectura de África Occidental. La mezquita es el mayor edificio de adobe de la Tierra, y sobrevive únicamente porque la ciudad entera la revoca cada año.',
@@ -459,14 +446,7 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Biblioteca universitaria principal, con el nombre de Kenneth Dike, primer rector nigeriano de la universidad.',
       it: 'Biblioteca universitaria principale, intitolata a Kenneth Dike, primo rettore nigeriano dell’ateneo.',
     },
-    image: {
-      commonsFile: 'File:Kenneth Dike Library, University of Ibadan, Ibadan, Nigeria.jpg',
-      photographer: 'Temilolub.52021',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kenneth_Dike_Library,_University_of_Ibadan,_Ibadan,_Nigeria.jpg',
-      width: 1600,
-      height: 1064,
-    },
+    image: null,
     dossier: {
       en: "The library was commissioned on 17 November 1954 as the centrepiece of a campus laid out from 1948 by Maxwell Fry and Jane Drew. It is the clearest built demonstration of what they meant by Tropical Modernism. Where a European library of the period would seal its stacks behind glass, here the concrete frame is deliberately perforated: louvred screens and deep shading keep direct sun off the readers, cross-ventilation moves air through the galleries, and interior shutters protect the books from storm-driven rain rather than from air-conditioning failure. The plan puts access corridors along each bank of shelving. Drew and Fry had arrived in West Africa in 1946 on colonial-government appointments and worked out this vocabulary across a decade of Gold Coast and Nigerian schools before it reached Ibadan; the library is where it is stated at institutional scale.",
       es: 'La biblioteca se inauguró el 17 de noviembre de 1954 como pieza central de un campus trazado desde 1948 por Maxwell Fry y Jane Drew. Es la demostración construida más clara de lo que entendían por modernismo tropical. Donde una biblioteca europea de la época habría sellado sus depósitos tras el vidrio, aquí la estructura de hormigón se perfora a conciencia: las celosías de lamas y los grandes voladizos mantienen el sol directo lejos de los lectores, la ventilación cruzada mueve el aire por las galerías y las contraventanas interiores protegen los libros de la lluvia batida por el viento, no de una avería del aire acondicionado. La planta dispone corredores de acceso a lo largo de cada cuerpo de estanterías. Drew y Fry habían llegado a África Occidental en 1946 con nombramientos del gobierno colonial y afinaron este vocabulario durante una década de escuelas en Costa de Oro y Nigeria antes de que llegara a Ibadán; en la biblioteca se enuncia a escala institucional.',
@@ -546,14 +526,7 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Capilla del Instituto Dominico, en uso religioso continuado.',
       it: 'Cappella dell’Istituto domenicano, in uso religioso continuativo.',
     },
-    image: {
-      commonsFile: 'File:Dominican Chapel.jpg',
-      photographer: 'Andrew Moore',
-      license: 'CC BY-SA 2.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Dominican_Chapel.jpg',
-      width: 1600,
-      height: 1067,
-    },
+    image: null,
     dossier: {
       en: "Demas Nwoko designed and built the Dominican house and chapel at Ibadan between 1970 and 1975; the community was installed in March 1975. It is the building on which his reputation rests, and it argues a position: that a Nigerian modern architecture had to be made from Nigerian ground and Nigerian craft rather than imported as a style. The walls are cast in a sandcrete he devised himself, cement and sand loaded with pebble-filled lateritic soil, which sets the ochre of the local earth permanently into the surface and needs no paint. Outside, a line of columns is handled as sculpture — Nwoko trained as an artist, not an architect — and the tower reads as a standing figure. Inside, light is brought down from above onto a hall shaped for a congregation rather than a nave.",
       es: 'Demas Nwoko proyectó y construyó la casa y la capilla dominicas de Ibadán entre 1970 y 1975; la comunidad se instaló en marzo de 1975. Es el edificio en el que descansa su prestigio, y defiende una posición: que una arquitectura moderna nigeriana debía hacerse con el suelo y los oficios nigerianos y no importarse como estilo. Los muros están fundidos en un hormigón de arena de invención propia, cemento y arena cargados de tierra laterítica con guijarros, que fija de manera permanente el ocre de la tierra local en la superficie y no necesita pintura. Fuera, una hilera de columnas se trata como escultura —Nwoko se formó como artista, no como arquitecto— y la torre se lee como una figura en pie. Dentro, la luz baja desde arriba sobre una sala conformada para una asamblea más que para una nave.',
@@ -613,14 +586,7 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Centro cívico de artes escénicas y exposiciones.',
       it: 'Centro civico per lo spettacolo e le mostre.',
     },
-    image: {
-      commonsFile: 'File:Oba Akenzua Cultural Centre.jpg',
-      photographer: 'ID Cooln',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Oba_Akenzua_Cultural_Centre.jpg',
-      width: 1600,
-      height: 1060,
-    },
+    image: null,
     dossier: {
       en: "Nwoko drew this building in 1972 as a theatre for the University of Benin. It was eventually built with government money and opened in 1993 as a civic cultural centre, a few streets from the Oba's palace. Two things about it are deliberately local. The colour is the red earth of Benin City itself, obtained not by paint but by casting the walls in Nwoko's sandcrete mix of cement, sand and pebble-filled lateritic soil. And the surface is worked in continuous horizontal ridges, quoting the ridged wall finish that in Benin is a royal privilege the Oba grants to chiefs. The plan, however, departs sharply from Edo precedent: instead of the rectilinear courtyard compound, a half-circle whose curve is set by the rake of the auditorium seating behind it.",
       es: 'Nwoko dibujó este edificio en 1972 como teatro para la Universidad de Benín. Acabó construyéndose con dinero público y se inauguró en 1993 como centro cultural cívico, a pocas calles del palacio del oba. Dos rasgos son deliberadamente locales. El color es la propia tierra roja de la ciudad de Benín, obtenido no con pintura sino fundiendo los muros con la mezcla de hormigón de arena de Nwoko: cemento, arena y tierra laterítica con guijarros. Y la superficie está trabajada en franjas horizontales continuas, cita del acabado de muro estriado que en Benín es un privilegio real que el oba concede a los jefes. La planta, en cambio, se aparta con nitidez del precedente edo: en lugar del recinto rectilíneo en torno a patios, un semicírculo cuya curva la fija la pendiente del graderío del auditorio.',
@@ -674,14 +640,7 @@ export const AFRICA_WEST_BUILDINGS: Building[] = [
       es: 'Centro comercial y cine.',
       it: 'Centro commerciale e cinema.',
     },
-    image: {
-      commonsFile: 'File:Maryland Mall, Maryland, Lagos.jpg',
-      photographer: 'Sho photography',
-      license: 'CC BY-SA 4.0',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Maryland_Mall,_Maryland,_Lagos.jpg',
-      width: 1600,
-      height: 1062,
-    },
+    image: null,
     dossier: {
       en: "Maryland Mall opened in June 2016, designed by Tosin Oshinowo as team lead at cmDesign Atelier, and it made her name in Lagos. The building is small and its programme is unremarkable; the decision that carries it is the colour. Oshinowo took a site at a bus interchange where the real audience is passing traffic, and painted the whole street elevation matte black so that the building would recede at night and only the illumination read — the signage and an outdoor LED screen described at the time as the largest in sub-Saharan Africa. It is an unusually clear piece of reasoning about what a commercial facade in Lagos is actually for, and it went against local expectation strongly enough that Oshinowo has repeatedly had to explain it. She founded cmDesign Atelier in 2012 after training in London and working at OMA.",
       es: 'Maryland Mall abrió en junio de 2016, proyectado por Tosin Oshinowo como responsable de equipo en cmDesign Atelier, y fue lo que le dio nombre en Lagos. El edificio es pequeño y su programa poco notable; la decisión que lo sostiene es el color. Oshinowo tomó un solar junto a un intercambiador de autobuses, donde el público real es el tráfico que pasa, y pintó todo el alzado a la calle de negro mate para que el edificio se retirara de noche y solo se leyera la iluminación: los rótulos y una pantalla LED exterior descrita entonces como la mayor del África subsahariana. Es un razonamiento inusualmente claro sobre para qué sirve en realidad una fachada comercial en Lagos, y fue tan contrario a la expectativa local que Oshinowo ha tenido que explicarlo una y otra vez. Fundó cmDesign Atelier en 2012, tras formarse en Londres y trabajar en OMA.',
