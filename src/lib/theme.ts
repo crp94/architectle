@@ -73,8 +73,8 @@ export const theme = {
     thick: '2px',
   },
   type: {
-    // High-contrast serif display face — Fraunces (SIL OFL), self-hosted
-    // via next/font/google (see src/lib/fonts.ts). `var(--font-display)`
+    // High-contrast serif display face — Fraunces (SIL OFL), served
+    // from src/fonts (see src/lib/fonts.ts). `var(--font-display)`
     // is set on <html> by the root layout; the fallback stack keeps this
     // string meaningful even outside that DOM (e.g. component tests render
     // outside the real layout).
