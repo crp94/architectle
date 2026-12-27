@@ -13,6 +13,15 @@ const LINKS = [
   { path: '/about', label: 'navAbout', testId: 'footer-link-about' },
 ];
 
+const OTHER_GAMES = [
+  { name: 'Partido a Partido', href: 'https://atletixi.carlosrodriguezpardo.es' },
+  { name: 'Cityle', href: 'https://cityle.carlosrodriguezpardo.es' },
+  { name: 'Climatle', href: 'https://climatle.carlosrodriguezpardo.es' },
+  { name: 'GeoFauna', href: 'https://geofauna.carlosrodriguezpardo.es' },
+  { name: 'P-hackle', href: 'https://phackle.carlosrodriguezpardo.es' },
+  { name: 'Tileable', href: 'https://tileable.carlosrodriguezpardo.es' },
+];
+
 /** Shared by every page through the root layout. */
 export function SiteFooter({ locale }: { locale: Locale }) {
   return (
@@ -29,6 +38,14 @@ export function SiteFooter({ locale }: { locale: Locale }) {
       <a data-testid="footer-link-author" href="https://carlosrodriguezpardo.es" rel="author" className="py-1 underline">
         carlosrodriguezpardo.es
       </a>
+      <p data-testid="footer-other-games" className="flex basis-full flex-wrap justify-center gap-x-6 gap-y-2">
+        <span className="py-1">{t(locale, 'moreGames')}</span>
+        {OTHER_GAMES.map((game) => (
+          <a key={game.href} href={game.href} className="py-1 underline">
+            {game.name}
+          </a>
+        ))}
+      </p>
     </footer>
   );
 }
